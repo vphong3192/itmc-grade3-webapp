@@ -16,8 +16,15 @@
       "id": "part1",
       "titleEn": "Part I: Place Value & Number Sense (Questions 1 – 10)",
       "titleVi": "Phần I: Cấu tạo số & Tư duy nền tảng (Câu 1 – 10)",
-      "questionRange": [1, 10],
-      "scoring": { "correct": 5, "blank": 0, "incorrect": 0 },
+      "questionRange": [
+        1,
+        10
+      ],
+      "scoring": {
+        "correct": 5,
+        "blank": 0,
+        "incorrect": 0
+      },
       "instructionsEn": "Questions 1 – 10: Each correct answer is worth 5 points.",
       "instructionsVi": "Câu 1 – 10: Mỗi câu trả lời đúng được +5 điểm, sai hoặc bỏ trống 0 điểm."
     },
@@ -25,8 +32,15 @@
       "id": "part2",
       "titleEn": "Part II: Advanced Word Problems & Logic (Questions 11 – 20)",
       "titleVi": "Phần II: Giải toán có lời văn & Tư duy nâng cao (Câu 11 – 20)",
-      "questionRange": [11, 20],
-      "scoring": { "correct": 5, "blank": 0, "incorrect": 0 },
+      "questionRange": [
+        11,
+        20
+      ],
+      "scoring": {
+        "correct": 5,
+        "blank": 0,
+        "incorrect": 0
+      },
       "instructionsEn": "Questions 11 – 20: Each correct answer is worth 5 points.",
       "instructionsVi": "Câu 11 – 20: Mỗi câu trả lời đúng được +5 điểm, sai hoặc bỏ trống 0 điểm."
     }
@@ -37,14 +51,18 @@
       "number": 1,
       "section": "part1",
       "kind": "short-answer",
-      "problemType": "fast-calc",
+      "problemType": "number-sense",
       "promptEn": "In number 795, the digit ... is in ones place.",
       "promptVi": "Trong số 795, chữ số ... nằm ở hàng đơn vị (ones place).",
       "hintVi": "Hàng đơn vị (ones place) là chữ số đứng ngoài cùng bên phải của số 795 nhé!",
       "paperTipVi": "Tách số 795: 7 ở hàng trăm, 9 ở hàng chục, 5 ở hàng đơn vị.",
       "correctAnswer": "5",
-      "acceptedAnswers": ["5"],
-      "glossaryTerms": ["digit"],
+      "acceptedAnswers": [
+        "5"
+      ],
+      "glossaryTerms": [
+        "digit"
+      ],
       "lessonSteps": [
         {
           "id": "q01-s1",
@@ -55,7 +73,9 @@
           "visual": {
             "kind": "answer-reveal",
             "title": "Cấu tạo số 795",
-            "lines": ["7 (hàng trăm) • 9 (hàng chục) • 5 (hàng đơn vị)"],
+            "lines": [
+              "7 (hàng trăm) • 9 (hàng chục) • 5 (hàng đơn vị)"
+            ],
             "highlight": "Đáp án đúng: 5",
             "badge": "5",
             "tone": "success"
@@ -68,14 +88,18 @@
       "number": 2,
       "section": "part1",
       "kind": "short-answer",
-      "problemType": "fast-calc",
+      "problemType": "number-sense",
       "promptEn": "Find the number between 315 and 317.",
       "promptVi": "Tìm số tự nhiên nằm giữa 315 và 317.",
       "hintVi": "Đếm tiếp sau 315 rồi đến số nào trước khi tới 317 nhỉ?",
       "paperTipVi": "Viết dãy số liên tiếp: 315, ..., 317.",
       "correctAnswer": "316",
-      "acceptedAnswers": ["316"],
-      "glossaryTerms": ["consecutive"],
+      "acceptedAnswers": [
+        "316"
+      ],
+      "glossaryTerms": [
+        "consecutive"
+      ],
       "lessonSteps": [
         {
           "id": "q02-s1",
@@ -86,7 +110,9 @@
           "visual": {
             "kind": "answer-reveal",
             "title": "Dãy số liên tiếp",
-            "lines": ["315 → 316 → 317"],
+            "lines": [
+              "315 → 316 → 317"
+            ],
             "highlight": "Đáp án đúng: 316",
             "badge": "316",
             "tone": "success"
@@ -99,16 +125,24 @@
       "number": 3,
       "section": "part1",
       "kind": "short-answer",
-      "problemType": "fast-calc",
+      "problemType": "number-sense",
       "promptEn": "In number 892, what is the place value of digit 9?",
       "promptVi": "Trong số 892, giá trị theo hàng của chữ số 9 là bao nhiêu?",
       "hintVi": "Chữ số 9 đứng ở hàng chục (tens) nên có giá trị bằng 9 chục, tức là 90!",
       "paperTipVi": "892 = 800 + 90 + 2. Chữ số 9 có giá trị là 90 (hàng chục / tens).",
       "correctAnswer": "90",
-      "acceptedAnswers": ["90", "tens", "9 tens", "hàng chục"],
+      "acceptedAnswers": [
+        "90",
+        "tens",
+        "9 tens",
+        "hàng chục"
+      ],
       "inputType": "text",
       "answerPlaceholder": "Nhập 90 (hoặc tens)",
-      "glossaryTerms": ["digit", "value"],
+      "glossaryTerms": [
+        "digit",
+        "value"
+      ],
       "lessonSteps": [
         {
           "id": "q03-s1",
@@ -119,7 +153,10 @@
           "visual": {
             "kind": "answer-reveal",
             "title": "Giá trị chữ số 9",
-            "lines": ["892 = 800 + 90 + 2", "Chữ số 9 ở hàng chục (tens) = 90"],
+            "lines": [
+              "892 = 800 + 90 + 2",
+              "Chữ số 9 ở hàng chục (tens) = 90"
+            ],
             "highlight": "Đáp án đúng: 90 (hoặc tens)",
             "badge": "90",
             "tone": "success"
@@ -132,14 +169,20 @@
       "number": 4,
       "section": "part1",
       "kind": "short-answer",
-      "problemType": "fast-calc",
+      "problemType": "number-sense",
       "promptEn": "Which is the greatest 3-digit even number?",
       "promptVi": "Số chẵn lớn nhất có 3 chữ số là số nào?",
       "hintVi": "Số lớn nhất có 3 chữ số là 999 nhưng 999 là số lẻ. Vậy số chẵn lớn nhất có 3 chữ số ngay trước nó là số nào?",
       "paperTipVi": "Số chẵn tận cùng bằng 0, 2, 4, 6, 8 → lớn nhất có 3 chữ số là 998!",
       "correctAnswer": "998",
-      "acceptedAnswers": ["998"],
-      "glossaryTerms": ["largest", "even-number", "digit"],
+      "acceptedAnswers": [
+        "998"
+      ],
+      "glossaryTerms": [
+        "largest",
+        "even-number",
+        "digit"
+      ],
       "lessonSteps": [
         {
           "id": "q04-s1",
@@ -150,7 +193,9 @@
           "visual": {
             "kind": "answer-reveal",
             "title": "Số chẵn lớn nhất có 3 chữ số",
-            "lines": ["999 là số lẻ → số chẵn lớn nhất là 998"],
+            "lines": [
+              "999 là số lẻ → số chẵn lớn nhất là 998"
+            ],
             "highlight": "Đáp án đúng: 998",
             "badge": "998",
             "tone": "success"
@@ -163,15 +208,21 @@
       "number": 5,
       "section": "part1",
       "kind": "short-answer",
-      "problemType": "fast-calc",
+      "problemType": "word-problems",
       "promptEn": "School A has 450 students and school B has 50 students fewer than school A. How many students are there in all?",
       "promptVi": "Trường A có 450 học sinh và trường B có ít hơn trường A 50 học sinh. Hỏi cả hai trường có tất cả bao nhiêu học sinh?",
       "hintVi": "Đừng quên tính tổng cả hai trường nhé! Bước 1 tìm số học sinh trường B (450 − 50), Bước 2 cộng trường A và trường B lại!",
       "paperTipVi": "Trường B = 450 − 50 = 400. Tổng = 450 + 400.",
       "correctAnswer": "850",
-      "acceptedAnswers": ["850", "850 students"],
+      "acceptedAnswers": [
+        "850",
+        "850 students"
+      ],
       "answerUnitVi": "học sinh",
-      "glossaryTerms": ["less-than", "total"],
+      "glossaryTerms": [
+        "less-than",
+        "total"
+      ],
       "lessonSteps": [
         {
           "id": "q05-s1",
@@ -182,7 +233,9 @@
           "visual": {
             "kind": "equation",
             "title": "Bước 1: Số học sinh trường B",
-            "lines": ["450 − 50 = 400 (học sinh)"],
+            "lines": [
+              "450 − 50 = 400 (học sinh)"
+            ],
             "tone": "info"
           }
         },
@@ -195,7 +248,9 @@
           "visual": {
             "kind": "answer-reveal",
             "title": "Bước 2: Tổng hai trường",
-            "lines": ["450 + 400 = 850 (học sinh)"],
+            "lines": [
+              "450 + 400 = 850 (học sinh)"
+            ],
             "highlight": "Đáp án đúng: 850",
             "badge": "850 học sinh",
             "tone": "success"
@@ -208,7 +263,7 @@
       "number": 6,
       "section": "part1",
       "kind": "short-answer",
-      "problemType": "combinatorics-logic",
+      "problemType": "word-problems",
       "promptEn": "Jack has 5 apples. Peter has 10 apples, Janet has 9 apples. How many apples do Peter and Janet need to give Jack so that they have the same number of apples?",
       "promptVi": "Jack có 5 quả táo, Peter có 10 quả táo, Janet có 9 quả táo. Hỏi Peter và Janet mỗi bạn cần cho Jack mấy quả táo để cả ba bạn có số táo bằng nhau?",
       "hintVi": "Tổng số táo là 5 + 10 + 9 = 24 quả. Chia đều cho 3 bạn thì mỗi bạn phải có 24 ÷ 3 = 8 quả! Xem Peter (10) và Janet (9) thừa mấy quả nhé!",
@@ -224,7 +279,11 @@
       ],
       "inputType": "text",
       "answerPlaceholder": "VD: Peter: 2, Janet: 1 (hoặc 2, 1)",
-      "glossaryTerms": ["same", "total", "divided-equally"],
+      "glossaryTerms": [
+        "same",
+        "total",
+        "divided-equally"
+      ],
       "lessonSteps": [
         {
           "id": "q06-s1",
@@ -267,15 +326,21 @@
       "number": 7,
       "section": "part1",
       "kind": "short-answer",
-      "problemType": "fast-calc",
+      "problemType": "word-problems",
       "promptEn": "Alan has some comic books. After lending Nick 17 books and borrowing Mike 5 books, Alan has 13 books. How many comic books does he have at first?",
       "promptVi": "Alan có một số quyển truyện tranh. Sau khi cho Nick mượn 17 quyển và mượn thêm của Mike 5 quyển, Alan còn 13 quyển. Hỏi lúc đầu Alan có bao nhiêu quyển truyện tranh?",
       "hintVi": "Làm ngược từ cuối lên nhé: trả lại 5 quyển mượn của Mike (13 − 5 = 8), rồi đòi lại 17 quyển cho Nick mượn (8 + 17)!",
       "paperTipVi": "Viết sơ đồ: [Ban đầu] − 17 + 5 = 13 → Ban đầu = 13 − 5 + 17.",
       "correctAnswer": "25",
-      "acceptedAnswers": ["25", "25 books"],
+      "acceptedAnswers": [
+        "25",
+        "25 books"
+      ],
       "answerUnitVi": "quyển",
-      "glossaryTerms": ["addition", "subtraction"],
+      "glossaryTerms": [
+        "addition",
+        "subtraction"
+      ],
       "lessonSteps": [
         {
           "id": "q07-s1",
@@ -303,14 +368,20 @@
       "number": 8,
       "section": "part1",
       "kind": "short-answer",
-      "problemType": "fast-calc",
+      "problemType": "number-sense",
       "promptEn": "What is the sum of the three smallest 3-digit numbers?",
       "promptVi": "Tổng của ba số nhỏ nhất có 3 chữ số là bao nhiêu?",
       "hintVi": "Ba số nhỏ nhất có 3 chữ số là 100, 101 và 102. Con cộng ba số này lại nhé!",
       "paperTipVi": "100 + 101 + 102 = 303!",
       "correctAnswer": "303",
-      "acceptedAnswers": ["303"],
-      "glossaryTerms": ["sum", "smallest", "digit"],
+      "acceptedAnswers": [
+        "303"
+      ],
+      "glossaryTerms": [
+        "sum",
+        "smallest",
+        "digit"
+      ],
       "lessonSteps": [
         {
           "id": "q08-s1",
@@ -321,7 +392,9 @@
           "visual": {
             "kind": "answer-reveal",
             "title": "Tính tổng",
-            "lines": ["100 + 101 + 102 = 303"],
+            "lines": [
+              "100 + 101 + 102 = 303"
+            ],
             "highlight": "Đáp án đúng: 303",
             "badge": "303",
             "tone": "success"
@@ -334,14 +407,20 @@
       "number": 9,
       "section": "part1",
       "kind": "short-answer",
-      "problemType": "combinatorics-logic",
+      "problemType": "number-sense",
       "promptEn": "I am a 2-digit number. I have digit 5 in the tens place. I am an even number and greater than 56. What number am I?",
       "promptVi": "Tôi là một số có 2 chữ số. Tôi có chữ số 5 ở hàng chục. Tôi là số chẵn và lớn hơn 56. Hỏi tôi là số nào?",
       "hintVi": "Các số có chữ số 5 ở hàng chục và lớn hơn 56 là 57, 58, 59. Trong 3 số đó, số nào là số chẵn?",
       "paperTipVi": "Liệt kê > 56 có hàng chục 5: 57 (lẻ), 58 (chẵn), 59 (lẻ) → 58!",
       "correctAnswer": "58",
-      "acceptedAnswers": ["58"],
-      "glossaryTerms": ["digit", "even-number", "greater-than"],
+      "acceptedAnswers": [
+        "58"
+      ],
+      "glossaryTerms": [
+        "digit",
+        "even-number",
+        "greater-than"
+      ],
       "lessonSteps": [
         {
           "id": "q09-s1",
@@ -374,9 +453,16 @@
       "hintVi": "Chọn hàng đơn vị trước để đảm bảo là số chẵn: có 2 cách chọn (2 hoặc 8). Sau đó hàng trăm có 3 cách, hàng chục có 2 cách!",
       "paperTipVi": "Số chẵn tận cùng là 2 hoặc 8 (2 cách). Hai vị trí còn lại: 3 × 2 = 6 cách. Tổng = 2 × 6 = 12!",
       "correctAnswer": "12",
-      "acceptedAnswers": ["12", "12 numbers"],
+      "acceptedAnswers": [
+        "12",
+        "12 numbers"
+      ],
       "answerUnitVi": "số",
-      "glossaryTerms": ["even-number", "digit", "without-repeating"],
+      "glossaryTerms": [
+        "even-number",
+        "digit",
+        "without-repeating"
+      ],
       "lessonSteps": [
         {
           "id": "q10-s1",
@@ -405,7 +491,9 @@
           "visual": {
             "kind": "answer-reveal",
             "title": "Kết quả",
-            "lines": ["2 × 3 × 2 = 12 số chẵn"],
+            "lines": [
+              "2 × 3 × 2 = 12 số chẵn"
+            ],
             "highlight": "Đáp án đúng: 12",
             "badge": "12",
             "tone": "success"
@@ -418,16 +506,25 @@
       "number": 11,
       "section": "part2",
       "kind": "short-answer",
-      "problemType": "fast-calc",
+      "problemType": "number-sense",
       "promptEn": "Find the difference between the smallest 3-distinct-digit number and the greatest 2-digit number. Write the number in word form.",
       "promptVi": "Tìm hiệu giữa số nhỏ nhất có 3 chữ số khác nhau và số lớn nhất có 2 chữ số. Viết kết quả bằng chữ tiếng Anh (word form).",
       "hintVi": "Số nhỏ nhất có 3 chữ số KHÁC NHAU là 102 (không phải 100 nhé!). Số lớn nhất có 2 chữ số là 99. Hiệu 102 − 99 bằng mấy? Nhớ viết bằng chữ tiếng Anh!",
       "paperTipVi": "102 − 99 = 3 → viết bằng chữ tiếng Anh là 'three'!",
       "correctAnswer": "three",
-      "acceptedAnswers": ["three", "Three", "3"],
+      "acceptedAnswers": [
+        "three",
+        "Three",
+        "3"
+      ],
       "inputType": "text",
       "answerPlaceholder": "Viết bằng chữ tiếng Anh (VD: three)",
-      "glossaryTerms": ["difference", "smallest", "largest", "without-repeating"],
+      "glossaryTerms": [
+        "difference",
+        "smallest",
+        "largest",
+        "without-repeating"
+      ],
       "lessonSteps": [
         {
           "id": "q11-s1",
@@ -454,7 +551,10 @@
           "visual": {
             "kind": "answer-reveal",
             "title": "Kết quả dạng chữ",
-            "lines": ["102 − 99 = 3", "Word form: three"],
+            "lines": [
+              "102 − 99 = 3",
+              "Word form: three"
+            ],
             "highlight": "Đáp án đúng: three",
             "badge": "three",
             "tone": "success"
@@ -473,9 +573,15 @@
       "hintVi": "Các số có 3 chữ số chạy liên tiếp từ 100 đến 999. Công thức đếm số lượng: (Số cuối − Số đầu) + 1 nhé!",
       "paperTipVi": "(999 − 100) + 1 = 900 số!",
       "correctAnswer": "900",
-      "acceptedAnswers": ["900", "900 numbers"],
+      "acceptedAnswers": [
+        "900",
+        "900 numbers"
+      ],
       "answerUnitVi": "số",
-      "glossaryTerms": ["digit", "consecutive"],
+      "glossaryTerms": [
+        "digit",
+        "consecutive"
+      ],
       "lessonSteps": [
         {
           "id": "q12-s1",
@@ -502,13 +608,15 @@
       "number": 13,
       "section": "part2",
       "kind": "short-answer",
-      "problemType": "fast-calc",
+      "problemType": "number-sense",
       "promptEn": "Find the sum of the greatest and the smallest of these numbers: 377, 469, 357, 250, 281.",
       "promptVi": "Tìm tổng của số lớn nhất và số nhỏ nhất trong các số sau: 377, 469, 357, 250, 281.",
       "hintVi": "So sánh hàng trăm trước: lớn nhất là 469 (hàng trăm 4), nhỏ nhất là 250 (hàng trăm 2, chục 5). Con cộng 469 + 250 nhé!",
       "paperTipVi": "Số lớn nhất = 469, số nhỏ nhất = 250. Đặt tính cộng 469 + 250 ra giấy!",
       "correctAnswer": "719",
-      "acceptedAnswers": ["719"],
+      "acceptedAnswers": [
+        "719"
+      ],
       "diagram": {
         "type": "svg",
         "src": "/diagrams/gmaths-de-03-sep-g3/q13-number-cards.svg",
@@ -517,7 +625,11 @@
         "width": 500,
         "height": 96
       },
-      "glossaryTerms": ["sum", "largest", "smallest"],
+      "glossaryTerms": [
+        "sum",
+        "largest",
+        "smallest"
+      ],
       "lessonSteps": [
         {
           "id": "q13-s1",
@@ -528,7 +640,9 @@
           "visual": {
             "kind": "highlight-text",
             "title": "Xếp thứ tự so sánh",
-            "lines": ["250 < 281 < 357 < 377 < 469"],
+            "lines": [
+              "250 < 281 < 357 < 377 < 469"
+            ],
             "highlight": "Nhỏ nhất: 250 • Lớn nhất: 469",
             "tone": "info"
           }
@@ -542,7 +656,9 @@
           "visual": {
             "kind": "answer-reveal",
             "title": "Tính tổng",
-            "lines": ["469 + 250 = 719"],
+            "lines": [
+              "469 + 250 = 719"
+            ],
             "highlight": "Đáp án đúng: 719",
             "badge": "719",
             "tone": "success"
@@ -555,14 +671,20 @@
       "number": 14,
       "section": "part2",
       "kind": "short-answer",
-      "problemType": "fast-calc",
+      "problemType": "number-sense",
       "promptEn": "Find the number which is 6 units less than the smallest 3-digit odd number.",
       "promptVi": "Tìm số kém số lẻ nhỏ nhất có 3 chữ số 6 đơn vị.",
       "hintVi": "Số nhỏ nhất có 3 chữ số là 100 (số chẵn), vậy số LẺ nhỏ nhất có 3 chữ số là 101. Kém 101 đi 6 đơn vị là 101 − 6!",
       "paperTipVi": "Số lẻ nhỏ nhất có 3 chữ số = 101 → 101 − 6 = 95.",
       "correctAnswer": "95",
-      "acceptedAnswers": ["95"],
-      "glossaryTerms": ["less-than", "smallest", "odd-number"],
+      "acceptedAnswers": [
+        "95"
+      ],
+      "glossaryTerms": [
+        "less-than",
+        "smallest",
+        "odd-number"
+      ],
       "lessonSteps": [
         {
           "id": "q14-s1",
@@ -589,14 +711,21 @@
       "number": 15,
       "section": "part2",
       "kind": "short-answer",
-      "problemType": "fast-calc",
+      "problemType": "number-sense",
       "promptEn": "Find the difference between the largest 3-distinct-digit number formed from digits 3, 1, 2; and the smallest 2-distinct-digit number formed from digits 2, 8.",
       "promptVi": "Tìm hiệu giữa số lớn nhất có 3 chữ số khác nhau lập từ các chữ số 3, 1, 2 và số nhỏ nhất có 2 chữ số khác nhau lập từ các chữ số 2, 8.",
       "hintVi": "Từ 3, 1, 2 xếp giảm dần để được số lớn nhất: 321. Từ 2, 8 xếp tăng dần để được số nhỏ nhất: 28. Lấy 321 − 28 nhé!",
       "paperTipVi": "Đặt tính trừ trên giấy: 321 − 28 = 293.",
       "correctAnswer": "293",
-      "acceptedAnswers": ["293"],
-      "glossaryTerms": ["difference", "largest", "smallest", "digit"],
+      "acceptedAnswers": [
+        "293"
+      ],
+      "glossaryTerms": [
+        "difference",
+        "largest",
+        "smallest",
+        "digit"
+      ],
       "lessonSteps": [
         {
           "id": "q15-s1",
@@ -623,7 +752,9 @@
           "visual": {
             "kind": "answer-reveal",
             "title": "Kết quả",
-            "lines": ["321 − 28 = 293"],
+            "lines": [
+              "321 − 28 = 293"
+            ],
             "highlight": "Đáp án đúng: 293",
             "badge": "293",
             "tone": "success"
@@ -636,14 +767,19 @@
       "number": 16,
       "section": "part2",
       "kind": "short-answer",
-      "problemType": "cryptarithm",
+      "problemType": "number-sense",
       "promptEn": "Anna wrote a 3-digit number on a paper and gave it to Kevin to read. However, Kevin read the hundreds digit wrong so that the wrong 3-digit number was 800 units less than the correct one. Knowing that the tens digit was 4 and the ones digit was 8. Find Anna's number.",
       "promptVi": "Anna viết một số có 3 chữ số lên giấy đưa Kevin đọc. Tuy nhiên, Kevin đọc nhầm chữ số hàng trăm khiến số đọc nhầm (vẫn là số có 3 chữ số) kém số đúng 800 đơn vị. Biết chữ số hàng chục là 4 và hàng đơn vị là 8. Tìm số Anna đã viết.",
       "hintVi": "Số đọc nhầm vẫn có 3 chữ số nên chữ số hàng trăm của Kevin ít nhất là 1! Kém 800 nghĩa là chữ số hàng trăm đúng hơn hàng trăm nhầm 8 đơn vị: 1 + 8 = 9!",
       "paperTipVi": "Hàng trăm nhầm ≥ 1, hàng trăm đúng ≤ 9, hiệu bằng 8 → duy nhất 9 − 1 = 8! Ghép với 4 và 8 được 948.",
       "correctAnswer": "948",
-      "acceptedAnswers": ["948"],
-      "glossaryTerms": ["digit", "less-than"],
+      "acceptedAnswers": [
+        "948"
+      ],
+      "glossaryTerms": [
+        "digit",
+        "less-than"
+      ],
       "lessonSteps": [
         {
           "id": "q16-s1",
@@ -672,7 +808,10 @@
           "visual": {
             "kind": "answer-reveal",
             "title": "Kết quả",
-            "lines": ["Số của Anna: 948", "Kiểm tra: 948 − 148 = 800 ✓"],
+            "lines": [
+              "Số của Anna: 948",
+              "Kiểm tra: 948 − 148 = 800 ✓"
+            ],
             "highlight": "Đáp án đúng: 948",
             "badge": "948",
             "tone": "success"
@@ -701,7 +840,11 @@
       ],
       "inputType": "text",
       "answerPlaceholder": "VD: 5:55 p.m.",
-      "glossaryTerms": ["bake-decorate", "minute", "finish"],
+      "glossaryTerms": [
+        "bake-decorate",
+        "minute",
+        "finish"
+      ],
       "lessonSteps": [
         {
           "id": "q17-s1",
@@ -744,7 +887,9 @@
           "visual": {
             "kind": "answer-reveal",
             "title": "Giờ hoàn thành",
-            "lines": ["4:00 p.m. + 1 giờ 55 phút = 5:55 p.m."],
+            "lines": [
+              "4:00 p.m. + 1 giờ 55 phút = 5:55 p.m."
+            ],
             "highlight": "Đáp án đúng: 5:55 p.m.",
             "badge": "5:55 p.m.",
             "tone": "success"
@@ -757,15 +902,21 @@
       "number": 18,
       "section": "part2",
       "kind": "short-answer",
-      "problemType": "fast-calc",
+      "problemType": "word-problems",
       "promptEn": "Now Mai is 18 years old. Her mother is 24 years older than her. What is the sum of their ages 3 years later?",
       "promptVi": "Hiện nay Mai 18 tuổi. Mẹ hơn Mai 24 tuổi. Hỏi 3 năm nữa tổng số tuổi của hai mẹ con là bao nhiêu?",
       "hintVi": "Cẩn thận nhé! Sau 3 năm, CẢ HAI người đều tăng thêm 3 tuổi (tổng tăng thêm 6 tuổi)! Hoặc con tính tuổi mỗi người sau 3 năm rồi cộng lại!",
       "paperTipVi": "Hiện nay: Mai 18, Mẹ 42. Sau 3 năm: Mai 21, Mẹ 45 → Tổng = 21 + 45!",
       "correctAnswer": "66",
-      "acceptedAnswers": ["66", "66 years"],
+      "acceptedAnswers": [
+        "66",
+        "66 years"
+      ],
       "answerUnitVi": "tuổi",
-      "glossaryTerms": ["sum", "more-than"],
+      "glossaryTerms": [
+        "sum",
+        "more-than"
+      ],
       "lessonSteps": [
         {
           "id": "q18-s1",
@@ -776,7 +927,9 @@
           "visual": {
             "kind": "equation",
             "title": "Tuổi hiện nay",
-            "lines": ["Mẹ hiện nay = 18 + 24 = 42 (tuổi)"],
+            "lines": [
+              "Mẹ hiện nay = 18 + 24 = 42 (tuổi)"
+            ],
             "tone": "info"
           }
         },
@@ -806,16 +959,24 @@
       "number": 19,
       "section": "part2",
       "kind": "short-answer",
-      "problemType": "fast-calc",
+      "problemType": "number-sense",
       "promptEn": "A teacher wrote a puzzle on the board: \"Add the smallest 2-digit number to the smallest 1-digit odd number. Subtract the sum from one less than the greatest 3-digit number\". Emma said that the answer was 987. Rony said that it was 997. Who was right?",
       "promptVi": "Cô giáo viết một câu đố lên bảng: \"Cộng số nhỏ nhất có 2 chữ số với số lẻ nhỏ nhất có 1 chữ số. Lấy số kém số lớn nhất có 3 chữ số 1 đơn vị trừ đi tổng vừa tìm được\". Emma nói đáp án là 987, Rony nói là 997. Hỏi ai đúng?",
       "hintVi": "Tách từng ý: (1) Số nhỏ nhất có 2 chữ số = 10; (2) Số lẻ nhỏ nhất có 1 chữ số = 1 → Tổng = 11. (3) Kém số lớn nhất có 3 chữ số 1 đơn vị = 999 − 1 = 998. Tính 998 − 11 nhé!",
       "paperTipVi": "998 − (10 + 1) = 998 − 11 = 987 → xem bạn nào nói 987!",
       "correctAnswer": "Emma",
-      "acceptedAnswers": ["Emma", "emma"],
+      "acceptedAnswers": [
+        "Emma",
+        "emma"
+      ],
       "inputType": "text",
       "answerPlaceholder": "Nhập Emma hoặc Rony",
-      "glossaryTerms": ["smallest", "largest", "odd-number", "subtraction"],
+      "glossaryTerms": [
+        "smallest",
+        "largest",
+        "odd-number",
+        "subtraction"
+      ],
       "lessonSteps": [
         {
           "id": "q19-s1",
@@ -865,7 +1026,10 @@
       "hintVi": "Vì 17 vạch đen và trắng xen kẽ nhau, đầu và cuối đều là đen, nên có 9 vạch đen và 8 vạch trắng! Biết có 8 vạch trắng, con sẽ tìm được số vạch đen rộng rồi suy ra số vạch đen hẹp!",
       "paperTipVi": "17 vạch xen kẽ (Đen-Trắng-...-Đen) ⇒ 9 Đen, 8 Trắng. Đen rộng = 8 − 3 = 5 ⇒ Đen hẹp = 9 − 5!",
       "correctAnswer": "4",
-      "acceptedAnswers": ["4", "4 bars"],
+      "acceptedAnswers": [
+        "4",
+        "4 bars"
+      ],
       "answerUnitVi": "vạch",
       "diagram": {
         "type": "svg",
@@ -876,7 +1040,11 @@
         "height": 120,
         "captionVi": "17 vạch đen – trắng xen kẽ, đầu và cuối đều là vạch đen"
       },
-      "glossaryTerms": ["more-than", "total", "pattern"],
+      "glossaryTerms": [
+        "more-than",
+        "total",
+        "pattern"
+      ],
       "lessonSteps": [
         {
           "id": "q20-s1",

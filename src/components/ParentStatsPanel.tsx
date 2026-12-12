@@ -116,7 +116,7 @@ export function ParentStatsPanel({
         <div>
           <h2 className="text-lg sm:text-xl font-extrabold text-slate-900 flex items-center gap-2">
             <BarChart3 className="w-5 h-5 text-indigo-600" />
-            Bảng thống kê 8 Dạng đề (Dành cho Phụ huynh)
+            Bảng thống kê 10 Dạng đề (Dành cho Phụ huynh)
           </h2>
           <p className="text-sm text-slate-600 mt-0.5">
             Tổng hợp tỷ lệ làm đúng cộng dồn xuyên suốt tất cả các đề bé đã làm để phát hiện sớm dạng bài cần ôn thêm.

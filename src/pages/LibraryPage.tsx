@@ -70,7 +70,7 @@ export function LibraryPage({
       <section className="rounded-2xl bg-white border border-slate-200 p-5 sm:p-6 shadow-sm space-y-2">
         <h1 className="text-xl sm:text-2xl font-extrabold text-slate-900 flex items-center gap-2">
           <BookMarked className="w-6 h-6 text-indigo-600" />
-          Thư viện Bí kíp 8 Dạng đề Toán ITMC Lớp 3
+          Thư viện Bí kíp 10 Dạng đề Toán ITMC Lớp 3
         </h1>
         <p className="text-sm text-slate-600">
           Nắm vững dấu hiệu nhận biết tiếng Anh, phương pháp nháp 3 bước trên giấy, bẫy hay gặp và nhảy thẳng vào các câu thực hành.

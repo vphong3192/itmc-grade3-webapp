@@ -182,7 +182,7 @@ export function App() {
     { id: "practice", label: "Luyện tập", icon: PlayCircle },
     { id: "exam", label: "Thi thử", icon: Timer },
     { id: "glossary", label: "Thuật ngữ", icon: BookOpen },
-    { id: "library", label: "8 Dạng đề", icon: BookMarked },
+    { id: "library", label: "10 Dạng đề", icon: BookMarked },
   ];
 
   return (

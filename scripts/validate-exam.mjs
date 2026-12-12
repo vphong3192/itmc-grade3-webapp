@@ -14,7 +14,9 @@ const VALID_SECTIONS = new Set(["part1", "part2", "part3", "bonus"]);
 const VALID_KINDS = new Set(["multiple-choice", "short-answer"]);
 const VALID_PROBLEM_TYPES = new Set([
   "fast-calc",
+  "number-sense",
   "cryptarithm",
+  "word-problems",
   "geometry",
   "time-calendar",
   "measurement",

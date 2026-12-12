@@ -12,7 +12,9 @@ export type QuestionKind = (typeof QUESTION_KINDS)[number];
 
 export const PROBLEM_TYPE_IDS = [
   "fast-calc",
+  "number-sense",
   "cryptarithm",
+  "word-problems",
   "geometry",
   "time-calendar",
   "measurement",

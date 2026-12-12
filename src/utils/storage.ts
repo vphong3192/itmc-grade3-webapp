@@ -508,6 +508,12 @@ export function getAggregatedProblemTypeStats(
   exams: ExamData[]
 ): ProblemTypeAggregateStat[] {
   const guideMap = new Map(PROBLEM_TYPES.map((g) => [g.id, g]));
+  const questionTypeMap = new Map<string, ProblemTypeId>();
+  for (const exam of exams) {
+    for (const q of exam.questions) {
+      questionTypeMap.set(`${exam.id}:${q.id}`, q.problemType);
+    }
+  }
 
   return PROBLEM_TYPE_IDS.map((typeId) => {
     const guide = guideMap.get(typeId);
@@ -525,7 +531,9 @@ export function getAggregatedProblemTypeStats(
 
     for (const [examId, examProg] of Object.entries(data.exams)) {
       for (const rec of Object.values(examProg.practice)) {
-        if (rec.problemType !== typeId) continue;
+        const effectiveType =
+          questionTypeMap.get(`${examId}:${rec.questionId}`) ?? rec.problemType;
+        if (effectiveType !== typeId) continue;
         totalAttempts += rec.attempts;
         totalCorrect += rec.correctAttempts;
         if (rec.solved) {
@@ -535,7 +543,9 @@ export function getAggregatedProblemTypeStats(
 
       for (const attempt of examProg.examAttempts) {
         for (const q of attempt.questions) {
-          if (q.problemType !== typeId) continue;
+          const effectiveType =
+            questionTypeMap.get(`${examId}:${q.questionId}`) ?? q.problemType;
+          if (effectiveType !== typeId) continue;
           if (q.status === "blank") continue;
           totalAttempts += 1;
           if (q.status === "correct") {

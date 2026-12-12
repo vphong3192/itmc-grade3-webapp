@@ -16,8 +16,15 @@
       "id": "part1",
       "titleEn": "Part I (Questions 1 – 12)",
       "titleVi": "Phần I: Khởi động (Câu 1 – 12)",
-      "questionRange": [1, 12],
-      "scoring": { "correct": 4, "blank": 1, "incorrect": 0 },
+      "questionRange": [
+        1,
+        12
+      ],
+      "scoring": {
+        "correct": 4,
+        "blank": 1,
+        "incorrect": 0
+      },
       "instructionsEn": "For question 1 – 12, each correct answer is worth 4 points, 1 point for a blank answer, and 0 point for each incorrect answer.",
       "instructionsVi": "Câu 1 – 12: Trả lời đúng được +4 điểm, bỏ trống được +1 điểm, trả lời sai 0 điểm."
     },
@@ -25,8 +32,15 @@
       "id": "part2",
       "titleEn": "Part II (Questions 13 – 24)",
       "titleVi": "Phần II: Tăng tốc (Câu 13 – 24)",
-      "questionRange": [13, 24],
-      "scoring": { "correct": 6, "blank": 1.5, "incorrect": 0 },
+      "questionRange": [
+        13,
+        24
+      ],
+      "scoring": {
+        "correct": 6,
+        "blank": 1.5,
+        "incorrect": 0
+      },
       "instructionsEn": "For question 13 – 24, each correct answer is worth 6 points, 1.5 point for a blank answer, and 0 point for each incorrect answer.",
       "instructionsVi": "Câu 13 – 24: Trả lời đúng được +6 điểm, bỏ trống được +1.5 điểm, trả lời sai 0 điểm."
     },
@@ -34,8 +48,15 @@
       "id": "part3",
       "titleEn": "Part III (Questions 25 – 29)",
       "titleVi": "Phần III: Về đích (Câu 25 – 29)",
-      "questionRange": [25, 29],
-      "scoring": { "correct": 7, "blank": 0, "incorrect": 0 },
+      "questionRange": [
+        25,
+        29
+      ],
+      "scoring": {
+        "correct": 7,
+        "blank": 0,
+        "incorrect": 0
+      },
       "instructionsEn": "For questions 25 – 29, each correct answer is worth 7 points and 0 point for each incorrect or blank answer.",
       "instructionsVi": "Câu 25 – 29 (Điền số nguyên): Trả lời đúng được +7 điểm, sai hoặc bỏ trống 0 điểm."
     },
@@ -43,8 +64,15 @@
       "id": "bonus",
       "titleEn": "Bonus Question (Question 30)",
       "titleVi": "Câu Bonus: Siêu thử thách (Câu 30)",
-      "questionRange": [30, 30],
-      "scoring": { "correct": 20, "blank": 0, "incorrect": -7 },
+      "questionRange": [
+        30,
+        30
+      ],
+      "scoring": {
+        "correct": 20,
+        "blank": 0,
+        "incorrect": -7
+      },
       "instructionsEn": "Student may or may not give the answer. A correct answer is worth 20 points. An incorrect answer is lost 7 points and 0 point for blank answer.",
       "instructionsVi": "Câu tùy chọn: Đúng được +20 điểm, SAI BỊ TRỪ 7 điểm, bỏ trống 0 điểm."
     }
@@ -56,7 +84,11 @@
       "titleVi": "Thông tin chung dùng cho Câu 22 đến Câu 24 (World Cup 2018)",
       "bodyEn": "At the 2018 FIFA world cup tournaments, the 32 teams were drawn into 8 groups A, B, C, D, E, F, G, and H of 4 teams. In the first round any two teams played together only one match. Each match the winner got 3 points, no point for the loser. If a match ended in a tie, each team got 1 point. After the first round ended, the first two teams with highest points in each groups would enter to the second round.",
       "bodyVi": "Tại giải bóng đá World Cup 2018, 32 đội tuyển được chia vào 8 bảng A, B, C, D, E, F, G và H, mỗi bảng gồm 4 đội. Ở vòng bảng thứ nhất, hai đội bất kỳ trong cùng bảng đấu với nhau đúng 1 trận. Mỗi trận đội thắng được 3 điểm, đội thua 0 điểm; nếu hòa nhau thì mỗi đội được 1 điểm. Kết thúc vòng 1, hai đội có điểm cao nhất mỗi bảng sẽ bước vào vòng hai.",
-      "questionNumbers": [22, 23, 24]
+      "questionNumbers": [
+        22,
+        23,
+        24
+      ]
     }
   ],
   "questions": [
@@ -71,14 +103,32 @@
       "hintVi": "Con hãy thử kiểm tra chữ số hàng đơn vị trước, rồi đặt tính hàng chục để loại nhanh các đáp án sai nhé!",
       "paperTipVi": "Lấy giấy bút đặt tính trừ theo cột dọc từng phép tính hoặc kiểm tra chữ số tận cùng trước cho thật nhanh nhé!",
       "options": [
-        { "key": "A", "textEn": "2561 – 2018" },
-        { "key": "B", "textEn": "2562 – 2019" },
-        { "key": "C", "textEn": "2571 – 2008" },
-        { "key": "D", "textEn": "2661 – 2118" },
-        { "key": "E", "textEn": "2551 – 2008" }
+        {
+          "key": "A",
+          "textEn": "2561 – 2018"
+        },
+        {
+          "key": "B",
+          "textEn": "2562 – 2019"
+        },
+        {
+          "key": "C",
+          "textEn": "2571 – 2008"
+        },
+        {
+          "key": "D",
+          "textEn": "2661 – 2118"
+        },
+        {
+          "key": "E",
+          "textEn": "2551 – 2008"
+        }
       ],
       "correctAnswer": "C",
-      "glossaryTerms": ["subtraction", "difference"],
+      "glossaryTerms": [
+        "subtraction",
+        "difference"
+      ],
       "lessonSteps": [
         {
           "id": "q01-s1",
@@ -145,14 +195,64 @@
       "hintVi": "Có 2 điều kiện: TẤT CẢ đều là số chẵn (tận cùng 0, 2, 4, 6, 8) VÀ tổng cộng lại bằng 100!",
       "paperTipVi": "Gạch bỏ ngay phương án có chứa số lẻ trên giấy nháp, rồi ghép cặp số tròn chục để tính tổng!",
       "options": [
-        { "key": "A", "textEn": "20, 42, 21, 22", "numberBoxes": [20, 42, 21, 22] },
-        { "key": "B", "textEn": "42, 20, 22, 24", "numberBoxes": [42, 20, 22, 24] },
-        { "key": "C", "textEn": "42, 20, 36, 17", "numberBoxes": [42, 20, 36, 17] },
-        { "key": "D", "textEn": "18, 36, 20, 42", "numberBoxes": [18, 36, 20, 42] },
-        { "key": "E", "textEn": "24, 18, 36, 22", "numberBoxes": [24, 18, 36, 22] }
+        {
+          "key": "A",
+          "textEn": "20, 42, 21, 22",
+          "numberBoxes": [
+            20,
+            42,
+            21,
+            22
+          ]
+        },
+        {
+          "key": "B",
+          "textEn": "42, 20, 22, 24",
+          "numberBoxes": [
+            42,
+            20,
+            22,
+            24
+          ]
+        },
+        {
+          "key": "C",
+          "textEn": "42, 20, 36, 17",
+          "numberBoxes": [
+            42,
+            20,
+            36,
+            17
+          ]
+        },
+        {
+          "key": "D",
+          "textEn": "18, 36, 20, 42",
+          "numberBoxes": [
+            18,
+            36,
+            20,
+            42
+          ]
+        },
+        {
+          "key": "E",
+          "textEn": "24, 18, 36, 22",
+          "numberBoxes": [
+            24,
+            18,
+            36,
+            22
+          ]
+        }
       ],
       "correctAnswer": "E",
-      "glossaryTerms": ["even-number", "odd-number", "sum", "set"],
+      "glossaryTerms": [
+        "even-number",
+        "odd-number",
+        "sum",
+        "set"
+      ],
       "lessonSteps": [
         {
           "id": "q02-s1",
@@ -218,14 +318,33 @@
       "hintVi": "Muốn tìm thừa số chưa biết □, ta lấy tích 4 608 chia cho 9, rồi so sánh với 5 phép nhân A–E.",
       "paperTipVi": "Đặt phép chia 4608 : 9 ra nháp thật cẩn thận nhé! Sau đó nhẩm nhanh chữ số tận cùng của các tích A–E.",
       "options": [
-        { "key": "A", "textEn": "4 × 64" },
-        { "key": "B", "textEn": "8 × 32" },
-        { "key": "C", "textEn": "12 × 32" },
-        { "key": "D", "textEn": "12 × 64" },
-        { "key": "E", "textEn": "16 × 32" }
+        {
+          "key": "A",
+          "textEn": "4 × 64"
+        },
+        {
+          "key": "B",
+          "textEn": "8 × 32"
+        },
+        {
+          "key": "C",
+          "textEn": "12 × 32"
+        },
+        {
+          "key": "D",
+          "textEn": "12 × 64"
+        },
+        {
+          "key": "E",
+          "textEn": "16 × 32"
+        }
       ],
       "correctAnswer": "E",
-      "glossaryTerms": ["product", "value", "equal-to"],
+      "glossaryTerms": [
+        "product",
+        "value",
+        "equal-to"
+      ],
       "lessonSteps": [
         {
           "id": "q03-s1",
@@ -299,14 +418,36 @@
         "altVi": "Hình chữ nhật ABCD chia thành hình vuông AEFD (cạnh 5) và hình chữ nhật BCFE (rộng 4)"
       },
       "options": [
-        { "key": "A", "textEn": "16" },
-        { "key": "B", "textEn": "18" },
-        { "key": "C", "textEn": "20" },
-        { "key": "D", "textEn": "24" },
-        { "key": "E", "textEn": "25" }
+        {
+          "key": "A",
+          "textEn": "16"
+        },
+        {
+          "key": "B",
+          "textEn": "18"
+        },
+        {
+          "key": "C",
+          "textEn": "20"
+        },
+        {
+          "key": "D",
+          "textEn": "24"
+        },
+        {
+          "key": "E",
+          "textEn": "25"
+        }
       ],
       "correctAnswer": "B",
-      "glossaryTerms": ["rectangle", "square", "perimeter", "length-of-side", "respectively", "obtain"],
+      "glossaryTerms": [
+        "rectangle",
+        "square",
+        "perimeter",
+        "length-of-side",
+        "respectively",
+        "obtain"
+      ],
       "lessonSteps": [
         {
           "id": "q04-s1",
@@ -323,7 +464,9 @@
               "altEn": "Rectangle ABCD",
               "altVi": "Hình chữ nhật ABCD với EF = 5"
             },
-            "lines": ["Vì AEFD là hình vuông nên EF = AE = 5."],
+            "lines": [
+              "Vì AEFD là hình vuông nên EF = AE = 5."
+            ],
             "tone": "info"
           }
         },
@@ -352,7 +495,9 @@
           "visual": {
             "kind": "answer-reveal",
             "title": "Tính chu vi",
-            "lines": ["Chu vi BCFE = (5 + 4) × 2 = 9 × 2 = 18"],
+            "lines": [
+              "Chu vi BCFE = (5 + 4) × 2 = 9 × 2 = 18"
+            ],
             "highlight": "Đáp án đúng: B",
             "badge": "B. 18",
             "tone": "success"
@@ -377,14 +522,43 @@
         "altVi": "Ba hình tứ giác: hình vuông (square), hình chữ nhật (rectangle), hình cánh diều (kite)"
       },
       "options": [
-        { "key": "A", "textEn": "square, rectangle, kite", "textVi": "hình vuông, hình chữ nhật, hình cánh diều" },
-        { "key": "B", "textEn": "rectangle, kite, square", "textVi": "hình chữ nhật, hình cánh diều, hình vuông" },
-        { "key": "C", "textEn": "kite, rectangle, square", "textVi": "hình cánh diều, hình chữ nhật, hình vuông" },
-        { "key": "D", "textEn": "square, kite, rectangle", "textVi": "hình vuông, hình cánh diều, hình chữ nhật" },
-        { "key": "E", "textEn": "the 3 quadrilaterals have the same number of lines of symmetry", "textVi": "cả 3 hình tứ giác có số trục đối xứng bằng nhau" }
+        {
+          "key": "A",
+          "textEn": "square, rectangle, kite",
+          "textVi": "hình vuông, hình chữ nhật, hình cánh diều"
+        },
+        {
+          "key": "B",
+          "textEn": "rectangle, kite, square",
+          "textVi": "hình chữ nhật, hình cánh diều, hình vuông"
+        },
+        {
+          "key": "C",
+          "textEn": "kite, rectangle, square",
+          "textVi": "hình cánh diều, hình chữ nhật, hình vuông"
+        },
+        {
+          "key": "D",
+          "textEn": "square, kite, rectangle",
+          "textVi": "hình vuông, hình cánh diều, hình chữ nhật"
+        },
+        {
+          "key": "E",
+          "textEn": "the 3 quadrilaterals have the same number of lines of symmetry",
+          "textVi": "cả 3 hình tứ giác có số trục đối xứng bằng nhau"
+        }
       ],
       "correctAnswer": "A",
-      "glossaryTerms": ["quadrilateral", "line-of-symmetry", "decreasing-order", "square", "rectangle", "kite", "figure", "same"],
+      "glossaryTerms": [
+        "quadrilateral",
+        "line-of-symmetry",
+        "decreasing-order",
+        "square",
+        "rectangle",
+        "kite",
+        "figure",
+        "same"
+      ],
       "lessonSteps": [
         {
           "id": "q05-s1",
@@ -412,11 +586,23 @@
             "title": "Bảng số trục đối xứng",
             "diagram": {
               "type": "table",
-              "headers": ["Hình (Shape)", "Số trục đối xứng"],
+              "headers": [
+                "Hình (Shape)",
+                "Số trục đối xứng"
+              ],
               "rows": [
-                ["Square (Hình vuông)", 4],
-                ["Rectangle (Hình chữ nhật)", 2],
-                ["Kite (Hình cánh diều)", 1]
+                [
+                  "Square (Hình vuông)",
+                  4
+                ],
+                [
+                  "Rectangle (Hình chữ nhật)",
+                  2
+                ],
+                [
+                  "Kite (Hình cánh diều)",
+                  1
+                ]
               ]
             },
             "tone": "tip"
@@ -431,7 +617,9 @@
           "visual": {
             "kind": "answer-reveal",
             "title": "Thứ tự giảm dần",
-            "lines": ["4 (square) > 2 (rectangle) > 1 (kite)"],
+            "lines": [
+              "4 (square) > 2 (rectangle) > 1 (kite)"
+            ],
             "highlight": "Đáp án đúng: A",
             "badge": "A. square, rectangle, kite",
             "tone": "success"
@@ -456,14 +644,36 @@
         "altVi": "10 hình học xếp thành 2 hàng (hình vuông, tam giác, tứ giác, hình tròn, các đa giác lồi và lõm)"
       },
       "options": [
-        { "key": "A", "textEn": "4" },
-        { "key": "B", "textEn": "5" },
-        { "key": "C", "textEn": "6" },
-        { "key": "D", "textEn": "7" },
-        { "key": "E", "textEn": "8" }
+        {
+          "key": "A",
+          "textEn": "4"
+        },
+        {
+          "key": "B",
+          "textEn": "5"
+        },
+        {
+          "key": "C",
+          "textEn": "6"
+        },
+        {
+          "key": "D",
+          "textEn": "7"
+        },
+        {
+          "key": "E",
+          "textEn": "8"
+        }
       ],
       "correctAnswer": "B",
-      "glossaryTerms": ["polygon", "even-number", "odd-number", "length-of-side", "geometric-shape", "circle"],
+      "glossaryTerms": [
+        "polygon",
+        "even-number",
+        "odd-number",
+        "length-of-side",
+        "geometric-shape",
+        "circle"
+      ],
       "lessonSteps": [
         {
           "id": "q06-s1",
@@ -492,13 +702,37 @@
             "title": "Kiểm tra hàng trên",
             "diagram": {
               "type": "table",
-              "headers": ["Hình", "Số cạnh", "Chẵn?"],
+              "headers": [
+                "Hình",
+                "Số cạnh",
+                "Chẵn?"
+              ],
               "rows": [
-                ["1. Hình vuông", "4", "Có ✓"],
-                ["2. Tam giác", "3", "Không"],
-                ["3. Tứ giác vát đỉnh", "4", "Có ✓"],
-                ["4. Hình tròn", "Không phải đa giác", "Loại"],
-                ["5. Tứ giác nghiêng", "4", "Có ✓"]
+                [
+                  "1. Hình vuông",
+                  "4",
+                  "Có ✓"
+                ],
+                [
+                  "2. Tam giác",
+                  "3",
+                  "Không"
+                ],
+                [
+                  "3. Tứ giác vát đỉnh",
+                  "4",
+                  "Có ✓"
+                ],
+                [
+                  "4. Hình tròn",
+                  "Không phải đa giác",
+                  "Loại"
+                ],
+                [
+                  "5. Tứ giác nghiêng",
+                  "4",
+                  "Có ✓"
+                ]
               ]
             },
             "tone": "tip"
@@ -536,14 +770,39 @@
       "hintVi": "Tháng 8 có 31 ngày. Từ ngày 5/8 đến 5/9 cách nhau đúng 31 ngày. Một tuần có 7 ngày, vậy 31 chia 7 dư mấy ngày nhỉ?",
       "paperTipVi": "Viết ra giấy số ngày của tháng 8 (31 ngày), rồi lấy 31 : 7 xem dư bao nhiêu ngày để đếm tiếp từ Chủ nhật!",
       "options": [
-        { "key": "A", "textEn": "Monday", "textVi": "Thứ Hai" },
-        { "key": "B", "textEn": "Tuesday", "textVi": "Thứ Ba" },
-        { "key": "C", "textEn": "Wednesday", "textVi": "Thứ Tư" },
-        { "key": "D", "textEn": "Thursday", "textVi": "Thứ Năm" },
-        { "key": "E", "textEn": "Friday", "textVi": "Thứ Sáu" }
+        {
+          "key": "A",
+          "textEn": "Monday",
+          "textVi": "Thứ Hai"
+        },
+        {
+          "key": "B",
+          "textEn": "Tuesday",
+          "textVi": "Thứ Ba"
+        },
+        {
+          "key": "C",
+          "textEn": "Wednesday",
+          "textVi": "Thứ Tư"
+        },
+        {
+          "key": "D",
+          "textEn": "Thursday",
+          "textVi": "Thứ Năm"
+        },
+        {
+          "key": "E",
+          "textEn": "Friday",
+          "textVi": "Thứ Sáu"
+        }
       ],
       "correctAnswer": "C",
-      "glossaryTerms": ["august-september", "day-of-week", "remainder", "suppose"],
+      "glossaryTerms": [
+        "august-september",
+        "day-of-week",
+        "remainder",
+        "suppose"
+      ],
       "lessonSteps": [
         {
           "id": "q07-s1",
@@ -576,13 +835,33 @@
               "max": 31,
               "step": 7,
               "marks": [
-                { "value": 0, "label": "5/8 (CN)" },
-                { "value": 28, "label": "+4 tuần (CN)" },
-                { "value": 31, "label": "5/9 (Thứ 4)", "highlight": true }
+                {
+                  "value": 0,
+                  "label": "5/8 (CN)"
+                },
+                {
+                  "value": 28,
+                  "label": "+4 tuần (CN)"
+                },
+                {
+                  "value": 31,
+                  "label": "5/9 (Thứ 4)",
+                  "highlight": true
+                }
               ],
               "jumps": [
-                { "from": 0, "to": 28, "label": "+28 ngày (4 tuần)", "color": "#2563eb" },
-                { "from": 28, "to": 31, "label": "+3 ngày", "color": "#d97706" }
+                {
+                  "from": 0,
+                  "to": 28,
+                  "label": "+28 ngày (4 tuần)",
+                  "color": "#2563eb"
+                },
+                {
+                  "from": 28,
+                  "to": 31,
+                  "label": "+3 ngày",
+                  "color": "#d97706"
+                }
               ]
             },
             "tone": "tip"
@@ -597,7 +876,9 @@
           "visual": {
             "kind": "answer-reveal",
             "title": "Đếm tiếp số ngày dư",
-            "lines": ["Chủ nhật → Thứ Hai (+1) → Thứ Ba (+2) → Thứ Tư (+3)"],
+            "lines": [
+              "Chủ nhật → Thứ Hai (+1) → Thứ Ba (+2) → Thứ Tư (+3)"
+            ],
             "highlight": "Đáp án đúng: C",
             "badge": "C. Wednesday (Thứ Tư)",
             "tone": "success"
@@ -616,14 +897,35 @@
       "hintVi": "Hãy đổi 75 phút thành 1 giờ và mấy phút trước, hoặc cộng 20 phút cho tròn 12:00 rồi cộng nốt phần còn lại!",
       "paperTipVi": "Vẽ 1 đoạn thẳng thời gian trên giấy: 11:40 ──(+20 phút)──▶ 12:00 ──(+? phút)──▶ giờ đến!",
       "options": [
-        { "key": "A", "textEn": "12:15" },
-        { "key": "B", "textEn": "12:45" },
-        { "key": "C", "textEn": "12:55" },
-        { "key": "D", "textEn": "13:05" },
-        { "key": "E", "textEn": "13:15" }
+        {
+          "key": "A",
+          "textEn": "12:15"
+        },
+        {
+          "key": "B",
+          "textEn": "12:45"
+        },
+        {
+          "key": "C",
+          "textEn": "12:55"
+        },
+        {
+          "key": "D",
+          "textEn": "13:05"
+        },
+        {
+          "key": "E",
+          "textEn": "13:15"
+        }
       ],
       "correctAnswer": "C",
-      "glossaryTerms": ["depart", "destination", "minute", "reach", "station"],
+      "glossaryTerms": [
+        "depart",
+        "destination",
+        "minute",
+        "reach",
+        "station"
+      ],
       "lessonSteps": [
         {
           "id": "q08-s1",
@@ -656,13 +958,33 @@
               "max": 80,
               "step": 20,
               "marks": [
-                { "value": 0, "label": "11:40" },
-                { "value": 60, "label": "12:40" },
-                { "value": 75, "label": "12:55", "highlight": true }
+                {
+                  "value": 0,
+                  "label": "11:40"
+                },
+                {
+                  "value": 60,
+                  "label": "12:40"
+                },
+                {
+                  "value": 75,
+                  "label": "12:55",
+                  "highlight": true
+                }
               ],
               "jumps": [
-                { "from": 0, "to": 60, "label": "+1 giờ (60p)", "color": "#2563eb" },
-                { "from": 60, "to": 75, "label": "+15 phút", "color": "#16a34a" }
+                {
+                  "from": 0,
+                  "to": 60,
+                  "label": "+1 giờ (60p)",
+                  "color": "#2563eb"
+                },
+                {
+                  "from": 60,
+                  "to": 75,
+                  "label": "+15 phút",
+                  "color": "#16a34a"
+                }
               ]
             },
             "tone": "tip"
@@ -677,7 +999,9 @@
           "visual": {
             "kind": "answer-reveal",
             "title": "Kết quả",
-            "lines": ["11:40 + 75 phút = 12:55"],
+            "lines": [
+              "11:40 + 75 phút = 12:55"
+            ],
             "highlight": "Đáp án đúng: C",
             "badge": "C. 12:55",
             "tone": "success"
@@ -696,14 +1020,34 @@
       "hintVi": "Đội 1 đấu với 9 đội kia (9 trận). Đội 2 đã đấu với Đội 1 rồi, nên chỉ cần đấu thêm với 8 đội còn lại thôi!",
       "paperTipVi": "Viết dãy tổng 9 + 8 + 7 + ... + 1 ra giấy rồi ghép từng cặp có tổng bằng 10 để cộng cho thật nhanh!",
       "options": [
-        { "key": "A", "textEn": "10" },
-        { "key": "B", "textEn": "40" },
-        { "key": "C", "textEn": "20" },
-        { "key": "D", "textEn": "45" },
-        { "key": "E", "textEn": "50" }
+        {
+          "key": "A",
+          "textEn": "10"
+        },
+        {
+          "key": "B",
+          "textEn": "40"
+        },
+        {
+          "key": "C",
+          "textEn": "20"
+        },
+        {
+          "key": "D",
+          "textEn": "45"
+        },
+        {
+          "key": "E",
+          "textEn": "50"
+        }
       ],
       "correctAnswer": "D",
-      "glossaryTerms": ["team", "match", "exactly", "tournament-league"],
+      "glossaryTerms": [
+        "team",
+        "match",
+        "exactly",
+        "tournament-league"
+      ],
       "lessonSteps": [
         {
           "id": "q09-s1",
@@ -749,7 +1093,9 @@
           "visual": {
             "kind": "answer-reveal",
             "title": "Kết quả",
-            "lines": ["Số trận đấu = 45 trận"],
+            "lines": [
+              "Số trận đấu = 45 trận"
+            ],
             "highlight": "Đáp án đúng: D",
             "badge": "D. 45",
             "tone": "success"
@@ -769,26 +1115,64 @@
       "paperTipVi": "Ghi ngay số bò thật của A, B, C (45, 15, 30) ra giấy trước khi đọc các đáp án A–E nhé!",
       "diagram": {
         "type": "picture-chart",
-        "headers": ["Farm", "Number of cows"],
+        "headers": [
+          "Farm",
+          "Number of cows"
+        ],
         "icon": "cow",
         "iconValue": 15,
         "unitLabelEn": "cows",
         "unitLabelVi": "con bò",
         "rows": [
-          { "label": "A", "count": 3 },
-          { "label": "B", "count": 1 },
-          { "label": "C", "count": 2 }
+          {
+            "label": "A",
+            "count": 3
+          },
+          {
+            "label": "B",
+            "count": 1
+          },
+          {
+            "label": "C",
+            "count": 2
+          }
         ]
       },
       "options": [
-        { "key": "A", "textEn": "Farm A has 3 cows", "textVi": "Trang trại A có 3 con bò" },
-        { "key": "B", "textEn": "Farm C has 20 cows", "textVi": "Trang trại C có 20 con bò" },
-        { "key": "C", "textEn": "Farm B has 10 cows.", "textVi": "Trang trại B có 10 con bò." },
-        { "key": "D", "textEn": "Farm C has 15 cows more than Farm B.", "textVi": "Trang trại C có nhiều hơn trang trại B 15 con bò." },
-        { "key": "E", "textEn": "Farm A has the smallest numbers of cows.", "textVi": "Trang trại A có số bò ít nhất." }
+        {
+          "key": "A",
+          "textEn": "Farm A has 3 cows",
+          "textVi": "Trang trại A có 3 con bò"
+        },
+        {
+          "key": "B",
+          "textEn": "Farm C has 20 cows",
+          "textVi": "Trang trại C có 20 con bò"
+        },
+        {
+          "key": "C",
+          "textEn": "Farm B has 10 cows.",
+          "textVi": "Trang trại B có 10 con bò."
+        },
+        {
+          "key": "D",
+          "textEn": "Farm C has 15 cows more than Farm B.",
+          "textVi": "Trang trại C có nhiều hơn trang trại B 15 con bò."
+        },
+        {
+          "key": "E",
+          "textEn": "Farm A has the smallest numbers of cows.",
+          "textVi": "Trang trại A có số bò ít nhất."
+        }
       ],
       "correctAnswer": "D",
-      "glossaryTerms": ["picture-chart", "represent", "true-statement", "more-than", "smallest"],
+      "glossaryTerms": [
+        "picture-chart",
+        "represent",
+        "true-statement",
+        "more-than",
+        "smallest"
+      ],
       "lessonSteps": [
         {
           "id": "q10-s1",
@@ -839,27 +1223,72 @@
       "paperTipVi": "Đặt tính cộng 5 số (139, 135, 136, 138, 140) thẳng hàng ra giấy nháp, hoặc tính phần dư so với 130 cho thật gọn!",
       "diagram": {
         "type": "table",
-        "headers": ["Grade", "Number of students"],
-        "rows": [
-          [1, 139],
-          [2, 135],
-          [3, "?"],
-          [4, 136],
-          [5, 138],
-          [6, 140]
+        "headers": [
+          "Grade",
+          "Number of students"
         ],
-        "footerRow": ["Total", 826],
-        "highlightRows": [2]
+        "rows": [
+          [
+            1,
+            139
+          ],
+          [
+            2,
+            135
+          ],
+          [
+            3,
+            "?"
+          ],
+          [
+            4,
+            136
+          ],
+          [
+            5,
+            138
+          ],
+          [
+            6,
+            140
+          ]
+        ],
+        "footerRow": [
+          "Total",
+          826
+        ],
+        "highlightRows": [
+          2
+        ]
       },
       "options": [
-        { "key": "A", "textEn": "135" },
-        { "key": "B", "textEn": "136" },
-        { "key": "C", "textEn": "137" },
-        { "key": "D", "textEn": "138" },
-        { "key": "E", "textEn": "139" }
+        {
+          "key": "A",
+          "textEn": "135"
+        },
+        {
+          "key": "B",
+          "textEn": "136"
+        },
+        {
+          "key": "C",
+          "textEn": "137"
+        },
+        {
+          "key": "D",
+          "textEn": "138"
+        },
+        {
+          "key": "E",
+          "textEn": "139"
+        }
       ],
       "correctAnswer": "D",
-      "glossaryTerms": ["table", "total", "primary-school-grade"],
+      "glossaryTerms": [
+        "table",
+        "total",
+        "primary-school-grade"
+      ],
       "lessonSteps": [
         {
           "id": "q11-s1",
@@ -903,7 +1332,9 @@
           "visual": {
             "kind": "answer-reveal",
             "title": "Tìm số học sinh khối 3",
-            "lines": ["826 − 688 = 138 học sinh"],
+            "lines": [
+              "826 − 688 = 138 học sinh"
+            ],
             "highlight": "Đáp án đúng: D",
             "badge": "D. 138",
             "tone": "success"
@@ -922,14 +1353,38 @@
       "hintVi": "Trong túi có màu nào NHIỀU viên bi nhất thì nhắm mắt bốc sẽ dễ trúng màu đó nhất!",
       "paperTipVi": "Gạch chân từng cặp số + tên màu trong đề rồi so sánh xem số nào lớn nhất nhé.",
       "options": [
-        { "key": "A", "textEn": "green", "textVi": "xanh lá" },
-        { "key": "B", "textEn": "yellow", "textVi": "vàng" },
-        { "key": "C", "textEn": "red", "textVi": "đỏ" },
-        { "key": "D", "textEn": "blue", "textVi": "xanh dương" },
-        { "key": "E", "textEn": "white", "textVi": "trắng" }
+        {
+          "key": "A",
+          "textEn": "green",
+          "textVi": "xanh lá"
+        },
+        {
+          "key": "B",
+          "textEn": "yellow",
+          "textVi": "vàng"
+        },
+        {
+          "key": "C",
+          "textEn": "red",
+          "textVi": "đỏ"
+        },
+        {
+          "key": "D",
+          "textEn": "blue",
+          "textVi": "xanh dương"
+        },
+        {
+          "key": "E",
+          "textEn": "white",
+          "textVi": "trắng"
+        }
       ],
       "correctAnswer": "A",
-      "glossaryTerms": ["most-possible-chance", "draw-pick", "marble"],
+      "glossaryTerms": [
+        "most-possible-chance",
+        "draw-pick",
+        "marble"
+      ],
       "lessonSteps": [
         {
           "id": "q12-s1",
@@ -943,11 +1398,31 @@
             "diagram": {
               "type": "bar-model",
               "bars": [
-                { "label": "Green (Xanh lá)", "value": 7, "color": "#4ade80" },
-                { "label": "Yellow (Vàng)", "value": 4, "color": "#facc15" },
-                { "label": "Red (Đỏ)", "value": 3, "color": "#f87171" },
-                { "label": "White (Trắng)", "value": 2, "color": "#e2e8f0" },
-                { "label": "Blue (Xanh dương)", "value": 1, "color": "#60a5fa" }
+                {
+                  "label": "Green (Xanh lá)",
+                  "value": 7,
+                  "color": "#4ade80"
+                },
+                {
+                  "label": "Yellow (Vàng)",
+                  "value": 4,
+                  "color": "#facc15"
+                },
+                {
+                  "label": "Red (Đỏ)",
+                  "value": 3,
+                  "color": "#f87171"
+                },
+                {
+                  "label": "White (Trắng)",
+                  "value": 2,
+                  "color": "#e2e8f0"
+                },
+                {
+                  "label": "Blue (Xanh dương)",
+                  "value": 1,
+                  "color": "#60a5fa"
+                }
               ]
             },
             "tone": "info"
@@ -962,7 +1437,9 @@
           "visual": {
             "kind": "answer-reveal",
             "title": "Kết luận",
-            "lines": ["7 > 4 > 3 > 2 > 1 → Bi màu xanh lá (green) nhiều nhất."],
+            "lines": [
+              "7 > 4 > 3 > 2 > 1 → Bi màu xanh lá (green) nhiều nhất."
+            ],
             "highlight": "Đáp án đúng: A",
             "badge": "A. green",
             "tone": "success"
@@ -981,14 +1458,32 @@
       "hintVi": "Thay vì cộng thẳng dễ nhầm, hãy bù thêm 1 vào mỗi số: 9 = 10 − 1, 99 = 100 − 1, ...",
       "paperTipVi": "Viết trên giấy: (10 + 100 + 1000 + 10000 + 100000) trừ đi 5 đơn vị xem ra số nào nhé!",
       "options": [
-        { "key": "A", "textEn": "0" },
-        { "key": "B", "textEn": "1" },
-        { "key": "C", "textEn": "2" },
-        { "key": "D", "textEn": "3" },
-        { "key": "E", "textEn": "4" }
+        {
+          "key": "A",
+          "textEn": "0"
+        },
+        {
+          "key": "B",
+          "textEn": "1"
+        },
+        {
+          "key": "C",
+          "textEn": "2"
+        },
+        {
+          "key": "D",
+          "textEn": "3"
+        },
+        {
+          "key": "E",
+          "textEn": "4"
+        }
       ],
       "correctAnswer": "A",
-      "glossaryTerms": ["sum", "digit"],
+      "glossaryTerms": [
+        "sum",
+        "digit"
+      ],
       "lessonSteps": [
         {
           "id": "q13-s1",
@@ -1031,7 +1526,9 @@
           "visual": {
             "kind": "answer-reveal",
             "title": "Đếm chữ số 9",
-            "lines": ["Các chữ số của N = 111 105 là: 1, 1, 1, 1, 0, 5 → Không có số 9 nào!"],
+            "lines": [
+              "Các chữ số của N = 111 105 là: 1, 1, 1, 1, 0, 5 → Không có số 9 nào!"
+            ],
             "highlight": "Đáp án đúng: A",
             "badge": "A. 0",
             "tone": "success"
@@ -1050,14 +1547,41 @@
       "hintVi": "Hãy đặt phép cộng theo cột dọc từ phải sang trái: bắt đầu từ cột đơn vị (3 + 9 + c tận cùng bằng 0)!",
       "paperTipVi": "Viết 3 số thành 3 hàng dọc thẳng cột trăm – chục – đơn vị, rồi ghi nhớ thật cẩn thận số nhớ sang cột bên trái!",
       "options": [
-        { "key": "A", "textEn": "b is 1 greater than a.", "textVi": "b lớn hơn a là 1." },
-        { "key": "B", "textEn": "The sum of a, b, and c equals 18.", "textVi": "Tổng của a, b và c bằng 18." },
-        { "key": "C", "textEn": "a is 5 less than c.", "textVi": "a kém c là 5." },
-        { "key": "D", "textEn": "b is 4 and c is 8.", "textVi": "b bằng 4 và c bằng 8." },
-        { "key": "E", "textEn": "None of these.", "textVi": "Không có câu nào đúng." }
+        {
+          "key": "A",
+          "textEn": "b is 1 greater than a.",
+          "textVi": "b lớn hơn a là 1."
+        },
+        {
+          "key": "B",
+          "textEn": "The sum of a, b, and c equals 18.",
+          "textVi": "Tổng của a, b và c bằng 18."
+        },
+        {
+          "key": "C",
+          "textEn": "a is 5 less than c.",
+          "textVi": "a kém c là 5."
+        },
+        {
+          "key": "D",
+          "textEn": "b is 4 and c is 8.",
+          "textVi": "b bằng 4 và c bằng 8."
+        },
+        {
+          "key": "E",
+          "textEn": "None of these.",
+          "textVi": "Không có câu nào đúng."
+        }
       ],
       "correctAnswer": "A",
-      "glossaryTerms": ["digit", "true-statement", "sum", "greater-than", "less-than", "none-of-these"],
+      "glossaryTerms": [
+        "digit",
+        "true-statement",
+        "sum",
+        "greater-than",
+        "less-than",
+        "none-of-these"
+      ],
       "lessonSteps": [
         {
           "id": "q14-s1",
@@ -1123,14 +1647,32 @@
       "hintVi": "Cả 3 cụm phép nhân đều có chung số 19! Hãy đặt số 19 ra ngoài ngoặc nhé.",
       "paperTipVi": "Viết dạng (45 + 23 + 32) × 19 ra giấy, cộng trong ngoặc trước rồi nhân với 19!",
       "options": [
-        { "key": "A", "textEn": "1090" },
-        { "key": "B", "textEn": "1900" },
-        { "key": "C", "textEn": "2010" },
-        { "key": "D", "textEn": "2100" },
-        { "key": "E", "textEn": "2300" }
+        {
+          "key": "A",
+          "textEn": "1090"
+        },
+        {
+          "key": "B",
+          "textEn": "1900"
+        },
+        {
+          "key": "C",
+          "textEn": "2010"
+        },
+        {
+          "key": "D",
+          "textEn": "2100"
+        },
+        {
+          "key": "E",
+          "textEn": "2300"
+        }
       ],
       "correctAnswer": "B",
-      "glossaryTerms": ["calculate", "product"],
+      "glossaryTerms": [
+        "calculate",
+        "product"
+      ],
       "lessonSteps": [
         {
           "id": "q15-s1",
@@ -1185,14 +1727,37 @@
         "altVi": "Các ly 200 mL và hộp sữa lớn 2 lít 50 mL"
       },
       "options": [
-        { "key": "A", "textEn": "10" },
-        { "key": "B", "textEn": "12" },
-        { "key": "C", "textEn": "13" },
-        { "key": "D", "textEn": "14" },
-        { "key": "E", "textEn": "15" }
+        {
+          "key": "A",
+          "textEn": "10"
+        },
+        {
+          "key": "B",
+          "textEn": "12"
+        },
+        {
+          "key": "C",
+          "textEn": "13"
+        },
+        {
+          "key": "D",
+          "textEn": "14"
+        },
+        {
+          "key": "E",
+          "textEn": "15"
+        }
       ],
       "correctAnswer": "A",
-      "glossaryTerms": ["capacity", "liter", "milliliter", "carton", "fully-poured", "glass", "remainder"],
+      "glossaryTerms": [
+        "capacity",
+        "liter",
+        "milliliter",
+        "carton",
+        "fully-poured",
+        "glass",
+        "remainder"
+      ],
       "lessonSteps": [
         {
           "id": "q16-s1",
@@ -1224,8 +1789,18 @@
               "totalLabel": "2050 mL",
               "orientation": "stacked",
               "bars": [
-                { "label": "10 ly đầy (×200 mL)", "value": 2000, "displayValue": "2000 mL", "color": "#60a5fa" },
-                { "label": "Dư", "value": 50, "displayValue": "50 mL", "color": "#fde68a" }
+                {
+                  "label": "10 ly đầy (×200 mL)",
+                  "value": 2000,
+                  "displayValue": "2000 mL",
+                  "color": "#60a5fa"
+                },
+                {
+                  "label": "Dư",
+                  "value": 50,
+                  "displayValue": "50 mL",
+                  "color": "#fde68a"
+                }
               ]
             },
             "tone": "tip"
@@ -1240,7 +1815,9 @@
           "visual": {
             "kind": "answer-reveal",
             "title": "Kết quả",
-            "lines": ["2050 ÷ 200 = 10 ly đầy (dư 50 mL)"],
+            "lines": [
+              "2050 ÷ 200 = 10 ly đầy (dư 50 mL)"
+            ],
             "highlight": "Đáp án đúng: A",
             "badge": "A. 10",
             "tone": "success"
@@ -1265,14 +1842,35 @@
         "altVi": "Ba thùng táo: thùng 1 nặng 14 kg 800 g, thùng 2 nặng 13 kg 900 g, thùng 3 nặng x kg y g"
       },
       "options": [
-        { "key": "A", "textEn": "20" },
-        { "key": "B", "textEn": "21" },
-        { "key": "C", "textEn": "22" },
-        { "key": "D", "textEn": "24" },
-        { "key": "E", "textEn": "25" }
+        {
+          "key": "A",
+          "textEn": "20"
+        },
+        {
+          "key": "B",
+          "textEn": "21"
+        },
+        {
+          "key": "C",
+          "textEn": "22"
+        },
+        {
+          "key": "D",
+          "textEn": "24"
+        },
+        {
+          "key": "E",
+          "textEn": "25"
+        }
       ],
       "correctAnswer": "A",
-      "glossaryTerms": ["kilogram", "gram", "weight", "total", "value"],
+      "glossaryTerms": [
+        "kilogram",
+        "gram",
+        "weight",
+        "total",
+        "value"
+      ],
       "lessonSteps": [
         {
           "id": "q17-s1",
@@ -1288,9 +1886,24 @@
               "totalLabel": "42 kg 400 g (42 400 g)",
               "orientation": "stacked",
               "bars": [
-                { "label": "Thùng 1", "value": 14800, "displayValue": "14 800 g", "color": "#93c5fd" },
-                { "label": "Thùng 2", "value": 13900, "displayValue": "13 900 g", "color": "#6ee7b7" },
-                { "label": "Thùng 3", "value": 13700, "unknown": true, "color": "#fde68a" }
+                {
+                  "label": "Thùng 1",
+                  "value": 14800,
+                  "displayValue": "14 800 g",
+                  "color": "#93c5fd"
+                },
+                {
+                  "label": "Thùng 2",
+                  "value": 13900,
+                  "displayValue": "13 900 g",
+                  "color": "#6ee7b7"
+                },
+                {
+                  "label": "Thùng 3",
+                  "value": 13700,
+                  "unknown": true,
+                  "color": "#fde68a"
+                }
               ]
             },
             "tone": "info"
@@ -1322,7 +1935,9 @@
           "visual": {
             "kind": "answer-reveal",
             "title": "Tính giá trị cuối cùng",
-            "lines": ["x + (y ÷ 100) = 13 + (700 ÷ 100) = 13 + 7 = 20"],
+            "lines": [
+              "x + (y ÷ 100) = 13 + (700 ÷ 100) = 13 + 7 = 20"
+            ],
             "highlight": "Đáp án đúng: A",
             "badge": "A. 20",
             "tone": "success"
@@ -1349,14 +1964,36 @@
         "captionVi": "Hình vuông 4×4 gồm 16 ô vuông nhỏ (minh họa bỏ bớt ô)"
       },
       "options": [
-        { "key": "A", "textEn": "6" },
-        { "key": "B", "textEn": "8" },
-        { "key": "C", "textEn": "10" },
-        { "key": "D", "textEn": "12" },
-        { "key": "E", "textEn": "16" }
+        {
+          "key": "A",
+          "textEn": "6"
+        },
+        {
+          "key": "B",
+          "textEn": "8"
+        },
+        {
+          "key": "C",
+          "textEn": "10"
+        },
+        {
+          "key": "D",
+          "textEn": "12"
+        },
+        {
+          "key": "E",
+          "textEn": "16"
+        }
       ],
       "correctAnswer": "E",
-      "glossaryTerms": ["square", "polygon", "length-of-side", "consists-of", "taken-out", "as-much-as-possible"],
+      "glossaryTerms": [
+        "square",
+        "polygon",
+        "length-of-side",
+        "consists-of",
+        "taken-out",
+        "as-much-as-possible"
+      ],
       "lessonSteps": [
         {
           "id": "q18-s1",
@@ -1389,9 +2026,24 @@
               "rows": 4,
               "cols": 4,
               "cells": [
-                { "r": 0, "c": 1, "state": "removed", "label": "×" },
-                { "r": 1, "c": 3, "state": "removed", "label": "×" },
-                { "r": 2, "c": 0, "state": "removed", "label": "×" }
+                {
+                  "r": 0,
+                  "c": 1,
+                  "state": "removed",
+                  "label": "×"
+                },
+                {
+                  "r": 1,
+                  "c": 3,
+                  "state": "removed",
+                  "label": "×"
+                },
+                {
+                  "r": 2,
+                  "c": 0,
+                  "state": "removed",
+                  "label": "×"
+                }
               ],
               "captionVi": "Đếm quanh viền hình còn lại: đúng 16 đoạn thẳng!"
             },
@@ -1407,7 +2059,9 @@
           "visual": {
             "kind": "answer-reveal",
             "title": "Kết quả tối đa",
-            "lines": ["4 + 3 × 4 = 16 cạnh"],
+            "lines": [
+              "4 + 3 × 4 = 16 cạnh"
+            ],
             "highlight": "Đáp án đúng: E",
             "badge": "E. 16",
             "tone": "success"
@@ -1444,14 +2098,47 @@
         "groupSize": 5
       },
       "options": [
-        { "key": "A", "textEn": "rhombus", "textVi": "hình thoi", "shape": "rhombus" },
-        { "key": "B", "textEn": "parallelogram", "textVi": "hình bình hành", "shape": "parallelogram" },
-        { "key": "C", "textEn": "trapezoid", "textVi": "hình thang", "shape": "trapezoid" },
-        { "key": "D", "textEn": "rectangle", "textVi": "hình chữ nhật", "shape": "rectangle" },
-        { "key": "E", "textEn": "square", "textVi": "hình vuông", "shape": "square" }
+        {
+          "key": "A",
+          "textEn": "rhombus",
+          "textVi": "hình thoi",
+          "shape": "rhombus"
+        },
+        {
+          "key": "B",
+          "textEn": "parallelogram",
+          "textVi": "hình bình hành",
+          "shape": "parallelogram"
+        },
+        {
+          "key": "C",
+          "textEn": "trapezoid",
+          "textVi": "hình thang",
+          "shape": "trapezoid"
+        },
+        {
+          "key": "D",
+          "textEn": "rectangle",
+          "textVi": "hình chữ nhật",
+          "shape": "rectangle"
+        },
+        {
+          "key": "E",
+          "textEn": "square",
+          "textVi": "hình vuông",
+          "shape": "square"
+        }
       ],
       "correctAnswer": "B",
-      "glossaryTerms": ["pattern", "square", "rectangle", "trapezoid", "parallelogram", "rhombus", "remainder"],
+      "glossaryTerms": [
+        "pattern",
+        "square",
+        "rectangle",
+        "trapezoid",
+        "parallelogram",
+        "rhombus",
+        "remainder"
+      ],
       "lessonSteps": [
         {
           "id": "q19-s1",
@@ -1464,9 +2151,17 @@
             "title": "1 chu kỳ gồm 5 hình",
             "diagram": {
               "type": "shape-sequence",
-              "items": ["square", "rectangle", "trapezoid", "parallelogram", "rhombus"],
+              "items": [
+                "square",
+                "rectangle",
+                "trapezoid",
+                "parallelogram",
+                "rhombus"
+              ],
               "ellipsis": false,
-              "highlightIndices": [3]
+              "highlightIndices": [
+                3
+              ]
             },
             "tone": "info"
           }
@@ -1496,7 +2191,9 @@
           "visual": {
             "kind": "answer-reveal",
             "title": "Hình thứ 29",
-            "lines": ["Vị trí #4 trong chu kỳ 5 hình là hình bình hành (parallelogram)."],
+            "lines": [
+              "Vị trí #4 trong chu kỳ 5 hình là hình bình hành (parallelogram)."
+            ],
             "highlight": "Đáp án đúng: B",
             "badge": "B. Hình bình hành",
             "tone": "success"
@@ -1520,26 +2217,141 @@
         "rows": 8,
         "cols": 10,
         "dotMask": [
-          [1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
-          [1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
-          [1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
-          [1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
-          [1, 1, 1, 1, 1, 1, 0, 0, 0, 0],
-          [1, 1, 1, 1, 1, 1, 0, 0, 0, 0],
-          [1, 1, 1, 1, 1, 1, 0, 0, 0, 0],
-          [1, 1, 1, 1, 1, 1, 0, 0, 0, 0]
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
         ],
         "captionVi": "Số kẹo xếp thành hình chữ L và 3 chiếc hộp"
       },
       "options": [
-        { "key": "A", "textEn": "There are exactly 20 candies in each box.", "textVi": "Mỗi hộp có đúng 20 viên kẹo." },
-        { "key": "B", "textEn": "There are 20 candies in each box, and 2 candies left.", "textVi": "Mỗi hộp có 20 viên kẹo và còn dư 2 viên." },
-        { "key": "C", "textEn": "There are 21 candies in each box, and 1 candy left.", "textVi": "Mỗi hộp có 21 viên kẹo và còn dư 1 viên." },
-        { "key": "D", "textEn": "There are 21 candies in each box, and 2 candies left.", "textVi": "Mỗi hộp có 21 viên kẹo và còn dư 2 viên." },
-        { "key": "E", "textEn": "There are exactly 21 candies in each box.", "textVi": "Mỗi hộp có đúng 21 viên kẹo." }
+        {
+          "key": "A",
+          "textEn": "There are exactly 20 candies in each box.",
+          "textVi": "Mỗi hộp có đúng 20 viên kẹo."
+        },
+        {
+          "key": "B",
+          "textEn": "There are 20 candies in each box, and 2 candies left.",
+          "textVi": "Mỗi hộp có 20 viên kẹo và còn dư 2 viên."
+        },
+        {
+          "key": "C",
+          "textEn": "There are 21 candies in each box, and 1 candy left.",
+          "textVi": "Mỗi hộp có 21 viên kẹo và còn dư 1 viên."
+        },
+        {
+          "key": "D",
+          "textEn": "There are 21 candies in each box, and 2 candies left.",
+          "textVi": "Mỗi hộp có 21 viên kẹo và còn dư 2 viên."
+        },
+        {
+          "key": "E",
+          "textEn": "There are exactly 21 candies in each box.",
+          "textVi": "Mỗi hộp có đúng 21 viên kẹo."
+        }
       ],
       "correctAnswer": "C",
-      "glossaryTerms": ["represent", "divided-equally", "remainder", "true-statement", "as-much-as-possible", "exactly"],
+      "glossaryTerms": [
+        "represent",
+        "divided-equally",
+        "remainder",
+        "true-statement",
+        "as-much-as-possible",
+        "exactly"
+      ],
       "lessonSteps": [
         {
           "id": "q20-s1",
@@ -1597,14 +2409,37 @@
         "captionVi": "Đồng hồ chỉ giờ Manee bắt đầu làm bánh vào ban ngày"
       },
       "options": [
-        { "key": "A", "textEn": "12:50" },
-        { "key": "B", "textEn": "12:55" },
-        { "key": "C", "textEn": "13:05" },
-        { "key": "D", "textEn": "13:10" },
-        { "key": "E", "textEn": "13:15" }
+        {
+          "key": "A",
+          "textEn": "12:50"
+        },
+        {
+          "key": "B",
+          "textEn": "12:55"
+        },
+        {
+          "key": "C",
+          "textEn": "13:05"
+        },
+        {
+          "key": "D",
+          "textEn": "13:10"
+        },
+        {
+          "key": "E",
+          "textEn": "13:15"
+        }
       ],
       "correctAnswer": "D",
-      "glossaryTerms": ["clock", "daytime", "minute", "during", "finish", "flour-topping", "bake-decorate"],
+      "glossaryTerms": [
+        "clock",
+        "daytime",
+        "minute",
+        "during",
+        "finish",
+        "flour-topping",
+        "bake-decorate"
+      ],
       "lessonSteps": [
         {
           "id": "q21-s1",
@@ -1675,25 +2510,78 @@
       "paperTipVi": "Kiểm tra xem có trận nào tỉ số hòa không. Nếu cả 6 trận đều phân thắng thua thì lấy 6 × 3 là xong ngay!",
       "diagram": {
         "type": "table",
-        "headers": ["Match", "Result", "Score"],
+        "headers": [
+          "Match",
+          "Result",
+          "Score"
+        ],
         "rows": [
-          ["Germany VS Mexico", "Germany lost", "0 – 1"],
-          ["Sweden VS South Korea", "Sweden won", "1 – 0"],
-          ["South Korea VS Mexico", "South Korea lost", "1 – 2"],
-          ["Germany VS Sweden", "Germany won", "2 – 1"],
-          ["Mexico VS Sweden", "Mexico lost", "0 – 3"],
-          ["South Korea VS Germany", "South Korea won", "2 – 0"]
+          [
+            "Germany VS Mexico",
+            "Germany lost",
+            "0 – 1"
+          ],
+          [
+            "Sweden VS South Korea",
+            "Sweden won",
+            "1 – 0"
+          ],
+          [
+            "South Korea VS Mexico",
+            "South Korea lost",
+            "1 – 2"
+          ],
+          [
+            "Germany VS Sweden",
+            "Germany won",
+            "2 – 1"
+          ],
+          [
+            "Mexico VS Sweden",
+            "Mexico lost",
+            "0 – 3"
+          ],
+          [
+            "South Korea VS Germany",
+            "South Korea won",
+            "2 – 0"
+          ]
         ]
       },
       "options": [
-        { "key": "A", "textEn": "14" },
-        { "key": "B", "textEn": "15" },
-        { "key": "C", "textEn": "16" },
-        { "key": "D", "textEn": "17" },
-        { "key": "E", "textEn": "18" }
+        {
+          "key": "A",
+          "textEn": "14"
+        },
+        {
+          "key": "B",
+          "textEn": "15"
+        },
+        {
+          "key": "C",
+          "textEn": "16"
+        },
+        {
+          "key": "D",
+          "textEn": "17"
+        },
+        {
+          "key": "E",
+          "textEn": "18"
+        }
       ],
       "correctAnswer": "E",
-      "glossaryTerms": ["group", "match", "winner-loser", "tie-draw", "total", "round", "result", "point-score", "consists-of"],
+      "glossaryTerms": [
+        "group",
+        "match",
+        "winner-loser",
+        "tie-draw",
+        "total",
+        "round",
+        "result",
+        "point-score",
+        "consists-of"
+      ],
       "lessonSteps": [
         {
           "id": "q22-s1",
@@ -1721,7 +2609,9 @@
           "visual": {
             "kind": "answer-reveal",
             "title": "Tổng điểm bảng F",
-            "lines": ["6 × 3 = 18 điểm (Đức 3, Hàn Quốc 3, Mexico 6, Thụy Điển 6 → 3+3+6+6 = 18)"],
+            "lines": [
+              "6 × 3 = 18 điểm (Đức 3, Hàn Quốc 3, Mexico 6, Thụy Điển 6 → 3+3+6+6 = 18)"
+            ],
             "highlight": "Đáp án đúng: E",
             "badge": "E. 18",
             "tone": "success"
@@ -1741,14 +2631,36 @@
       "hintVi": "Có 8 bảng (A đến H), mỗi bảng 4 đội đấu vòng tròn 1 lượt. Hãy tính số trận trong 1 bảng trước rồi nhân với 8!",
       "paperTipVi": "Liệt kê nhanh các cặp đấu của 4 đội (3 + 2 + 1 = 6 trận/bảng) trên giấy rồi nhân 8 bảng!",
       "options": [
-        { "key": "A", "textEn": "24" },
-        { "key": "B", "textEn": "32" },
-        { "key": "C", "textEn": "40" },
-        { "key": "D", "textEn": "48" },
-        { "key": "E", "textEn": "64" }
+        {
+          "key": "A",
+          "textEn": "24"
+        },
+        {
+          "key": "B",
+          "textEn": "32"
+        },
+        {
+          "key": "C",
+          "textEn": "40"
+        },
+        {
+          "key": "D",
+          "textEn": "48"
+        },
+        {
+          "key": "E",
+          "textEn": "64"
+        }
       ],
       "correctAnswer": "D",
-      "glossaryTerms": ["team", "group", "match", "total", "tournament-league", "round"],
+      "glossaryTerms": [
+        "team",
+        "group",
+        "match",
+        "total",
+        "tournament-league",
+        "round"
+      ],
       "lessonSteps": [
         {
           "id": "q23-s1",
@@ -1759,7 +2671,9 @@
           "visual": {
             "kind": "equation",
             "title": "Số trận của 1 bảng",
-            "lines": ["4 đội ⇒ 3 + 2 + 1 = 6 trận / bảng"],
+            "lines": [
+              "4 đội ⇒ 3 + 2 + 1 = 6 trận / bảng"
+            ],
             "tone": "info"
           }
         },
@@ -1772,7 +2686,9 @@
           "visual": {
             "kind": "answer-reveal",
             "title": "Tổng số trận vòng 1",
-            "lines": ["8 × 6 = 48 trận đấu"],
+            "lines": [
+              "8 × 6 = 48 trận đấu"
+            ],
             "highlight": "Đáp án đúng: D",
             "badge": "D. 48",
             "tone": "success"
@@ -1792,14 +2708,38 @@
       "hintVi": "Mỗi trận thắng-thua tạo ra 3 điểm, còn mỗi trận hòa chỉ tạo ra 2 điểm (1 + 1). Để tổng điểm NHỎ NHẤT thì cả 6 trận phải có kết quả thế nào?",
       "paperTipVi": "So sánh tổng điểm của 1 trận (thắng–thua = 3đ vs hòa = 2đ) trên giấy nháp, rồi nhân cho 6 trận nhé!",
       "options": [
-        { "key": "A", "textEn": "10" },
-        { "key": "B", "textEn": "11" },
-        { "key": "C", "textEn": "12" },
-        { "key": "D", "textEn": "13" },
-        { "key": "E", "textEn": "14" }
+        {
+          "key": "A",
+          "textEn": "10"
+        },
+        {
+          "key": "B",
+          "textEn": "11"
+        },
+        {
+          "key": "C",
+          "textEn": "12"
+        },
+        {
+          "key": "D",
+          "textEn": "13"
+        },
+        {
+          "key": "E",
+          "textEn": "14"
+        }
       ],
       "correctAnswer": "C",
-      "glossaryTerms": ["minimum", "tie-draw", "total", "team", "tournament-league", "round", "point-score", "highest"],
+      "glossaryTerms": [
+        "minimum",
+        "tie-draw",
+        "total",
+        "team",
+        "tournament-league",
+        "round",
+        "point-score",
+        "highest"
+      ],
       "lessonSteps": [
         {
           "id": "q24-s1",
@@ -1848,8 +2788,13 @@
       "hintVi": "Đây là 2 dãy số đang đan xen vào nhau! Hãy khoanh tròn các số ở vị trí lẻ (125, 127, 129, 131) và gạch chân các số ở vị trí chẵn (362, 364, 366).",
       "paperTipVi": "Viết dãy số ra giấy, dùng 2 nét (khoanh tròn và gạch dưới) để tách thành 2 hàng riêng biệt nhé!",
       "correctAnswer": "368",
-      "acceptedAnswers": ["368"],
-      "glossaryTerms": ["next-number", "pattern"],
+      "acceptedAnswers": [
+        "368"
+      ],
+      "glossaryTerms": [
+        "next-number",
+        "pattern"
+      ],
       "lessonSteps": [
         {
           "id": "q25-s1",
@@ -1876,7 +2821,9 @@
           "visual": {
             "kind": "answer-reveal",
             "title": "Số tiếp theo cần điền",
-            "lines": ["366 + 2 = 368"],
+            "lines": [
+              "366 + 2 = 368"
+            ],
             "highlight": "Đáp án: 368",
             "badge": "368",
             "tone": "success"
@@ -1901,9 +2848,22 @@
         "altVi": "Hình bát giác đều cạnh ABCDEFGH ghép từ tam giác đều ABH, hình vuông BCGH và ngũ giác đều CDEFG"
       },
       "correctAnswer": "112",
-      "acceptedAnswers": ["112"],
+      "acceptedAnswers": [
+        "112"
+      ],
       "answerUnitVi": "đơn vị dài",
-      "glossaryTerms": ["octagon", "equilateral", "triangle", "square", "pentagon", "area", "perimeter", "length-of-side", "consists-of", "equal-to"],
+      "glossaryTerms": [
+        "octagon",
+        "equilateral",
+        "triangle",
+        "square",
+        "pentagon",
+        "area",
+        "perimeter",
+        "length-of-side",
+        "consists-of",
+        "equal-to"
+      ],
       "lessonSteps": [
         {
           "id": "q26-s1",
@@ -1946,7 +2906,9 @@
           "visual": {
             "kind": "answer-reveal",
             "title": "Kết quả chu vi",
-            "lines": ["Chu vi bát giác ABCDEFGH = 8 × 14 = 112"],
+            "lines": [
+              "Chu vi bát giác ABCDEFGH = 8 × 14 = 112"
+            ],
             "highlight": "Đáp án: 112",
             "badge": "112",
             "tone": "success"
@@ -1959,14 +2921,20 @@
       "number": 27,
       "section": "part3",
       "kind": "short-answer",
-      "problemType": "fast-calc",
+      "problemType": "number-sense",
       "promptEn": "What is the number which is divided exactly by 6 and its value is nearest to 1000?",
       "promptVi": "Số nào chia hết cho 6 và có giá trị gần 1000 nhất?",
       "hintVi": "Lấy 1000 chia cho 6 xem dư mấy, rồi so sánh hai số chia hết cho 6 kẹp ngay hai bên số 1000 (một số nhỏ hơn 1000 và một số lớn hơn 1000)!",
       "paperTipVi": "Đặt phép chia 1000 : 6 ra giấy, tìm bội của 6 ngay trước 1000 và ngay sau 1000 rồi xem số nào gần 1000 hơn!",
       "correctAnswer": "1002",
-      "acceptedAnswers": ["1002"],
-      "glossaryTerms": ["divided-exactly", "nearest", "value"],
+      "acceptedAnswers": [
+        "1002"
+      ],
+      "glossaryTerms": [
+        "divided-exactly",
+        "nearest",
+        "value"
+      ],
       "lessonSteps": [
         {
           "id": "q27-s1",
@@ -2000,13 +2968,33 @@
               "max": 1004,
               "step": 1,
               "marks": [
-                { "value": 996, "label": "996" },
-                { "value": 1000, "label": "1000" },
-                { "value": 1002, "label": "1002", "highlight": true }
+                {
+                  "value": 996,
+                  "label": "996"
+                },
+                {
+                  "value": 1000,
+                  "label": "1000"
+                },
+                {
+                  "value": 1002,
+                  "label": "1002",
+                  "highlight": true
+                }
               ],
               "jumps": [
-                { "from": 996, "to": 1000, "label": "cách 4", "color": "#dc2626" },
-                { "from": 1000, "to": 1002, "label": "cách 2 (gần hơn!)", "color": "#16a34a" }
+                {
+                  "from": 996,
+                  "to": 1000,
+                  "label": "cách 4",
+                  "color": "#dc2626"
+                },
+                {
+                  "from": 1000,
+                  "to": 1002,
+                  "label": "cách 2 (gần hơn!)",
+                  "color": "#16a34a"
+                }
               ]
             },
             "tone": "tip"
@@ -2021,7 +3009,9 @@
           "visual": {
             "kind": "answer-reveal",
             "title": "Kết quả",
-            "lines": ["1002 = 6 × 167 (cách 1000 đúng 2 đơn vị)"],
+            "lines": [
+              "1002 = 6 × 167 (cách 1000 đúng 2 đơn vị)"
+            ],
             "highlight": "Đáp án: 1002",
             "badge": "1002",
             "tone": "success"
@@ -2040,8 +3030,18 @@
       "hintVi": "Số 2560 tận cùng bằng 0 nên chắc chắn chia hết cho 10 = 2 × 5! Hãy phân tích 2560 = 256 × 10 = 256 × 2 × 5 rồi kiểm tra ngay xem T, M, C khớp không nhé!",
       "paperTipVi": "Viết 2560 = 256 × 10 = 256 × 2 × 5 ra giấy nháp, kiểm tra xem T=2, M=5, C=6 có tạo đúng số TMC = 256 không!",
       "correctAnswer": "263",
-      "acceptedAnswers": ["263", "518"],
-      "glossaryTerms": ["digit", "without-repeating", "different-letters", "product", "value", "represent"],
+      "acceptedAnswers": [
+        "263",
+        "518"
+      ],
+      "glossaryTerms": [
+        "digit",
+        "without-repeating",
+        "different-letters",
+        "product",
+        "value",
+        "represent"
+      ],
       "lessonSteps": [
         {
           "id": "q28-s1",
@@ -2084,7 +3084,9 @@
           "visual": {
             "kind": "answer-reveal",
             "title": "Tính giá trị cuối cùng",
-            "lines": ["TMC + T + M = 256 + 2 + 5 = 263"],
+            "lines": [
+              "TMC + T + M = 256 + 2 + 5 = 263"
+            ],
             "highlight": "Đáp án: 263 (cũng chấp nhận 518)",
             "badge": "263",
             "tone": "success"
@@ -2110,27 +3112,85 @@
         "rowExamples": [
           {
             "title": "Turn 1: Player A put 2 marbles",
-            "cells": ["A", "A", "", "", "", "", "", "", "", ""]
+            "cells": [
+              "A",
+              "A",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
           },
           {
             "title": "Turn 2: Player B put 3 marbles",
-            "cells": ["A", "A", "B", "B", "B", "", "", "", "", ""]
+            "cells": [
+              "A",
+              "A",
+              "B",
+              "B",
+              "B",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
           },
           {
             "title": "Turn 3: Player A put 2 marbles",
-            "cells": ["A", "A", "B", "B", "B", "A", "A", "", "", ""]
+            "cells": [
+              "A",
+              "A",
+              "B",
+              "B",
+              "B",
+              "A",
+              "A",
+              "",
+              "",
+              ""
+            ]
           },
           {
             "title": "Turn 4: Player B put 2 marbles",
-            "cells": ["A", "A", "B", "B", "B", "A", "A", "B", "B", ""]
+            "cells": [
+              "A",
+              "A",
+              "B",
+              "B",
+              "B",
+              "A",
+              "A",
+              "B",
+              "B",
+              ""
+            ]
           }
         ],
         "captionVi": "Ví dụ minh họa trên hàng 10 ô (Lượt 5 chỉ còn 1 ô cuối nên A phải đặt và A thua)"
       },
       "correctAnswer": "5",
-      "acceptedAnswers": ["5"],
+      "acceptedAnswers": [
+        "5"
+      ],
       "answerUnitVi": "viên bi",
-      "glossaryTerms": ["square", "marble", "row", "most-left", "rule", "alternate-turns", "at-least-not-exceed", "continuously", "winner-loser", "winning-strategy", "in-order-to"],
+      "glossaryTerms": [
+        "square",
+        "marble",
+        "row",
+        "most-left",
+        "rule",
+        "alternate-turns",
+        "at-least-not-exceed",
+        "continuously",
+        "winner-loser",
+        "winning-strategy",
+        "in-order-to"
+      ],
       "lessonSteps": [
         {
           "id": "q29-s1",
@@ -2163,19 +3223,64 @@
               "max": 30,
               "step": 5,
               "marks": [
-                { "value": 5, "label": "5 (Lượt 1)", "highlight": true },
-                { "value": 11, "label": "11" },
-                { "value": 17, "label": "17" },
-                { "value": 23, "label": "23" },
-                { "value": 29, "label": "29 (Thắng!)", "highlight": true },
-                { "value": 30, "label": "30 (Thua)" }
+                {
+                  "value": 5,
+                  "label": "5 (Lượt 1)",
+                  "highlight": true
+                },
+                {
+                  "value": 11,
+                  "label": "11"
+                },
+                {
+                  "value": 17,
+                  "label": "17"
+                },
+                {
+                  "value": 23,
+                  "label": "23"
+                },
+                {
+                  "value": 29,
+                  "label": "29 (Thắng!)",
+                  "highlight": true
+                },
+                {
+                  "value": 30,
+                  "label": "30 (Thua)"
+                }
               ],
               "jumps": [
-                { "from": 0, "to": 5, "label": "Đặt 5", "color": "#16a34a" },
-                { "from": 5, "to": 11, "label": "+6", "color": "#2563eb" },
-                { "from": 11, "to": 17, "label": "+6", "color": "#2563eb" },
-                { "from": 17, "to": 23, "label": "+6", "color": "#2563eb" },
-                { "from": 23, "to": 29, "label": "+6", "color": "#2563eb" }
+                {
+                  "from": 0,
+                  "to": 5,
+                  "label": "Đặt 5",
+                  "color": "#16a34a"
+                },
+                {
+                  "from": 5,
+                  "to": 11,
+                  "label": "+6",
+                  "color": "#2563eb"
+                },
+                {
+                  "from": 11,
+                  "to": 17,
+                  "label": "+6",
+                  "color": "#2563eb"
+                },
+                {
+                  "from": 17,
+                  "to": 23,
+                  "label": "+6",
+                  "color": "#2563eb"
+                },
+                {
+                  "from": 23,
+                  "to": 29,
+                  "label": "+6",
+                  "color": "#2563eb"
+                }
               ]
             },
             "tone": "tip"
@@ -2190,7 +3295,9 @@
           "visual": {
             "kind": "answer-reveal",
             "title": "Kết quả chiến thuật",
-            "lines": ["29 ÷ 6 = 4 dư 5 ⇒ Lượt 1 cần đặt 5 viên bi."],
+            "lines": [
+              "29 ÷ 6 = 4 dư 5 ⇒ Lượt 1 cần đặt 5 viên bi."
+            ],
             "highlight": "Đáp án: 5",
             "badge": "5",
             "tone": "success"
@@ -2211,23 +3318,75 @@
       "diagram": {
         "type": "table",
         "groupHeaders": [
-          { "label": "Time", "colSpan": 1 },
-          { "label": "David guesses", "colSpan": 1 },
-          { "label": "Mary tells", "colSpan": 2 }
+          {
+            "label": "Time",
+            "colSpan": 1
+          },
+          {
+            "label": "David guesses",
+            "colSpan": 1
+          },
+          {
+            "label": "Mary tells",
+            "colSpan": 2
+          }
         ],
-        "headers": ["", "", "Number of right digits", "Number of right positions"],
+        "headers": [
+          "",
+          "",
+          "Number of right digits",
+          "Number of right positions"
+        ],
         "rows": [
-          [1, "2345", 1, 1],
-          [2, "6789", 1, 1],
-          [3, "0123", 3, 0],
-          [4, "1037", 2, 1],
-          [5, "2061", 3, 3]
+          [
+            1,
+            "2345",
+            1,
+            1
+          ],
+          [
+            2,
+            "6789",
+            1,
+            1
+          ],
+          [
+            3,
+            "0123",
+            3,
+            0
+          ],
+          [
+            4,
+            "1037",
+            2,
+            1
+          ],
+          [
+            5,
+            "2061",
+            3,
+            3
+          ]
         ],
-        "highlightRows": [2, 4]
+        "highlightRows": [
+          2,
+          4
+        ]
       },
       "correctAnswer": "2081",
-      "acceptedAnswers": ["2081"],
-      "glossaryTerms": ["digit", "without-repeating", "right-position", "table", "guess", "row", "suppose"],
+      "acceptedAnswers": [
+        "2081"
+      ],
+      "glossaryTerms": [
+        "digit",
+        "without-repeating",
+        "right-position",
+        "table",
+        "guess",
+        "row",
+        "suppose"
+      ],
       "lessonSteps": [
         {
           "id": "q30-s1",
@@ -2291,7 +3450,9 @@
           "visual": {
             "kind": "answer-reveal",
             "title": "Dãy 4 chữ số của Mary",
-            "lines": ["2 0 8 1 (bốn chữ số khác nhau, khớp 5/5 lượt kiểm tra)"],
+            "lines": [
+              "2 0 8 1 (bốn chữ số khác nhau, khớp 5/5 lượt kiểm tra)"
+            ],
             "highlight": "Đáp án: 2081",
             "badge": "2081",
             "tone": "success"
