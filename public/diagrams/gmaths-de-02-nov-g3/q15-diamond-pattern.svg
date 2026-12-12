@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 200" width="540" height="200" role="img" aria-label="Number pattern with three connected diamonds">
+  <rect width="540" height="200" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Diamond edges -->
+  <g stroke="#2563eb" stroke-width="2.5" fill="none">
+    <!-- Diamond 1: (60,100)-(130,45)-(200,100)-(130,155) -->
+    <polygon points="60,100 130,45 200,100 130,155"/>
+    <!-- Diamond 2: (200,100)-(270,45)-(340,100)-(270,155) -->
+    <polygon points="200,100 270,45 340,100 270,155"/>
+    <!-- Diamond 3: (340,100)-(410,45)-(480,100)-(410,155) -->
+    <polygon points="340,100 410,45 480,100 410,155"/>
+  </g>
+
+  <!-- Nodes -->
+  <g fill="#ffffff" stroke="#1d4ed8" stroke-width="2.5">
+    <circle cx="60" cy="100" r="22"/>
+    <circle cx="130" cy="45" r="22"/>
+    <circle cx="130" cy="155" r="22"/>
+    <circle cx="200" cy="100" r="22"/>
+    <circle cx="270" cy="45" r="22"/>
+    <circle cx="270" cy="155" r="22"/>
+    <circle cx="340" cy="100" r="22"/>
+    <circle cx="410" cy="45" r="22"/>
+    <circle cx="410" cy="155" r="22"/>
+    <circle cx="480" cy="100" r="22" fill="#fef3c7" stroke="#d97706"/>
+  </g>
+
+  <!-- Numbers -->
+  <g font-family="system-ui, sans-serif" font-size="18" font-weight="800" fill="#0f172a" text-anchor="middle" dominant-baseline="central">
+    <text x="60" y="100">9</text>
+    <text x="130" y="45">2</text>
+    <text x="130" y="155">4</text>
+    <text x="200" y="100">14</text>
+    <text x="270" y="45">4</text>
+    <text x="270" y="155">6</text>
+    <text x="340" y="100">50</text>
+    <text x="410" y="45">2</text>
+    <text x="410" y="155">8</text>
+    <text x="480" y="100" fill="#b45309">?</text>
+  </g>
+</svg>

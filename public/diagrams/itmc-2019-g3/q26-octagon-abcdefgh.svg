@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="320" viewBox="0 0 260 320" role="img" aria-label="Equilateral octagon ABCDEFGH composed of triangle ABH, square BCGH, and pentagon CDEFG">
+  <rect width="260" height="320" fill="#ffffff" />
+
+  <!-- Side length = 80:
+       B=(90, 105), H=(170, 105)
+       A=(130, 105 - 69.3) = (130, 35.7)
+       C=(90, 185), G=(170, 185)
+       Pentagon CDEFG (side=80):
+       interior angle 108 deg -> exterior 72 deg
+       D = C + 80*(cos 108, sin 108) = (90 - 24.7, 185 + 76.1) = (65.3, 261.1)
+       F = G + 80*(cos 72, sin 72) = (170 + 24.7, 185 + 76.1) = (194.7, 261.1)
+       E = (130, 261.1 + 80*sin(36)) = (130, 308.1) -> let's shift slightly up by 12px so E fits well
+  -->
+  <g transform="translate(0, -10)">
+    <!-- Triangle ABH -->
+    <polygon points="130,36 90,105 170,105" fill="#eff6ff" stroke="#0f172a" stroke-width="2.6" stroke-linejoin="round" />
+    <!-- Square BCGH -->
+    <rect x="90" y="105" width="80" height="80" fill="#fefce8" stroke="#0f172a" stroke-width="2.6" stroke-linejoin="round" />
+    <!-- Pentagon CDEFG -->
+    <polygon points="90,185 65.3,261.1 130,308.1 194.7,261.1 170,185" fill="#f0fdf4" stroke="#0f172a" stroke-width="2.6" stroke-linejoin="round" />
+
+    <!-- Vertex Labels -->
+    <text x="130" y="27" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="18" font-weight="700" fill="#0f172a">A</text>
+    <text x="74" y="108" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="18" font-weight="700" fill="#0f172a">B</text>
+    <text x="186" y="108" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="18" font-weight="700" fill="#0f172a">H</text>
+    <text x="74" y="190" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="18" font-weight="700" fill="#0f172a">C</text>
+    <text x="186" y="190" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="18" font-weight="700" fill="#0f172a">G</text>
+    <text x="48" y="268" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="18" font-weight="700" fill="#0f172a">D</text>
+    <text x="212" y="268" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="18" font-weight="700" fill="#0f172a">F</text>
+    <text x="130" y="326" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="18" font-weight="700" fill="#0f172a">E</text>
+  </g>
+</svg>

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 170" width="650" height="170" role="img" aria-label="Five shaded figures A to E">
+  <rect width="650" height="170" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- (A) Concentric circles with 1/4 shaded -->
+  <g transform="translate(65, 96)">
+    <text x="0" y="-62" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#0f172a">(A)</text>
+    <circle cx="0" cy="0" r="42" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+    <!-- Top-right outer ring quadrant -->
+    <path d="M 0 -42 A 42 42 0 0 1 42 0 L 21 0 A 21 21 0 0 0 0 -21 Z" fill="#94a3b8"/>
+    <!-- Bottom-left inner circle quadrant -->
+    <path d="M 0 0 L -21 0 A 21 21 0 0 0 0 21 Z" fill="#94a3b8"/>
+    <circle cx="0" cy="0" r="21" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+    <circle cx="0" cy="0" r="42" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+    <line x1="-42" y1="0" x2="42" y2="0" stroke="#1e293b" stroke-width="1.6"/>
+    <line x1="0" y1="-42" x2="0" y2="42" stroke="#1e293b" stroke-width="1.6"/>
+  </g>
+
+  <!-- (B) Square with diagonals, 2 eighths shaded -->
+  <g transform="translate(195, 96)">
+    <text x="0" y="-62" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#0f172a">(B)</text>
+    <rect x="-40" y="-40" width="80" height="80" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+    <!-- Top half of right triangle -->
+    <polygon points="0,0 40,-40 40,0" fill="#94a3b8"/>
+    <!-- Left half of bottom triangle -->
+    <polygon points="0,0 0,40 -40,40" fill="#94a3b8"/>
+    <line x1="-40" y1="-40" x2="40" y2="40" stroke="#1e293b" stroke-width="1.6"/>
+    <line x1="-40" y1="40" x2="40" y2="-40" stroke="#1e293b" stroke-width="1.6"/>
+    <line x1="0" y1="0" x2="40" y2="0" stroke="#1e293b" stroke-width="1.6"/>
+    <line x1="0" y1="0" x2="0" y2="40" stroke="#1e293b" stroke-width="1.6"/>
+    <rect x="-40" y="-40" width="80" height="80" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  </g>
+
+  <!-- (C) 2x4 rectangle grid, 2 squares out of 8 shaded -->
+  <g transform="translate(325, 96)">
+    <text x="0" y="-62" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#0f172a">(C)</text>
+    <rect x="-48" y="-26" width="96" height="52" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+    <!-- Left triangle: width 1 col (24), height 2 rows (52) => area 1 square -->
+    <polygon points="-48,-26 -24,-26 -48,26" fill="#94a3b8"/>
+    <!-- Top-right triangle: width 2 cols (48), height 1 row (26) => area 1 square -->
+    <polygon points="0,-26 48,-26 48,0" fill="#94a3b8"/>
+    <!-- Grid lines -->
+    <g stroke="#1e293b" stroke-width="1.4">
+      <line x1="-24" y1="-26" x2="-24" y2="26"/>
+      <line x1="0" y1="-26" x2="0" y2="26"/>
+      <line x1="24" y1="-26" x2="24" y2="26"/>
+      <line x1="-48" y1="0" x2="48" y2="0"/>
+      <line x1="-48" y1="26" x2="-24" y2="-26"/>
+      <line x1="0" y1="-26" x2="48" y2="0"/>
+    </g>
+    <rect x="-48" y="-26" width="96" height="52" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  </g>
+
+  <!-- (D) Circle with 4 equal-height horizontal strips, 2nd strip shaded (> 1/4) -->
+  <g transform="translate(455, 96)">
+    <text x="0" y="-62" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#0f172a">(D)</text>
+    <defs>
+      <clipPath id="clip-d-circle">
+        <circle cx="0" cy="0" r="42"/>
+      </clipPath>
+    </defs>
+    <circle cx="0" cy="0" r="42" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+    <rect x="-44" y="-21" width="88" height="21" fill="#94a3b8" clip-path="url(#clip-d-circle)"/>
+    <g stroke="#1e293b" stroke-width="1.6" clip-path="url(#clip-d-circle)">
+      <line x1="-44" y1="-21" x2="44" y2="-21"/>
+      <line x1="-44" y1="0" x2="44" y2="0"/>
+      <line x1="-44" y1="21" x2="44" y2="21"/>
+    </g>
+    <circle cx="0" cy="0" r="42" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  </g>
+
+  <!-- (E) Rectangle divided into 8 horizontal strips, 2 triangles = 2/8 = 1/4 -->
+  <g transform="translate(580, 96)">
+    <text x="0" y="-62" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#0f172a">(E)</text>
+    <rect x="-36" y="-44" width="72" height="88" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+    <!-- Top 2 strips triangle (height 22) => area 1 strip -->
+    <polygon points="-36,-44 36,-44 -36,-22" fill="#94a3b8"/>
+    <!-- Strips 4-5 (y=-11 to 11? Wait: strips 5-6 y=0 to 22) triangle => area 1 strip -->
+    <polygon points="-36,-11 -36,11 36,11" fill="#94a3b8"/>
+    <g stroke="#1e293b" stroke-width="1.3">
+      <line x1="-36" y1="-33" x2="36" y2="-33"/>
+      <line x1="-36" y1="-22" x2="36" y2="-22"/>
+      <line x1="-36" y1="-11" x2="36" y2="-11"/>
+      <line x1="-36" y1="0" x2="36" y2="0"/>
+      <line x1="-36" y1="11" x2="36" y2="11"/>
+      <line x1="-36" y1="22" x2="36" y2="22"/>
+      <line x1="-36" y1="33" x2="36" y2="33"/>
+      <line x1="-36" y1="-22" x2="36" y2="-44"/>
+      <line x1="-36" y1="-11" x2="36" y2="11"/>
+    </g>
+    <rect x="-36" y="-44" width="72" height="88" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  </g>
+</svg>

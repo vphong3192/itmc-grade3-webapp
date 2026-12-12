@@ -1,0 +1,322 @@
+{
+  "examId": "gmaths-oct-12-10-g3",
+  "voiceId": "vi-VN-HoaiMyNeural",
+  "voiceName": "Cô Hoài My - Hà Nội",
+  "modelId": "edge-tts",
+  "languageCode": "vi",
+  "generatedAt": "2026-12-10T13:39:57.778Z",
+  "steps": {
+    "q01-s1": {
+      "url": "/audio/gmaths-oct-12-10-g3/q01-s1.mp3",
+      "durationSec": 10,
+      "hash": "1d48a75ba31181e1",
+      "fileSizeKb": 59
+    },
+    "q01-s2": {
+      "url": "/audio/gmaths-oct-12-10-g3/q01-s2.mp3",
+      "durationSec": 8.3,
+      "hash": "4383a7eb8cea194f",
+      "fileSizeKb": 49
+    },
+    "q01-s3": {
+      "url": "/audio/gmaths-oct-12-10-g3/q01-s3.mp3",
+      "durationSec": 8.7,
+      "hash": "6fa842013b62568a",
+      "fileSizeKb": 51
+    },
+    "q02-s1": {
+      "url": "/audio/gmaths-oct-12-10-g3/q02-s1.mp3",
+      "durationSec": 8.2,
+      "hash": "a865b6b328a7a368",
+      "fileSizeKb": 48
+    },
+    "q02-s2": {
+      "url": "/audio/gmaths-oct-12-10-g3/q02-s2.mp3",
+      "durationSec": 12,
+      "hash": "719ab2878245f49f",
+      "fileSizeKb": 70
+    },
+    "q02-s3": {
+      "url": "/audio/gmaths-oct-12-10-g3/q02-s3.mp3",
+      "durationSec": 3.9,
+      "hash": "b32d56f9d466da20",
+      "fileSizeKb": 23
+    },
+    "q03-s1": {
+      "url": "/audio/gmaths-oct-12-10-g3/q03-s1.mp3",
+      "durationSec": 7.3,
+      "hash": "0a616856e23e6418",
+      "fileSizeKb": 43
+    },
+    "q03-s2": {
+      "url": "/audio/gmaths-oct-12-10-g3/q03-s2.mp3",
+      "durationSec": 10,
+      "hash": "2fd48402e20f004e",
+      "fileSizeKb": 58
+    },
+    "q03-s3": {
+      "url": "/audio/gmaths-oct-12-10-g3/q03-s3.mp3",
+      "durationSec": 2.9,
+      "hash": "38516aa46b1555e3",
+      "fileSizeKb": 17
+    },
+    "q04-s1": {
+      "url": "/audio/gmaths-oct-12-10-g3/q04-s1.mp3",
+      "durationSec": 11.1,
+      "hash": "a8bd04587119ef1a",
+      "fileSizeKb": 65
+    },
+    "q04-s2": {
+      "url": "/audio/gmaths-oct-12-10-g3/q04-s2.mp3",
+      "durationSec": 5.6,
+      "hash": "ace2e24c6bbd11d8",
+      "fileSizeKb": 33
+    },
+    "q05-s1": {
+      "url": "/audio/gmaths-oct-12-10-g3/q05-s1.mp3",
+      "durationSec": 8.6,
+      "hash": "4b009b28749e1932",
+      "fileSizeKb": 50
+    },
+    "q05-s3": {
+      "url": "/audio/gmaths-oct-12-10-g3/q05-s3.mp3",
+      "durationSec": 17,
+      "hash": "cf171afe39cef869",
+      "fileSizeKb": 100
+    },
+    "q06-s1": {
+      "url": "/audio/gmaths-oct-12-10-g3/q06-s1.mp3",
+      "durationSec": 9.7,
+      "hash": "bdf806b856a058b6",
+      "fileSizeKb": 57
+    },
+    "q07-s1": {
+      "url": "/audio/gmaths-oct-12-10-g3/q07-s1.mp3",
+      "durationSec": 7.4,
+      "hash": "67e22952e697156c",
+      "fileSizeKb": 43
+    },
+    "q06-s2": {
+      "url": "/audio/gmaths-oct-12-10-g3/q06-s2.mp3",
+      "durationSec": 8.7,
+      "hash": "df413cb537f4dedf",
+      "fileSizeKb": 51
+    },
+    "q07-s3": {
+      "url": "/audio/gmaths-oct-12-10-g3/q07-s3.mp3",
+      "durationSec": 4.9,
+      "hash": "0369ded63b761522",
+      "fileSizeKb": 29
+    },
+    "q07-s2": {
+      "url": "/audio/gmaths-oct-12-10-g3/q07-s2.mp3",
+      "durationSec": 10.9,
+      "hash": "c940095d57fef93d",
+      "fileSizeKb": 64
+    },
+    "q05-s2": {
+      "url": "/audio/gmaths-oct-12-10-g3/q05-s2.mp3",
+      "durationSec": 11.8,
+      "hash": "8f8bc1d5449dde80",
+      "fileSizeKb": 69
+    },
+    "q08-s2": {
+      "url": "/audio/gmaths-oct-12-10-g3/q08-s2.mp3",
+      "durationSec": 8.7,
+      "hash": "c9cd1b94185c914b",
+      "fileSizeKb": 51
+    },
+    "q09-s1": {
+      "url": "/audio/gmaths-oct-12-10-g3/q09-s1.mp3",
+      "durationSec": 12.7,
+      "hash": "5240ab81e5a72c91",
+      "fileSizeKb": 74
+    },
+    "q09-s2": {
+      "url": "/audio/gmaths-oct-12-10-g3/q09-s2.mp3",
+      "durationSec": 9,
+      "hash": "039c620034511152",
+      "fileSizeKb": 53
+    },
+    "q10-s1": {
+      "url": "/audio/gmaths-oct-12-10-g3/q10-s1.mp3",
+      "durationSec": 7.4,
+      "hash": "29c857297ba2a84d",
+      "fileSizeKb": 43
+    },
+    "q11-s1": {
+      "url": "/audio/gmaths-oct-12-10-g3/q11-s1.mp3",
+      "durationSec": 8.3,
+      "hash": "478f87f0c13d1f77",
+      "fileSizeKb": 49
+    },
+    "q10-s2": {
+      "url": "/audio/gmaths-oct-12-10-g3/q10-s2.mp3",
+      "durationSec": 7.7,
+      "hash": "da43cc3f7ed255e8",
+      "fileSizeKb": 45
+    },
+    "q08-s1": {
+      "url": "/audio/gmaths-oct-12-10-g3/q08-s1.mp3",
+      "durationSec": 5,
+      "hash": "508b47bea2a4db22",
+      "fileSizeKb": 29
+    },
+    "q12-s1": {
+      "url": "/audio/gmaths-oct-12-10-g3/q12-s1.mp3",
+      "durationSec": 12.8,
+      "hash": "43d259da96d53caa",
+      "fileSizeKb": 75
+    },
+    "q12-s2": {
+      "url": "/audio/gmaths-oct-12-10-g3/q12-s2.mp3",
+      "durationSec": 8.8,
+      "hash": "c70e8e4554a6f4ea",
+      "fileSizeKb": 51
+    },
+    "q11-s3": {
+      "url": "/audio/gmaths-oct-12-10-g3/q11-s3.mp3",
+      "durationSec": 3.6,
+      "hash": "a36cc5de9b34c4b0",
+      "fileSizeKb": 21
+    },
+    "q13-s2": {
+      "url": "/audio/gmaths-oct-12-10-g3/q13-s2.mp3",
+      "durationSec": 8.5,
+      "hash": "04e65ced7ad40ae7",
+      "fileSizeKb": 50
+    },
+    "q13-s3": {
+      "url": "/audio/gmaths-oct-12-10-g3/q13-s3.mp3",
+      "durationSec": 4.4,
+      "hash": "fadb191883c4e2f0",
+      "fileSizeKb": 26
+    },
+    "q14-s1": {
+      "url": "/audio/gmaths-oct-12-10-g3/q14-s1.mp3",
+      "durationSec": 8.5,
+      "hash": "d8f6e43e2d9e5c13",
+      "fileSizeKb": 50
+    },
+    "q11-s2": {
+      "url": "/audio/gmaths-oct-12-10-g3/q11-s2.mp3",
+      "durationSec": 16.3,
+      "hash": "5fdb62ec78b43520",
+      "fileSizeKb": 96
+    },
+    "q15-s1": {
+      "url": "/audio/gmaths-oct-12-10-g3/q15-s1.mp3",
+      "durationSec": 6.3,
+      "hash": "0b90b7b3b6de960a",
+      "fileSizeKb": 37
+    },
+    "q15-s2": {
+      "url": "/audio/gmaths-oct-12-10-g3/q15-s2.mp3",
+      "durationSec": 10.3,
+      "hash": "e5a2a6c9320ac684",
+      "fileSizeKb": 61
+    },
+    "q14-s2": {
+      "url": "/audio/gmaths-oct-12-10-g3/q14-s2.mp3",
+      "durationSec": 9.5,
+      "hash": "ec6f1ea22ad2962f",
+      "fileSizeKb": 56
+    },
+    "q13-s1": {
+      "url": "/audio/gmaths-oct-12-10-g3/q13-s1.mp3",
+      "durationSec": 11.8,
+      "hash": "ff4b6f4bfc79b22f",
+      "fileSizeKb": 69
+    },
+    "q16-s1": {
+      "url": "/audio/gmaths-oct-12-10-g3/q16-s1.mp3",
+      "durationSec": 8.4,
+      "hash": "bfc12de7c50dcc5b",
+      "fileSizeKb": 49
+    },
+    "q16-s2": {
+      "url": "/audio/gmaths-oct-12-10-g3/q16-s2.mp3",
+      "durationSec": 15.1,
+      "hash": "160804f94f3fa449",
+      "fileSizeKb": 88
+    },
+    "q16-s3": {
+      "url": "/audio/gmaths-oct-12-10-g3/q16-s3.mp3",
+      "durationSec": 6.7,
+      "hash": "0673f1459466177d",
+      "fileSizeKb": 39
+    },
+    "q17-s1": {
+      "url": "/audio/gmaths-oct-12-10-g3/q17-s1.mp3",
+      "durationSec": 14.2,
+      "hash": "6f8237383f614660",
+      "fileSizeKb": 83
+    },
+    "q17-s2": {
+      "url": "/audio/gmaths-oct-12-10-g3/q17-s2.mp3",
+      "durationSec": 11.9,
+      "hash": "a08abb20789d4de6",
+      "fileSizeKb": 70
+    },
+    "q17-s3": {
+      "url": "/audio/gmaths-oct-12-10-g3/q17-s3.mp3",
+      "durationSec": 3.9,
+      "hash": "2cf564a1d43d0ff1",
+      "fileSizeKb": 23
+    },
+    "q15-s3": {
+      "url": "/audio/gmaths-oct-12-10-g3/q15-s3.mp3",
+      "durationSec": 12.3,
+      "hash": "c34eefb70547e132",
+      "fileSizeKb": 72
+    },
+    "q18-s1": {
+      "url": "/audio/gmaths-oct-12-10-g3/q18-s1.mp3",
+      "durationSec": 14.1,
+      "hash": "c21dd13daf6e8f26",
+      "fileSizeKb": 83
+    },
+    "q19-s1": {
+      "url": "/audio/gmaths-oct-12-10-g3/q19-s1.mp3",
+      "durationSec": 12.7,
+      "hash": "1e61b6ed81d1f559",
+      "fileSizeKb": 74
+    },
+    "q18-s2": {
+      "url": "/audio/gmaths-oct-12-10-g3/q18-s2.mp3",
+      "durationSec": 13.2,
+      "hash": "a21078805a7b8fb2",
+      "fileSizeKb": 77
+    },
+    "q19-s3": {
+      "url": "/audio/gmaths-oct-12-10-g3/q19-s3.mp3",
+      "durationSec": 5.6,
+      "hash": "0d8e200aadb0240a",
+      "fileSizeKb": 33
+    },
+    "q20-s1": {
+      "url": "/audio/gmaths-oct-12-10-g3/q20-s1.mp3",
+      "durationSec": 11.9,
+      "hash": "a453e0cc5b2b12bd",
+      "fileSizeKb": 70
+    },
+    "q20-s2": {
+      "url": "/audio/gmaths-oct-12-10-g3/q20-s2.mp3",
+      "durationSec": 18.7,
+      "hash": "4a6d985bd779f69b",
+      "fileSizeKb": 110
+    },
+    "q19-s2": {
+      "url": "/audio/gmaths-oct-12-10-g3/q19-s2.mp3",
+      "durationSec": 13.4,
+      "hash": "4ce1489416ab1369",
+      "fileSizeKb": 78
+    },
+    "q20-s3": {
+      "url": "/audio/gmaths-oct-12-10-g3/q20-s3.mp3",
+      "durationSec": 14.2,
+      "hash": "386541a02b951e09",
+      "fileSizeKb": 83
+    }
+  }
+}

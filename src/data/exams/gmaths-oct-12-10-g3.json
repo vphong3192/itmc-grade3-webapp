@@ -1,0 +1,1275 @@
+{
+  "id": "gmaths-oct-12-10-g3",
+  "titleEn": "Set 1 – GMaths Advanced Practice (October, Grade 3)",
+  "titleVi": "Đề 1 – Toán nâng cao Lớp 3 (GMaths October)",
+  "subtitleEn": "Mathematics – Grade 3 • Advanced Practice Worksheet (20 Questions)",
+  "subtitleVi": "Phiếu luyện nâng cao 20 câu gồm Tính nhanh, Hình học, Thời gian, Quy luật và Tư duy logic",
+  "grade": 3,
+  "year": 2026,
+  "sourceType": "worksheet",
+  "difficulty": "challenge",
+  "verified": true,
+  "durationMinutes": 60,
+  "maxScore": 100,
+  "sections": [
+    {
+      "id": "part1",
+      "titleEn": "Part I (Questions 1 – 10)",
+      "titleVi": "Phần I: Khởi động & Nền tảng (Câu 1 – 10)",
+      "questionRange": [1, 10],
+      "scoring": { "correct": 5, "blank": 0, "incorrect": 0 },
+      "instructionsEn": "Questions 1 – 10: Each correct answer is worth 5 points.",
+      "instructionsVi": "Câu 1 – 10: Mỗi câu trả lời đúng được +5 điểm, sai hoặc bỏ trống 0 điểm."
+    },
+    {
+      "id": "part2",
+      "titleEn": "Part II (Questions 11 – 20)",
+      "titleVi": "Phần II: Thử thách nâng cao (Câu 11 – 20)",
+      "questionRange": [11, 20],
+      "scoring": { "correct": 5, "blank": 0, "incorrect": 0 },
+      "instructionsEn": "Questions 11 – 20: Each correct answer is worth 5 points.",
+      "instructionsVi": "Câu 11 – 20: Mỗi câu trả lời đúng được +5 điểm, sai hoặc bỏ trống 0 điểm."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "section": "part1",
+      "kind": "short-answer",
+      "problemType": "fast-calc",
+      "promptEn": "Which one is greater: 45 × 6 + 135 or 450?",
+      "promptVi": "Số nào lớn hơn: 45 × 6 + 135 hay 450?",
+      "hintVi": "Con hãy tính giá trị của biểu thức 45 × 6 + 135 trước (nhớ nhân trước, cộng sau), rồi so sánh kết quả với 450 nhé!",
+      "paperTipVi": "Lấy giấy bút đặt tính nhân 45 × 6 trước rồi cộng thêm 135, sau đó so sánh hai số!",
+      "correctAnswer": "450",
+      "acceptedAnswers": ["450"],
+      "glossaryTerms": ["greater-than", "calculate"],
+      "lessonSteps": [
+        {
+          "id": "q01-s1",
+          "titleVi": "Hiểu đề bài",
+          "narrationVi": "Đề bài hỏi giữa 45 nhân 6 cộng 135 và số 450, bên nào lớn hơn. Cụm từ greater nghĩa là lớn hơn đấy con!",
+          "subtitleVi": "Tính 45 × 6 + 135 rồi so sánh với 450.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Quy tắc thứ tự phép tính",
+            "lines": [
+              "greater = lớn hơn",
+              "Thực hiện phép nhân trước, phép cộng sau"
+            ],
+            "highlight": "Tính 45 × 6 trước rồi mới cộng 135",
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q01-s2",
+          "titleVi": "Tính giá trị biểu thức",
+          "narrationVi": "Ta tính 45 nhân 6 bằng 270. Sau đó lấy 270 cộng 135 bằng 405.",
+          "subtitleVi": "45 × 6 = 270; 270 + 135 = 405.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "equation",
+            "title": "Tính từng bước trên giấy",
+            "lines": [
+              "45 × 6 = 270",
+              "270 + 135 = 405"
+            ],
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q01-s3",
+          "titleVi": "So sánh và kết luận",
+          "narrationVi": "So sánh 405 và 450 thì 450 lớn hơn 405. Vậy số lớn hơn là 450!",
+          "subtitleVi": "450 > 405 nên 450 lớn hơn.",
+          "durationSec": 7,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "So sánh kết quả",
+            "lines": [
+              "405 < 450"
+            ],
+            "highlight": "Đáp án đúng: 450",
+            "badge": "450",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "section": "part1",
+      "kind": "short-answer",
+      "problemType": "time-calendar",
+      "promptEn": "There are 24 hours in a day. How many hours are there in five days and a half?",
+      "promptVi": "Một ngày có 24 giờ. Hỏi năm ngày rưỡi có bao nhiêu giờ?",
+      "hintVi": "Năm ngày rưỡi gồm 5 ngày nguyên và nửa ngày (một nửa của 24 giờ). Con tính 5 ngày trước rồi cộng thêm nửa ngày nhé!",
+      "paperTipVi": "Tách thành 2 bước trên giấy: 5 × 24 giờ + (24 ÷ 2) giờ.",
+      "correctAnswer": "132",
+      "acceptedAnswers": ["132", "132 hours"],
+      "answerUnitVi": "giờ",
+      "glossaryTerms": ["hour", "double-half", "total"],
+      "lessonSteps": [
+        {
+          "id": "q02-s1",
+          "titleVi": "Hiểu cụm từ 'five days and a half'",
+          "narrationVi": "Một ngày có 24 giờ. Five days and a half nghĩa là 5 ngày rưỡi, tức là 5 ngày cộng thêm một nửa ngày nữa.",
+          "subtitleVi": "5 ngày rưỡi = 5 ngày + 1/2 ngày.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Tách đề bài",
+            "lines": [
+              "1 ngày = 24 giờ",
+              "a half = một nửa (1/2 ngày = 24 ÷ 2 = 12 giờ)"
+            ],
+            "highlight": "Tính 5 ngày + nửa ngày",
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q02-s2",
+          "titleVi": "Tính tổng số giờ",
+          "narrationVi": "5 ngày có 24 nhân 5 bằng 120 giờ. Nửa ngày có 24 chia 2 bằng 12 giờ. Cộng lại được 120 cộng 12 bằng 132 giờ!",
+          "subtitleVi": "24 × 5 + 12 = 120 + 12 = 132 giờ.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "equation",
+            "title": "Tính tổng số giờ",
+            "lines": [
+              "5 ngày: 24 × 5 = 120 (giờ)",
+              "Nửa ngày: 24 ÷ 2 = 12 (giờ)",
+              "Tổng: 120 + 12 = 132 (giờ)"
+            ],
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q02-s3",
+          "titleVi": "Chốt đáp án",
+          "narrationVi": "Vậy năm ngày rưỡi có tất cả 132 giờ.",
+          "subtitleVi": "Đáp án: 132 giờ.",
+          "durationSec": 6,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết quả cuối cùng",
+            "lines": ["5 ngày rưỡi = 132 giờ"],
+            "highlight": "Đáp án đúng: 132",
+            "badge": "132 giờ",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "section": "part1",
+      "kind": "short-answer",
+      "problemType": "fast-calc",
+      "promptEn": "Calculate: 45 x 9 + 23 x 9 + 32 x 9",
+      "promptVi": "Tính nhanh: 45 × 9 + 23 × 9 + 32 × 9",
+      "hintVi": "Cả 3 tích đều có thừa số chung là 9! Con đặt 9 ra ngoài rồi cộng 45 + 23 + 32 lại xem có ra số tròn trăm không nhé!",
+      "paperTipVi": "Viết lên giấy theo tính chất phân phối: (45 + 23 + 32) × 9 rồi ghép cặp tròn chục 23 + 32 + 45!",
+      "correctAnswer": "900",
+      "acceptedAnswers": ["900"],
+      "glossaryTerms": ["calculate", "multiplication", "sum"],
+      "lessonSteps": [
+        {
+          "id": "q03-s1",
+          "titleVi": "Nhận ra thừa số chung",
+          "narrationVi": "Quan sát biểu thức 45 nhân 9 cộng 23 nhân 9 cộng 32 nhân 9, cả ba phép nhân đều có số 9 giống nhau!",
+          "subtitleVi": "Đặt thừa số chung 9 ra ngoài.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Áp dụng tính chất phân phối",
+            "lines": [
+              "45 × 9 + 23 × 9 + 32 × 9",
+              "= (45 + 23 + 32) × 9"
+            ],
+            "highlight": "Thừa số chung là 9",
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q03-s2",
+          "titleVi": "Cộng gọn trong ngoặc",
+          "narrationVi": "Trong ngoặc, 45 cộng 23 bằng 68, rồi 68 cộng 32 tròn đúng 100! Nhân với 9 được 100 nhân 9 bằng 900.",
+          "subtitleVi": "45 + 23 + 32 = 100; 100 × 9 = 900.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "equation",
+            "title": "Tính nhẩm cực nhanh",
+            "lines": [
+              "45 + 23 + 32 = 68 + 32 = 100",
+              "100 × 9 = 900"
+            ],
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q03-s3",
+          "titleVi": "Chốt đáp án",
+          "narrationVi": "Kết quả của phép tính là 900.",
+          "subtitleVi": "Đáp án: 900.",
+          "durationSec": 6,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết quả",
+            "lines": ["45 × 9 + 23 × 9 + 32 × 9 = 900"],
+            "highlight": "Đáp án đúng: 900",
+            "badge": "900",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "section": "part1",
+      "kind": "short-answer",
+      "problemType": "fast-calc",
+      "promptEn": "Nick has 45 balloons and divides them equally into 5 bags. How many balloons are there in 4 bags?",
+      "promptVi": "Nick có 45 quả bóng bay và chia đều vào 5 túi. Hỏi trong 4 túi có bao nhiêu quả bóng bay?",
+      "hintVi": "Đây là bài toán rút về đơn vị: trước hết tính xem 1 túi có bao nhiêu quả bóng (45 ÷ 5), rồi nhân với 4 túi nhé!",
+      "paperTipVi": "Ghi 2 dòng rõ ràng lên giấy: 1 túi có ... quả → 4 túi có ... quả.",
+      "correctAnswer": "36",
+      "acceptedAnswers": ["36", "36 balloons"],
+      "answerUnitVi": "quả bóng",
+      "glossaryTerms": ["divided-equally", "division", "multiplication"],
+      "lessonSteps": [
+        {
+          "id": "q04-s1",
+          "titleVi": "Tìm số bóng trong 1 túi",
+          "narrationVi": "Nick có 45 quả bóng chia đều vào 5 túi. Cụm từ divides equally nghĩa là chia đều. Vậy mỗi túi có 45 chia 5 bằng 9 quả bóng.",
+          "subtitleVi": "45 ÷ 5 = 9 quả bóng mỗi túi.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "equation",
+            "title": "Bước 1: Rút về 1 túi",
+            "lines": [
+              "5 túi = 45 quả bóng",
+              "1 túi = 45 ÷ 5 = 9 (quả bóng)"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q04-s2",
+          "titleVi": "Tính số bóng trong 4 túi",
+          "narrationVi": "Mỗi túi có 9 quả bóng, vậy 4 túi sẽ có 9 nhân 4 bằng 36 quả bóng!",
+          "subtitleVi": "9 × 4 = 36 quả bóng.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Bước 2: Tính 4 túi",
+            "lines": [
+              "4 túi = 9 × 4 = 36 (quả bóng)"
+            ],
+            "highlight": "Đáp án đúng: 36",
+            "badge": "36 quả",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "section": "part1",
+      "kind": "multiple-choice",
+      "problemType": "charts-probability",
+      "promptEn": "The following pictograph shows the number of cows in 3 farms.\nWhich one of the following statements is true?",
+      "promptVi": "Biểu đồ tranh dưới đây cho biết số con bò ở 3 trang trại.\nPhát biểu nào sau đây là đúng?",
+      "hintVi": "Chú ý quy ước: 1 hình chú bò đại diện cho 15 con bò thật! Hãy tính số bò thật của từng trang trại A, B, C trước khi chọn đáp án.",
+      "paperTipVi": "Viết ngay lên giấy: A = 3 × 15, B = 1 × 15, C = 2 × 15 rồi kiểm tra từng câu A, B, C, D.",
+      "diagram": {
+        "type": "picture-chart",
+        "headers": ["Farm", "Number of cows"],
+        "icon": "cow",
+        "iconValue": 15,
+        "unitLabelEn": "cows",
+        "unitLabelVi": "con bò",
+        "rows": [
+          { "label": "A", "count": 3 },
+          { "label": "B", "count": 1 },
+          { "label": "C", "count": 2 }
+        ]
+      },
+      "options": [
+        { "key": "A", "textEn": "Farm A has 3 cows.", "textVi": "Trang trại A có 3 con bò." },
+        { "key": "B", "textEn": "Farm C has 20 cows.", "textVi": "Trang trại C có 20 con bò." },
+        { "key": "C", "textEn": "Farm B has 10 cows.", "textVi": "Trang trại B có 10 con bò." },
+        { "key": "D", "textEn": "Farm C has 15 cows more than Farm B.", "textVi": "Trang trại C có nhiều hơn trang trại B 15 con bò." }
+      ],
+      "correctAnswer": "D",
+      "glossaryTerms": ["picture-chart", "represent", "true-statement", "more-than"],
+      "lessonSteps": [
+        {
+          "id": "q05-s1",
+          "titleVi": "Đọc quy ước biểu đồ tranh",
+          "narrationVi": "Ở dòng ghi chú phía dưới bảng có ghi: mỗi hình con bò tương ứng với 15 con bò thật. Đừng quên nhân với 15 con nhé!",
+          "subtitleVi": "1 biểu tượng = 15 con bò.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Quy ước quan trọng",
+            "lines": [
+              "Each icon represents 15 cows = Mỗi hình đại diện cho 15 con bò"
+            ],
+            "highlight": "Số bò thật = Số hình × 15",
+            "tone": "warning"
+          }
+        },
+        {
+          "id": "q05-s2",
+          "titleVi": "Tính số bò từng trang trại",
+          "narrationVi": "Trang trại A có 3 hình nên có 3 nhân 15 bằng 45 con. Trang trại B có 1 hình là 15 con. Trang trại C có 2 hình là 2 nhân 15 bằng 30 con.",
+          "subtitleVi": "A = 45 con; B = 15 con; C = 30 con.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "equation",
+            "title": "Đếm chính xác từng trang trại",
+            "lines": [
+              "Farm A: 3 × 15 = 45 (con)",
+              "Farm B: 1 × 15 = 15 (con)",
+              "Farm C: 2 × 15 = 30 (con)"
+            ],
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q05-s3",
+          "titleVi": "Kiểm tra các đáp án",
+          "narrationVi": "Câu A nói A có 3 con là sai. Câu B nói C có 20 con là sai. Câu C nói B có 10 con cũng sai. Câu D nói trang trại C nhiều hơn B 15 con bò: 30 trừ 15 đúng bằng 15! Đáp án là D.",
+          "subtitleVi": "Farm C − Farm B = 30 − 15 = 15 con.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kiểm chứng từng lựa chọn",
+            "lines": [
+              "A sai (45 ≠ 3), B sai (30 ≠ 20), C sai (15 ≠ 10)",
+              "D đúng: 30 − 15 = 15 con"
+            ],
+            "highlight": "Đáp án đúng: D",
+            "badge": "D. Farm C has 15 cows more than Farm B.",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "section": "part1",
+      "kind": "short-answer",
+      "problemType": "measurement",
+      "promptEn": "John bought 6 Harry Potter books at $150 each. What was the total cost?",
+      "promptVi": "John mua 6 quyển sách Harry Potter, mỗi quyển giá 150 đô-la. Hỏi tổng số tiền phải trả là bao nhiêu?",
+      "hintVi": "Mỗi quyển giá $150, mua 6 quyển thì con lấy 150 nhân với 6 nhé!",
+      "paperTipVi": "Đặt tính nhân 150 × 6 trên giấy (hoặc tính nhẩm 15 × 6 rồi thêm một chữ số 0).",
+      "correctAnswer": "900",
+      "acceptedAnswers": ["900", "$900", "900$"],
+      "answerUnitVi": "$ (đô-la)",
+      "glossaryTerms": ["total", "multiplication"],
+      "lessonSteps": [
+        {
+          "id": "q06-s1",
+          "titleVi": "Tóm tắt bài toán",
+          "narrationVi": "John mua 6 quyển sách với giá 150 đô-la mỗi quyển. Để tìm tổng số tiền (total cost), ta lấy giá tiền 1 quyển nhân với 6.",
+          "subtitleVi": "Tổng tiền = 150 × 6.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Phép tính cần làm",
+            "lines": [
+              "1 quyển: $150",
+              "6 quyển: $150 × 6"
+            ],
+            "highlight": "Tính 150 × 6",
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q06-s2",
+          "titleVi": "Tính nhanh và chốt kết quả",
+          "narrationVi": "Ta tính 15 nhân 6 bằng 90, thêm một chữ số 0 vào sau ta được 900. Vậy tổng số tiền là 900 đô-la!",
+          "subtitleVi": "150 × 6 = 900 ($900).",
+          "durationSec": 8,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết quả",
+            "lines": [
+              "15 × 6 = 90 → 150 × 6 = 900"
+            ],
+            "highlight": "Đáp án đúng: $900 (nhập 900)",
+            "badge": "$900",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "section": "part1",
+      "kind": "short-answer",
+      "problemType": "geometry",
+      "promptEn": "The perimeter of a rectangle is 6 times the width. How many times is the length of the rectangle as long as its width?",
+      "promptVi": "Chu vi của một hình chữ nhật gấp 6 lần chiều rộng. Hỏi chiều dài của hình chữ nhật gấp mấy lần chiều rộng?",
+      "hintVi": "Chu vi hình chữ nhật = 2 × (chiều dài + chiều rộng). Nếu chu vi gấp 6 lần chiều rộng thì nửa chu vi (chiều dài + chiều rộng) gấp mấy lần chiều rộng?",
+      "paperTipVi": "Vẽ sơ đồ đoạn thẳng trên giấy: chiều rộng là 1 phần → chu vi là 6 phần → nửa chu vi là 3 phần!",
+      "correctAnswer": "2",
+      "acceptedAnswers": ["2", "2 times"],
+      "answerUnitVi": "lần",
+      "glossaryTerms": ["perimeter", "rectangle", "length-width"],
+      "lessonSteps": [
+        {
+          "id": "q07-s1",
+          "titleVi": "Dùng công thức chu vi",
+          "narrationVi": "Chu vi hình chữ nhật bằng 2 lần tổng chiều dài và chiều rộng. Đề bài cho chu vi gấp 6 lần chiều rộng.",
+          "subtitleVi": "Chu vi = 6 × chiều rộng.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "diagram",
+            "title": "Coi chiều rộng là 1 phần",
+            "diagram": {
+              "type": "bar-model",
+              "totalLabel": "Chu vi = 6 phần",
+              "bars": [
+                { "label": "Chiều rộng", "value": 1, "displayValue": "1 phần", "color": "#38bdf8" },
+                { "label": "Nửa chu vi (Dài + Rộng)", "value": 3, "displayValue": "6 ÷ 2 = 3 phần", "color": "#818cf8" }
+              ]
+            },
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q07-s2",
+          "titleVi": "Tìm số phần của chiều dài",
+          "narrationVi": "Vì chu vi là 6 phần nên nửa chu vi (gồm chiều dài cộng chiều rộng) là 6 chia 2 bằng 3 phần. Bớt đi chiều rộng 1 phần thì chiều dài chiếm 3 trừ 1 bằng 2 phần!",
+          "subtitleVi": "Nửa chu vi = 3 phần → Chiều dài = 3 − 1 = 2 phần.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "equation",
+            "title": "Tính theo số phần",
+            "lines": [
+              "Chiều dài + Chiều rộng = 6 ÷ 2 = 3 (lần chiều rộng)",
+              "Chiều dài = 3 − 1 = 2 (lần chiều rộng)"
+            ],
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q07-s3",
+          "titleVi": "Chốt đáp án",
+          "narrationVi": "Vậy chiều dài gấp 2 lần chiều rộng. Đáp án là 2!",
+          "subtitleVi": "Kiểm tra: (2 + 1) × 2 = 6 lần chiều rộng (đúng!).",
+          "durationSec": 7,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết quả",
+            "lines": ["Chiều dài gấp 2 lần chiều rộng."],
+            "highlight": "Đáp án đúng: 2",
+            "badge": "2 lần",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "section": "part1",
+      "kind": "short-answer",
+      "problemType": "fast-calc",
+      "promptEn": "The product of two numbers is 5 times the first factor. Find the second factor.",
+      "promptVi": "Tích của hai số gấp 5 lần thừa số thứ nhất. Tìm thừa số thứ hai.",
+      "hintVi": "Tích = Thừa số thứ nhất × Thừa số thứ hai. Mà đề cho Tích = Thừa số thứ nhất × 5. Vậy thừa số thứ hai bằng mấy?",
+      "paperTipVi": "Viết đẳng thức lên giấy: Số 1 × Số 2 = Số 1 × 5 rồi so sánh hai vế!",
+      "correctAnswer": "5",
+      "acceptedAnswers": ["5"],
+      "glossaryTerms": ["product", "equal-to"],
+      "lessonSteps": [
+        {
+          "id": "q08-s1",
+          "titleVi": "Viết công thức phép nhân",
+          "narrationVi": "Trong phép nhân hai số, tích bằng thừa số thứ nhất nhân với thừa số thứ hai.",
+          "subtitleVi": "Thừa số 1 × Thừa số 2 = Tích.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "equation",
+            "title": "So sánh theo đề bài",
+            "lines": [
+              "Tích = Thừa số thứ nhất × Thừa số thứ hai",
+              "Đề bài cho: Tích = Thừa số thứ nhất × 5"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q08-s2",
+          "titleVi": "Suy ra thừa số thứ hai",
+          "narrationVi": "So sánh hai dòng trên, ta thấy ngay thừa số thứ hai chính là 5! Ví dụ 3 nhân 5 bằng 15, gấp 5 lần số 3.",
+          "subtitleVi": "Thừa số thứ hai = 5.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết quả",
+            "lines": ["Thừa số thứ hai = 5"],
+            "highlight": "Đáp án đúng: 5",
+            "badge": "5",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "section": "part1",
+      "kind": "short-answer",
+      "problemType": "combinatorics-logic",
+      "promptEn": "There are 10 teams in Brighton Football League. Each team plays only 1 match with another team. How many matches are there in the league?",
+      "promptVi": "Giải bóng đá Brighton có 10 đội tham gia. Mỗi đội chỉ đấu đúng 1 trận với mỗi đội khác. Hỏi cả giải đấu có tất cả bao nhiêu trận?",
+      "hintVi": "Mỗi đội trong 10 đội sẽ đấu với 9 đội còn lại. Nhưng nếu lấy 10 × 9 thì mỗi trận đã bị đếm 2 lần (ví dụ A gặp B và B gặp A), nên ta phải chia cho 2!",
+      "paperTipVi": "Dùng công thức bắt tay / đấu vòng tròn 1 lượt trên giấy: 10 × 9 ÷ 2 (hoặc cộng 9 + 8 + ... + 1).",
+      "correctAnswer": "45",
+      "acceptedAnswers": ["45", "45 matches"],
+      "answerUnitVi": "trận đấu",
+      "glossaryTerms": ["team", "match", "tournament-league"],
+      "lessonSteps": [
+        {
+          "id": "q09-s1",
+          "titleVi": "Cách đếm theo từng đội",
+          "narrationVi": "Đội thứ nhất đấu với 9 đội kia nên có 9 trận. Đội thứ hai đấu với 8 đội chưa gặp nên thêm 8 trận... cứ thế đến đội cuối cùng là 9 + 8 + 7 + 6 + 5 + 4 + 3 + 2 + 1.",
+          "subtitleVi": "Hoặc dùng cách đếm nhanh: 10 đội × 9 đối thủ, rồi chia 2.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "equation",
+            "title": "Hai cách tính cùng ra một kết quả",
+            "lines": [
+              "Cách 1: 9 + 8 + 7 + 6 + 5 + 4 + 3 + 2 + 1",
+              "Cách 2: (10 × 9) ÷ 2"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q09-s2",
+          "titleVi": "Tính kết quả",
+          "narrationVi": "Lấy 10 nhân 9 bằng 90, chia 2 bằng 45. Nếu cộng dồn 9 + 8 + ... + 1 cũng bằng đúng 45 trận!",
+          "subtitleVi": "90 ÷ 2 = 45 trận đấu.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Tổng số trận đấu",
+            "lines": [
+              "10 × 9 ÷ 2 = 45 (trận)"
+            ],
+            "highlight": "Đáp án đúng: 45",
+            "badge": "45 trận",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "section": "part1",
+      "kind": "short-answer",
+      "problemType": "fast-calc",
+      "promptEn": "Find the product of the greatest 2-digit number and the smallest 2-digit number.",
+      "promptVi": "Tìm tích của số lớn nhất có 2 chữ số và số nhỏ nhất có 2 chữ số.",
+      "hintVi": "Số lớn nhất có 2 chữ số là 99, số nhỏ nhất có 2 chữ số là 10. Con hãy nhân hai số này lại nhé!",
+      "paperTipVi": "Viết rõ hai số ra giấy trước: 99 và 10, sau đó lấy 99 × 10.",
+      "correctAnswer": "990",
+      "acceptedAnswers": ["990"],
+      "glossaryTerms": ["product", "largest", "smallest", "digit"],
+      "lessonSteps": [
+        {
+          "id": "q10-s1",
+          "titleVi": "Tìm hai số cần nhân",
+          "narrationVi": "Số tự nhiên lớn nhất có 2 chữ số là 99. Số tự nhiên nhỏ nhất có 2 chữ số là 10.",
+          "subtitleVi": "Hai số là 99 và 10.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Xác định hai thừa số",
+            "lines": [
+              "greatest 2-digit number = 99",
+              "smallest 2-digit number = 10"
+            ],
+            "highlight": "Tích cần tìm = 99 × 10",
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q10-s2",
+          "titleVi": "Tính tích",
+          "narrationVi": "Khi nhân một số với 10, ta chỉ cần viết thêm một chữ số 0 vào bên phải số đó: 99 nhân 10 bằng 990!",
+          "subtitleVi": "99 × 10 = 990.",
+          "durationSec": 7,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết quả",
+            "lines": ["99 × 10 = 990"],
+            "highlight": "Đáp án đúng: 990",
+            "badge": "990",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "section": "part2",
+      "kind": "short-answer",
+      "problemType": "cryptarithm",
+      "promptEn": "Find a 3-digit number such that the hundreds digit is 3 times the tens digit, the tens digit is 3 times the ones digit.",
+      "promptVi": "Tìm một số có 3 chữ số sao cho chữ số hàng trăm gấp 3 lần chữ số hàng chục, và chữ số hàng chục gấp 3 lần chữ số hàng đơn vị.",
+      "hintVi": "Thử giá trị cho chữ số hàng đơn vị từ nhỏ đến lớn: nếu hàng đơn vị là 0 thì hàng trăm cũng là 0 (không phải số 3 chữ số). Nếu hàng đơn vị là 1 thì sao? Nếu là 2 thì sao?",
+      "paperTipVi": "Viết dạng abc lên giấy rồi thử lần lượt chữ số hàng đơn vị c = 0, 1, 2!",
+      "correctAnswer": "931",
+      "acceptedAnswers": ["931"],
+      "glossaryTerms": ["digit"],
+      "lessonSteps": [
+        {
+          "id": "q11-s1",
+          "titleVi": "Đọc kỹ quan hệ giữa 3 chữ số",
+          "narrationVi": "Gọi số có 3 chữ số là abc. Hàng chục gấp 3 lần hàng đơn vị, còn hàng trăm lại gấp 3 lần hàng chục.",
+          "subtitleVi": "b = 3 × c và a = 3 × b.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Thử từ hàng đơn vị c",
+            "lines": [
+              "Hàng chục = hàng đơn vị × 3",
+              "Hàng trăm = hàng chục × 3 = hàng đơn vị × 9"
+            ],
+            "highlight": "Mỗi chữ số chỉ từ 0 đến 9, riêng hàng trăm khác 0",
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q11-s2",
+          "titleVi": "Thử các trường hợp của hàng đơn vị",
+          "narrationVi": "Nếu hàng đơn vị bằng 0 thì hàng chục và hàng trăm đều bằng 0, loại! Nếu hàng đơn vị bằng 1 thì hàng chục là 1 nhân 3 bằng 3, hàng trăm là 3 nhân 3 bằng 9, hợp lệ! Nếu hàng đơn vị bằng 2 thì hàng trăm tới 18, không phải chữ số.",
+          "subtitleVi": "c = 1 → b = 3 → a = 9.",
+          "durationSec": 10,
+          "visual": {
+            "kind": "equation",
+            "title": "Kiểm tra từng giá trị",
+            "lines": [
+              "c = 0 → a = 0 (loại, không phải số 3 chữ số)",
+              "c = 1 → b = 3, a = 9 → số 931 (đúng!)",
+              "c = 2 → b = 6, a = 18 (loại vì 18 > 9)"
+            ],
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q11-s3",
+          "titleVi": "Chốt đáp án",
+          "narrationVi": "Vậy số cần tìm duy nhất là 931!",
+          "subtitleVi": "9 = 3 × 3 và 3 = 3 × 1.",
+          "durationSec": 6,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Số có 3 chữ số duy nhất",
+            "lines": ["931"],
+            "highlight": "Đáp án đúng: 931",
+            "badge": "931",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "section": "part2",
+      "kind": "short-answer",
+      "problemType": "patterns",
+      "promptEn": "The next number in the sequence is:",
+      "promptVi": "Số tiếp theo trong dãy số trên đoàn tàu là:",
+      "hintVi": "Quan sát mối liên hệ từ toa trước sang toa sau: 10 → 20 → 40 → 80. Mỗi lần ta nhân với mấy?",
+      "paperTipVi": "Viết dãy 10, 20, 40, 80 ra giấy và nối mũi tên phép tính giữa các số liên tiếp!",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/gmaths-oct-12-10-g3/q12-train.svg",
+        "altEn": "Train with numbers 10, 20, 40, 80, ?",
+        "altVi": "Đoàn tàu mang các số 10, 20, 40, 80, ?",
+        "width": 560,
+        "height": 105
+      },
+      "correctAnswer": "160",
+      "acceptedAnswers": ["160"],
+      "glossaryTerms": ["next-number", "pattern"],
+      "lessonSteps": [
+        {
+          "id": "q12-s1",
+          "titleVi": "Tìm quy luật của các toa tàu",
+          "narrationVi": "Nhìn từ trái sang phải, các toa tàu lần lượt mang số 10, 20, 40, 80. Ta thấy 10 nhân 2 bằng 20, 20 nhân 2 bằng 40, 40 nhân 2 bằng 80.",
+          "subtitleVi": "Quy luật: số sau = số trước × 2.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "equation",
+            "title": "Quy luật gấp đôi (× 2)",
+            "lines": [
+              "10 × 2 = 20",
+              "20 × 2 = 40",
+              "40 × 2 = 80"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q12-s2",
+          "titleVi": "Tính số ở toa dấu hỏi chấm",
+          "narrationVi": "Áp dụng quy luật nhân 2 cho số 80: 80 nhân 2 bằng 160. Vậy số ở toa cuối cùng là 160!",
+          "subtitleVi": "80 × 2 = 160.",
+          "durationSec": 7,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Toa tàu tiếp theo",
+            "lines": ["80 × 2 = 160"],
+            "highlight": "Đáp án đúng: 160",
+            "badge": "160",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "section": "part2",
+      "kind": "short-answer",
+      "inputType": "text",
+      "answerPlaceholder": "Ví dụ: green",
+      "problemType": "patterns",
+      "promptEn": "Sophie draws monkeys: a blue one, a green, a red, a black, a yellow, then a blue, a green, a red, a black, a yellow and so on. What color is the 17th monkey?",
+      "promptVi": "Sophie vẽ các chú khỉ theo thứ tự màu: xanh dương, xanh lá, đỏ, đen, vàng, rồi lại xanh dương, xanh lá, đỏ, đen, vàng... Hỏi chú khỉ thứ 17 có màu gì?",
+      "hintVi": "Chu kỳ lặp lại gồm 5 màu: 1-blue, 2-green, 3-red, 4-black, 5-yellow. Con lấy 17 chia cho 5 xem dư mấy nhé!",
+      "paperTipVi": "Đánh số 1 đến 5 cho 5 màu lặp lại, rồi thực hiện phép chia 17 ÷ 5 để tìm số dư.",
+      "correctAnswer": "green",
+      "acceptedAnswers": ["green", "xanh lá", "màu xanh lá", "xanh lục"],
+      "answerUnitVi": "màu tiếng Anh (VD: green)",
+      "glossaryTerms": ["pattern", "remainder"],
+      "lessonSteps": [
+        {
+          "id": "q13-s1",
+          "titleVi": "Xác định chu kỳ lặp lại",
+          "narrationVi": "Các chú khỉ lặp lại theo nhóm 5 màu cố định: thứ 1 xanh dương (blue), thứ 2 xanh lá (green), thứ 3 đỏ (red), thứ 4 đen (black), thứ 5 vàng (yellow).",
+          "subtitleVi": "Chu kỳ gồm 5 màu lặp lại liên tục.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Nhóm 5 màu lặp lại",
+            "lines": [
+              "1: blue (xanh dương) • 2: green (xanh lá)",
+              "3: red (đỏ) • 4: black (đen) • 5: yellow (vàng)"
+            ],
+            "highlight": "Chu kỳ = 5",
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q13-s2",
+          "titleVi": "Chia lấy số dư",
+          "narrationVi": "Ta lấy 17 chia 5 được 3 nhóm tròn và dư 2 chú khỉ. Số dư 2 ứng với màu đứng ở vị trí thứ 2 trong chu kỳ!",
+          "subtitleVi": "17 ÷ 5 = 3 (dư 2) → vị trí thứ 2.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "equation",
+            "title": "Phép chia tìm vị trí",
+            "lines": [
+              "17 ÷ 5 = 3 dư 2",
+              "Dư 2 → màu thứ 2 trong nhóm: green"
+            ],
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q13-s3",
+          "titleVi": "Chốt đáp án",
+          "narrationVi": "Vị trí thứ 2 là màu xanh lá, tiếng Anh là green!",
+          "subtitleVi": "Đáp án: green.",
+          "durationSec": 6,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Chú khỉ thứ 17",
+            "lines": ["Vị trí thứ 2 trong chu kỳ: green (xanh lá)"],
+            "highlight": "Đáp án đúng: green",
+            "badge": "green",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "section": "part2",
+      "kind": "short-answer",
+      "problemType": "fast-calc",
+      "promptEn": "Peter complained to his father: “If I had picked up twice as many oranges as I really did, I would have 34 oranges more than I have now.” How many oranges did Peter pick up?",
+      "promptVi": "Peter nói với bố: “Nếu con hái được số cam gấp đôi số cam con thực sự hái, thì con sẽ có nhiều hơn hiện tại 34 quả cam.” Hỏi Peter đã hái được bao nhiêu quả cam?",
+      "hintVi": "Số cam hiện tại là 1 phần. Gấp đôi lên là 2 phần. Phần nhiều hơn (2 phần − 1 phần) chính là 34 quả!",
+      "paperTipVi": "Vẽ sơ đồ đoạn thẳng trên giấy: Hiện tại = 1 đoạn; Gấp đôi = 2 đoạn bằng nhau.",
+      "correctAnswer": "34",
+      "acceptedAnswers": ["34", "34 oranges"],
+      "answerUnitVi": "quả cam",
+      "glossaryTerms": ["double-half", "more-than"],
+      "lessonSteps": [
+        {
+          "id": "q14-s1",
+          "titleVi": "Vẽ sơ đồ đoạn thẳng",
+          "narrationVi": "Gọi số cam Peter thực sự hái là 1 phần. Nếu hái gấp đôi (twice as many) thì sẽ được 2 phần như thế.",
+          "subtitleVi": "Số cam gấp đôi nhiều hơn ban đầu đúng 1 phần.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "diagram",
+            "title": "So sánh bằng sơ đồ đoạn thẳng",
+            "diagram": {
+              "type": "bar-model",
+              "bars": [
+                { "label": "Thực tế hái", "value": 1, "displayValue": "1 phần (? quả)", "color": "#38bdf8" },
+                { "label": "Nếu gấp đôi", "value": 2, "displayValue": "2 phần (hơn 34 quả)", "color": "#f59e0b" }
+              ]
+            },
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q14-s2",
+          "titleVi": "Tìm số cam thực tế",
+          "narrationVi": "Hiệu giữa 2 phần và 1 phần là 1 phần, và đề bài cho phần nhiều hơn này đúng bằng 34 quả! Vậy Peter đã hái 34 quả cam.",
+          "subtitleVi": "2 phần − 1 phần = 1 phần = 34 quả.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kiểm tra lại",
+            "lines": [
+              "Thực tế: 34 quả",
+              "Gấp đôi: 34 × 2 = 68 quả (68 − 34 = 34 quả nhiều hơn)"
+            ],
+            "highlight": "Đáp án đúng: 34",
+            "badge": "34 quả cam",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "section": "part2",
+      "kind": "short-answer",
+      "problemType": "combinatorics-logic",
+      "promptEn": "The number of digits used to write all the page numbers in a book is 35. How many pages does the book have in total?",
+      "promptVi": "Để đánh số tất cả các trang của một quyển sách người ta cần dùng đúng 35 chữ số. Hỏi quyển sách đó có tất cả bao nhiêu trang?",
+      "hintVi": "Từ trang 1 đến trang 9 có 9 trang, mỗi trang dùng 1 chữ số (tổng 9 chữ số). Số chữ số còn lại (35 − 9 = 26) dùng cho các trang có 2 chữ số (từ trang 10 trở đi)!",
+      "paperTipVi": "Chia 2 nhóm trên giấy: Trang 1–9 (1 chữ số/trang) và Trang 10 trở lên (2 chữ số/trang).",
+      "correctAnswer": "22",
+      "acceptedAnswers": ["22", "22 pages"],
+      "answerUnitVi": "trang",
+      "glossaryTerms": ["digit", "total"],
+      "lessonSteps": [
+        {
+          "id": "q15-s1",
+          "titleVi": "Đếm chữ số cho trang có 1 chữ số",
+          "narrationVi": "Các trang từ 1 đến 9 có tất cả 9 trang, mỗi trang viết bằng 1 chữ số nên dùng hết 9 chữ số.",
+          "subtitleVi": "Trang 1–9: dùng 9 chữ số.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "equation",
+            "title": "Bước 1: Các trang có 1 chữ số",
+            "lines": [
+              "Trang 1 đến trang 9: 9 trang × 1 chữ số = 9 chữ số",
+              "Số chữ số còn lại: 35 − 9 = 26 chữ số"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q15-s2",
+          "titleVi": "Tính số trang có 2 chữ số",
+          "narrationVi": "Còn lại 26 chữ số để viết các trang từ số 10 trở đi, mỗi trang cần 2 chữ số. Vậy có 26 chia 2 bằng 13 trang có 2 chữ số!",
+          "subtitleVi": "26 ÷ 2 = 13 trang có 2 chữ số.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "equation",
+            "title": "Bước 2: Các trang có 2 chữ số",
+            "lines": [
+              "Số trang có 2 chữ số: 26 ÷ 2 = 13 (trang)",
+              "Tổng số trang: 9 + 13 = 22 (trang)"
+            ],
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q15-s3",
+          "titleVi": "Kiểm tra lại kết quả",
+          "narrationVi": "Kiểm tra: trang 1 đến 9 dùng 9 chữ số, trang 10 đến 22 có 13 trang dùng 26 chữ số, tổng cộng 9 + 26 = 35 chữ số. Đáp án là 22 trang!",
+          "subtitleVi": "Tổng cộng 22 trang.",
+          "durationSec": 7,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết quả",
+            "lines": ["Quyển sách có 22 trang (từ trang 1 đến trang 22)."],
+            "highlight": "Đáp án đúng: 22",
+            "badge": "22 trang",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "section": "part2",
+      "kind": "short-answer",
+      "inputType": "text",
+      "answerPlaceholder": "Ví dụ: 2 and 3",
+      "problemType": "geometry",
+      "promptEn": "Which two of these figures can be used to cover exactly the empty area?",
+      "promptVi": "Hai hình nào trong các hình sau có thể ghép lại để lấp kín vừa khít phần diện tích trống?",
+      "hintVi": "Lưu ý: Hình lưới 6×6 trên phiếu in bị thiếu bớt cột so với đề gốc Kangaroo 2003 (17 ô trống). Trong đề gốc với 4 mảnh ghép 1 (9 ô), 2 (10 ô), 3 (7 ô), 4 (8 ô), cặp mảnh ghép chuẩn là 2 và 3 (10 + 7 = 17 ô).",
+      "paperTipVi": "Con đếm số ô vuông của từng hình: Hình 1 = 9 ô, Hình 2 = 10 ô, Hình 3 = 7 ô, Hình 4 = 8 ô rồi kiểm tra cách xoay ghép nhé!",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/gmaths-oct-12-10-g3/q16-empty-area.svg",
+        "altEn": "Grid with empty area and four polyomino figures labeled 1, 2, 3, 4",
+        "altVi": "Lưới ô vuông có phần trống và 4 hình đánh số 1, 2, 3, 4",
+        "width": 540,
+        "height": 290,
+        "captionVi": "Ghi chú: Đề gốc Kangaroo 2003 (Lớp 3–4, câu 18) có phần trống 17 ô; lưới trên phiếu in bị co còn 6×6 (9 ô trống)."
+      },
+      "correctAnswer": "2 and 3",
+      "acceptedAnswers": ["2 and 3", "2, 3", "2 & 3", "2+3", "2 và 3", "3 and 2", "3, 2", "3 & 2", "3+2", "3 và 2"],
+      "answerUnitVi": "nhập cặp số, VD: 2 and 3",
+      "glossaryTerms": ["figure", "exactly", "area"],
+      "lessonSteps": [
+        {
+          "id": "q16-s1",
+          "titleVi": "Đếm diện tích từng mảnh ghép",
+          "narrationVi": "Trước tiên ta đếm số ô vuông của mỗi hình: Hình 1 có 9 ô, Hình 2 có 10 ô, Hình 3 có 7 ô và Hình 4 có 8 ô.",
+          "subtitleVi": "Hình 1 = 9 ô • Hình 2 = 10 ô • Hình 3 = 7 ô • Hình 4 = 8 ô.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Số ô vuông của 4 mảnh ghép",
+            "lines": [
+              "Hình 1: 9 ô vuông • Hình 2: 10 ô vuông",
+              "Hình 3: 7 ô vuông • Hình 4: 8 ô vuông"
+            ],
+            "highlight": "Tổng 2 mảnh ghép từ 15 đến 19 ô",
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q16-s2",
+          "titleVi": "Lưu ý lỗi in hình trên phiếu gốc",
+          "narrationVi": "Cô lưu ý nhẹ cho con và bố mẹ: lưới ô vuông trên tờ phiếu tháng 10 đã bị người soạn vẽ nhầm thành 6 nhân 6 chỉ có 9 ô trống, nên không cặp hai hình nào vừa với 9 ô cả. Câu này được lấy từ đề Toán Kangaroo năm 2003.",
+          "subtitleVi": "Phiếu in bị lỗi vẽ lưới 6×6 (9 ô trống) thay vì 17 ô như đề Kangaroo 2003.",
+          "durationSec": 10,
+          "visual": {
+            "kind": "callout",
+            "title": "Chú ý kỹ thuật từ phiếu gốc",
+            "lines": [
+              "Trên hình phiếu in: lưới 6×6 chỉ có 9 ô trống.",
+              "Trong đề gốc Kangaroo 2003 (17 ô trống), hai mảnh ghép khớp nhau là Hình 2 (10 ô) và Hình 3 (7 ô)."
+            ],
+            "tone": "warning"
+          }
+        },
+        {
+          "id": "q16-s3",
+          "titleVi": "Đáp án theo đề gốc Kangaroo 2003",
+          "narrationVi": "Theo đáp án chuẩn của đề gốc Kangaroo 2003, hai hình cần chọn là hình 2 và hình 3!",
+          "subtitleVi": "Đáp án chuẩn: 2 and 3.",
+          "durationSec": 7,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Đáp án đối chiếu phiếu",
+            "lines": ["Hình 2 (10 ô) + Hình 3 (7 ô) = 17 ô"],
+            "highlight": "Đáp án nhập vào: 2 and 3 (hoặc 2, 3)",
+            "badge": "2 and 3",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "section": "part2",
+      "kind": "short-answer",
+      "problemType": "patterns",
+      "promptEn": "Complete the number pattern.\n123, 221, 456, 222, …, 223, 123, 224",
+      "promptVi": "Điền số thích hợp vào chỗ chấm trong dãy số quy luật sau:\n123, 221, 456, 222, …, 223, 123, 224",
+      "hintVi": "Đây là dãy số xen kẽ! Hãy tách riêng các số ở vị trí chẵn (221, 222, 223, 224) và các số ở vị trí lẻ (123, 456, …, 123).",
+      "paperTipVi": "Gạch chân các số vị trí lẻ (1, 3, 5, 7) bằng bút chì và khoanh tròn các số vị trí chẵn (2, 4, 6, 8) trên giấy!",
+      "correctAnswer": "789",
+      "acceptedAnswers": ["789"],
+      "glossaryTerms": ["pattern", "consecutive"],
+      "lessonSteps": [
+        {
+          "id": "q17-s1",
+          "titleVi": "Tách dãy số thành 2 dãy xen kẽ",
+          "narrationVi": "Quan sát kỹ dãy số 123, 221, 456, 222, chấm chấm, 223, 123, 224. Ta thấy có hai dãy đang xen kẽ nhau!",
+          "subtitleVi": "Vị trí chẵn tăng 1: 221, 222, 223, 224.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Hai dãy xen kẽ",
+            "lines": [
+              "Vị trí 2, 4, 6, 8: 221 → 222 → 223 → 224 (tăng 1)",
+              "Vị trí 1, 3, 5, 7: 123 → 456 → ??? → 123"
+            ],
+            "highlight": "Số cần tìm nằm ở vị trí lẻ thứ 5",
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q17-s2",
+          "titleVi": "Tìm quy luật của dãy vị trí lẻ",
+          "narrationVi": "Nhìn dãy lẻ: 1, 2, 3, rồi đến 4, 5, 6, tiếp theo chắc chắn phải là 7, 8, 9, rồi lặp lại về 1, 2, 3 ở vị trí thứ 7!",
+          "subtitleVi": "Chu kỳ 3 số: 123, 456, 789 rồi lặp lại 123.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "equation",
+            "title": "Dãy vị trí lẻ lặp lại 123, 456, 789",
+            "lines": [
+              "Số 1: 123",
+              "Số 3: 456",
+              "Số 5: 789",
+              "Số 7: 123 (bắt đầu chu kỳ mới)"
+            ],
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q17-s3",
+          "titleVi": "Chốt đáp án",
+          "narrationVi": "Vậy số cần điền vào chỗ chấm là 789!",
+          "subtitleVi": "Đáp án: 789.",
+          "durationSec": 6,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Số còn thiếu",
+            "lines": ["123, 221, 456, 222, 789, 223, 123, 224"],
+            "highlight": "Đáp án đúng: 789",
+            "badge": "789",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "section": "part2",
+      "kind": "short-answer",
+      "problemType": "fast-calc",
+      "promptEn": "The last digit of A is 0. When A is divided by 6, the quotient is 8 and there is a remainder. Find A.",
+      "promptVi": "Chữ số tận cùng của số A là 0. Khi chia A cho 6, ta được thương bằng 8 và có số dư. Tìm A.",
+      "hintVi": "A chia 6 được thương 8 và có dư (số dư chỉ có thể là 1, 2, 3, 4 hoặc 5). Vậy A = 6 × 8 + số dư, tức là A nằm từ 49 đến 53. Số nào tận cùng là 0?",
+      "paperTipVi": "Viết công thức phép chia có dư lên giấy: A = 6 × 8 + dư (dư từ 1 đến 5) rồi lọc số tận cùng là 0!",
+      "correctAnswer": "50",
+      "acceptedAnswers": ["50"],
+      "glossaryTerms": ["digit", "remainder", "division"],
+      "lessonSteps": [
+        {
+          "id": "q18-s1",
+          "titleVi": "Tìm khoảng giá trị của A",
+          "narrationVi": "Khi chia A cho 6 được thương là 8 và có dư, tức là A bằng 6 nhân 8 cộng thêm số dư. Vì số dư phải nhỏ hơn số chia 6 và lớn hơn 0, nên số dư chỉ có thể là 1, 2, 3, 4 hoặc 5.",
+          "subtitleVi": "6 × 8 = 48; số dư ∈ {1, 2, 3, 4, 5}.",
+          "durationSec": 10,
+          "visual": {
+            "kind": "equation",
+            "title": "Liệt kê các khả năng của A",
+            "lines": [
+              "A = 6 × 8 + dư = 48 + dư",
+              "Các giá trị có thể: 49, 50, 51, 52, 53"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q18-s2",
+          "titleVi": "Dùng điều kiện chữ số tận cùng bằng 0",
+          "narrationVi": "Trong năm số 49, 50, 51, 52, 53, chỉ có duy nhất số 50 có chữ số tận cùng là 0! Kiểm tra lại: 50 chia 6 bằng 8 dư 2, quá chính xác!",
+          "subtitleVi": "50 ÷ 6 = 8 (dư 2), tận cùng là 0.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Số A duy nhất thỏa mãn",
+            "lines": [
+              "A = 50 (50 ÷ 6 = 8 dư 2)"
+            ],
+            "highlight": "Đáp án đúng: 50",
+            "badge": "50",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "section": "part2",
+      "kind": "short-answer",
+      "inputType": "text",
+      "answerPlaceholder": "Ví dụ: 11 hours 5 minutes",
+      "problemType": "time-calendar",
+      "promptEn": "Annie slept at 9:30 pm and woke up at 6:45 am the next morning. Her brother Martin slept 1 hour 50 minutes longer. How long did Martin sleep?",
+      "promptVi": "Annie đi ngủ lúc 9:30 tối và thức dậy lúc 6:45 sáng hôm sau. Anh trai Martin ngủ lâu hơn Annie 1 giờ 50 phút. Hỏi Martin đã ngủ trong bao lâu?",
+      "hintVi": "Bước 1: Tính thời gian Annie ngủ từ 9:30 tối đến 12:00 đêm (2 giờ 30 phút), rồi cộng tiếp từ 12:00 đêm đến 6:45 sáng! Bước 2: Cộng thêm 1 giờ 50 phút (nhớ đổi 60 phút = 1 giờ).",
+      "paperTipVi": "Vẽ trục thời gian từ 9:30 pm → 12:00 am → 6:45 am trên giấy nháp để không tính nhầm qua nửa đêm!",
+      "correctAnswer": "11 hours 5 minutes",
+      "acceptedAnswers": [
+        "11 hours 5 minutes",
+        "11 hours 5 min",
+        "11 hour 5 minutes",
+        "11h 5m",
+        "11h5m",
+        "11 giờ 5 phút",
+        "11g 5p",
+        "11g5p",
+        "11:05",
+        "665 minutes",
+        "665 phút"
+      ],
+      "answerUnitVi": "VD: 11 hours 5 minutes hoặc 11 giờ 5 phút",
+      "glossaryTerms": ["hour", "minute", "clock"],
+      "lessonSteps": [
+        {
+          "id": "q19-s1",
+          "titleVi": "Tính thời gian Annie ngủ",
+          "narrationVi": "Ta lấy mốc 12 giờ đêm làm cầu nối. Từ 9 giờ 30 tối đến 12 giờ đêm là 2 giờ 30 phút. Từ 12 giờ đêm đến 6 giờ 45 sáng là 6 giờ 45 phút.",
+          "subtitleVi": "2 giờ 30 phút + 6 giờ 45 phút = 9 giờ 15 phút.",
+          "durationSec": 10,
+          "visual": {
+            "kind": "equation",
+            "title": "Bước 1: Thời gian ngủ của Annie",
+            "lines": [
+              "9:30 tối → 12:00 đêm = 2 giờ 30 phút",
+              "12:00 đêm → 6:45 sáng = 6 giờ 45 phút",
+              "Tổng = 8 giờ 75 phút = 9 giờ 15 phút"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q19-s2",
+          "titleVi": "Cộng thêm thời gian Martin ngủ lâu hơn",
+          "narrationVi": "Martin ngủ lâu hơn Annie 1 giờ 50 phút. Ta lấy 9 giờ 15 phút cộng 1 giờ 50 phút bằng 10 giờ 65 phút. Đổi 65 phút thành 1 giờ 5 phút, vậy Martin ngủ 11 giờ 5 phút!",
+          "subtitleVi": "9h15p + 1h50p = 10h65p = 11 giờ 5 phút.",
+          "durationSec": 10,
+          "visual": {
+            "kind": "equation",
+            "title": "Bước 2: Thời gian ngủ của Martin",
+            "lines": [
+              "9 giờ 15 phút + 1 giờ 50 phút = 10 giờ 65 phút",
+              "Đổi 65 phút = 1 giờ 5 phút",
+              "→ 11 giờ 5 phút (11 hours 5 minutes)"
+            ],
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q19-s3",
+          "titleVi": "Chốt đáp án",
+          "narrationVi": "Vậy Martin đã ngủ tổng cộng 11 giờ 5 phút, tiếng Anh viết là 11 hours 5 minutes.",
+          "subtitleVi": "Đáp án: 11 hours 5 minutes (11 giờ 5 phút).",
+          "durationSec": 6,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết quả",
+            "lines": ["Martin ngủ 11 giờ 5 phút."],
+            "highlight": "Đáp án đúng: 11 hours 5 minutes",
+            "badge": "11 hours 5 minutes",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "section": "part2",
+      "kind": "short-answer",
+      "problemType": "combinatorics-logic",
+      "promptEn": "In a class, there are 29 children. 12 children have a sister for each and 18 children have a brother for each. Tina, Bert, and Anne have no brother and no sister. How many children in that class have both a brother and a sister?",
+      "promptVi": "Một lớp học có 29 học sinh. Có 12 bạn có chị/em gái và 18 bạn có anh/em trai. Riêng Tina, Bert và Anne không có anh chị em nào cả. Hỏi trong lớp có bao nhiêu bạn có cả anh/em trai lẫn chị/em gái?",
+      "hintVi": "Trước hết bỏ 3 bạn không có anh chị em ra: 29 − 3 = 26 bạn có ít nhất anh/em trai hoặc chị/em gái. Mà tổng hai nhóm là 12 + 18 = 30. Phần dôi ra (30 − 26) chính là số bạn được đếm ở cả hai nhóm!",
+      "paperTipVi": "Vẽ 2 vòng tròn giao nhau (sơ đồ Venn) trên giấy nháp: vòng Có chị/em gái (12), vòng Có anh/em trai (18), phần ở ngoài là 3 bạn.",
+      "correctAnswer": "4",
+      "acceptedAnswers": ["4", "4 children"],
+      "answerUnitVi": "bạn",
+      "glossaryTerms": ["total", "more-than"],
+      "lessonSteps": [
+        {
+          "id": "q20-s1",
+          "titleVi": "Tìm số bạn có ít nhất anh/chị/em",
+          "narrationVi": "Cả lớp có 29 bạn, trong đó có 3 bạn (Tina, Bert, Anne) không có anh chị em nào. Vậy số bạn có anh chị em là 29 trừ 3 bằng 26 bạn.",
+          "subtitleVi": "29 − 3 = 26 bạn có anh, chị hoặc em.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "equation",
+            "title": "Bước 1: Trừ 3 bạn ở ngoài vòng tròn",
+            "lines": [
+              "Tổng số học sinh: 29 bạn",
+              "Không có anh/chị/em: 3 bạn (Tina, Bert, Anne)",
+              "Có ít nhất 1 anh/chị/em: 29 − 3 = 26 (bạn)"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q20-s2",
+          "titleVi": "Tìm phần giao nhau của 2 nhóm",
+          "narrationVi": "Nếu cộng số bạn có chị/em gái (12 bạn) và số bạn có anh/em trai (18 bạn), ta được 12 cộng 18 bằng 30. Tại sao lại lớn hơn 26? Vì những bạn có cả hai đã bị đếm hai lần! Lấy 30 trừ 26 bằng 4 bạn.",
+          "subtitleVi": "12 + 18 − 26 = 4 bạn có cả hai.",
+          "durationSec": 10,
+          "visual": {
+            "kind": "equation",
+            "title": "Bước 2: Tính phần đếm trùng (sơ đồ Venn)",
+            "lines": [
+              "Tổng 2 nhóm: 12 + 18 = 30",
+              "Số bạn có cả anh/em trai và chị/em gái: 30 − 26 = 4 (bạn)"
+            ],
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q20-s3",
+          "titleVi": "Kiểm tra lại toàn bộ lớp",
+          "narrationVi": "Kiểm tra: chỉ có chị/em gái là 12 trừ 4 bằng 8; chỉ có anh/em trai là 18 trừ 4 bằng 14; có cả hai là 4; không có ai là 3. Tổng 8 + 14 + 4 + 3 đúng bằng 29 bạn!",
+          "subtitleVi": "8 + 14 + 4 + 3 = 29 học sinh.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết quả",
+            "lines": [
+              "Chỉ chị/em gái: 8 • Chỉ anh/em trai: 14 • Cả hai: 4 • Không có: 3"
+            ],
+            "highlight": "Đáp án đúng: 4",
+            "badge": "4 bạn",
+            "tone": "success"
+          }
+        }
+      ]
+    }
+  ]
+}

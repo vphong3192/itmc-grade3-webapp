@@ -1,0 +1,2303 @@
+{
+  "id": "itmc-2019-g3",
+  "titleEn": "2018 Preliminary National Examinations (Pre-NE) – Grade 3",
+  "titleVi": "Đề thi Toán Quốc tế ITMC Lớp 3 (Pre-NE 2018 / Bộ đề 2019)",
+  "subtitleEn": "Thailand Mathematics Contest – Grade 3",
+  "subtitleVi": "Đề chuẩn 30 câu gồm Phần I, Phần II, Phần III và Câu Bonus",
+  "grade": 3,
+  "year": 2019,
+  "sourceType": "official",
+  "difficulty": "standard",
+  "verified": true,
+  "durationMinutes": 90,
+  "maxScore": 175,
+  "sections": [
+    {
+      "id": "part1",
+      "titleEn": "Part I (Questions 1 – 12)",
+      "titleVi": "Phần I: Khởi động (Câu 1 – 12)",
+      "questionRange": [1, 12],
+      "scoring": { "correct": 4, "blank": 1, "incorrect": 0 },
+      "instructionsEn": "For question 1 – 12, each correct answer is worth 4 points, 1 point for a blank answer, and 0 point for each incorrect answer.",
+      "instructionsVi": "Câu 1 – 12: Trả lời đúng được +4 điểm, bỏ trống được +1 điểm, trả lời sai 0 điểm."
+    },
+    {
+      "id": "part2",
+      "titleEn": "Part II (Questions 13 – 24)",
+      "titleVi": "Phần II: Tăng tốc (Câu 13 – 24)",
+      "questionRange": [13, 24],
+      "scoring": { "correct": 6, "blank": 1.5, "incorrect": 0 },
+      "instructionsEn": "For question 13 – 24, each correct answer is worth 6 points, 1.5 point for a blank answer, and 0 point for each incorrect answer.",
+      "instructionsVi": "Câu 13 – 24: Trả lời đúng được +6 điểm, bỏ trống được +1.5 điểm, trả lời sai 0 điểm."
+    },
+    {
+      "id": "part3",
+      "titleEn": "Part III (Questions 25 – 29)",
+      "titleVi": "Phần III: Về đích (Câu 25 – 29)",
+      "questionRange": [25, 29],
+      "scoring": { "correct": 7, "blank": 0, "incorrect": 0 },
+      "instructionsEn": "For questions 25 – 29, each correct answer is worth 7 points and 0 point for each incorrect or blank answer.",
+      "instructionsVi": "Câu 25 – 29 (Điền số nguyên): Trả lời đúng được +7 điểm, sai hoặc bỏ trống 0 điểm."
+    },
+    {
+      "id": "bonus",
+      "titleEn": "Bonus Question (Question 30)",
+      "titleVi": "Câu Bonus: Siêu thử thách (Câu 30)",
+      "questionRange": [30, 30],
+      "scoring": { "correct": 20, "blank": 0, "incorrect": -7 },
+      "instructionsEn": "Student may or may not give the answer. A correct answer is worth 20 points. An incorrect answer is lost 7 points and 0 point for blank answer.",
+      "instructionsVi": "Câu tùy chọn: Đúng được +20 điểm, SAI BỊ TRỪ 7 điểm, bỏ trống 0 điểm."
+    }
+  ],
+  "sharedContexts": [
+    {
+      "id": "wc-2018",
+      "titleEn": "The following information is needed to answer question 22 to 24.",
+      "titleVi": "Thông tin chung dùng cho Câu 22 đến Câu 24 (World Cup 2018)",
+      "bodyEn": "At the 2018 FIFA world cup tournaments, the 32 teams were drawn into 8 groups A, B, C, D, E, F, G, and H of 4 teams. In the first round any two teams played together only one match. Each match the winner got 3 points, no point for the loser. If a match ended in a tie, each team got 1 point. After the first round ended, the first two teams with highest points in each groups would enter to the second round.",
+      "bodyVi": "Tại giải bóng đá World Cup 2018, 32 đội tuyển được chia vào 8 bảng A, B, C, D, E, F, G và H, mỗi bảng gồm 4 đội. Ở vòng bảng thứ nhất, hai đội bất kỳ trong cùng bảng đấu với nhau đúng 1 trận. Mỗi trận đội thắng được 3 điểm, đội thua 0 điểm; nếu hòa nhau thì mỗi đội được 1 điểm. Kết thúc vòng 1, hai đội có điểm cao nhất mỗi bảng sẽ bước vào vòng hai.",
+      "questionNumbers": [22, 23, 24]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "section": "part1",
+      "kind": "multiple-choice",
+      "problemType": "fast-calc",
+      "promptEn": "Which subtraction has difference of 563?",
+      "promptVi": "Phép trừ nào sau đây có hiệu bằng 563?",
+      "hintVi": "Con hãy thử kiểm tra chữ số hàng đơn vị trước, rồi đặt tính hàng chục để loại nhanh các đáp án sai nhé!",
+      "paperTipVi": "Lấy giấy bút đặt tính trừ theo cột dọc từng phép tính hoặc kiểm tra chữ số tận cùng trước cho thật nhanh nhé!",
+      "options": [
+        { "key": "A", "textEn": "2561 – 2018" },
+        { "key": "B", "textEn": "2562 – 2019" },
+        { "key": "C", "textEn": "2571 – 2008" },
+        { "key": "D", "textEn": "2661 – 2118" },
+        { "key": "E", "textEn": "2551 – 2008" }
+      ],
+      "correctAnswer": "C",
+      "glossaryTerms": ["subtraction", "difference"],
+      "lessonSteps": [
+        {
+          "id": "q01-s1",
+          "titleVi": "Hiểu đề bài",
+          "narrationVi": "Chào con! Câu số 1 hỏi rằng phép trừ nào trong 5 đáp án có hiệu bằng 563. Chữ subtraction nghĩa là phép trừ, còn difference nghĩa là hiệu đấy con ạ.",
+          "subtitleVi": "Tìm phép trừ có kết quả (hiệu) bằng 563.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Từ khóa cần nhớ",
+            "lines": [
+              "subtraction = phép trừ",
+              "difference = hiệu (kết quả phép trừ)"
+            ],
+            "highlight": "Cần tìm hiệu = 563",
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q01-s2",
+          "titleVi": "Kiểm tra nhanh hàng đơn vị",
+          "narrationVi": "Ta nhận thấy ở cả 5 phép trừ, hàng đơn vị đều lấy 1 trừ 8 (mượn 10 thành 11 trừ 8 bằng 3) hoặc 2 trừ 9 (12 trừ 9 cũng bằng 3). Vì vậy tất cả đều có tận cùng là 3, nên ta kiểm tra tiếp chữ số hàng chục nhé!",
+          "subtitleVi": "Tất cả 5 đáp án đều có hàng đơn vị là 3, cần xét tiếp hàng chục.",
+          "durationSec": 10,
+          "visual": {
+            "kind": "equation",
+            "title": "Xét chữ số hàng chục (có nhớ 1 từ hàng đơn vị)",
+            "lines": [
+              "A: 2561 − 2018 → chục: 6 − 1 − 1 = 4 (sai, cần 6)",
+              "B: 2562 − 2019 → chục: 6 − 1 − 1 = 4 (sai)",
+              "C: 2571 − 2008 → chục: 7 − 0 − 1 = 6 (đúng!)"
+            ],
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q01-s3",
+          "titleVi": "Đặt tính kiểm chứng đáp án C",
+          "narrationVi": "Bây giờ cô trò mình đặt tính phép C trên giấy: 2571 trừ 2008. 11 trừ 8 bằng 3 viết 3 nhớ 1; 7 trừ 1 bằng 6; 5 trừ 0 bằng 5; 2 trừ 2 bằng 0. Kết quả đúng bằng 563!",
+          "subtitleVi": "2571 − 2008 = 563.",
+          "durationSec": 10,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kiểm tra trọn vẹn",
+            "lines": [
+              "2571 − 2008 = 563",
+              "Các phép A, B, D, E đều ra 543."
+            ],
+            "highlight": "Đáp án đúng: C",
+            "badge": "C. 2571 – 2008",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "section": "part1",
+      "kind": "multiple-choice",
+      "problemType": "fast-calc",
+      "promptEn": "Which one of the followings is a set of even numbers whose sum is 100?",
+      "promptVi": "Tập hợp nào dưới đây gồm toàn các số chẵn và có tổng bằng 100?",
+      "hintVi": "Có 2 điều kiện: TẤT CẢ đều là số chẵn (tận cùng 0, 2, 4, 6, 8) VÀ tổng cộng lại bằng 100!",
+      "paperTipVi": "Gạch bỏ ngay phương án có chứa số lẻ trên giấy nháp, rồi ghép cặp số tròn chục để tính tổng!",
+      "options": [
+        { "key": "A", "textEn": "20, 42, 21, 22", "numberBoxes": [20, 42, 21, 22] },
+        { "key": "B", "textEn": "42, 20, 22, 24", "numberBoxes": [42, 20, 22, 24] },
+        { "key": "C", "textEn": "42, 20, 36, 17", "numberBoxes": [42, 20, 36, 17] },
+        { "key": "D", "textEn": "18, 36, 20, 42", "numberBoxes": [18, 36, 20, 42] },
+        { "key": "E", "textEn": "24, 18, 36, 22", "numberBoxes": [24, 18, 36, 22] }
+      ],
+      "correctAnswer": "E",
+      "glossaryTerms": ["even-number", "odd-number", "sum", "set"],
+      "lessonSteps": [
+        {
+          "id": "q02-s1",
+          "titleVi": "Tìm 2 điều kiện của đề bài",
+          "narrationVi": "Đề bài yêu cầu tìm nhóm số thỏa mãn cả 2 điều kiện: thứ nhất phải là tập hợp các số chẵn (even numbers), và thứ hai là tổng của chúng (sum) phải bằng 100.",
+          "subtitleVi": "Điều kiện 1: Toàn số chẵn. Điều kiện 2: Tổng = 100.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Hai điều kiện bắt buộc",
+            "lines": [
+              "1. Số chẵn có tận cùng là 0, 2, 4, 6, 8",
+              "2. Tổng 4 số = 100"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q02-s2",
+          "titleVi": "Loại các nhóm có số lẻ",
+          "narrationVi": "Nhìn nhanh vào đáp án A có số 21 là số lẻ, đáp án C có số 17 là số lẻ. Vậy ta gạch ngay A và C đi không cần cộng nữa!",
+          "subtitleVi": "Loại A (có số 21 lẻ) và C (có số 17 lẻ).",
+          "durationSec": 8,
+          "visual": {
+            "kind": "callout",
+            "title": "Loại trừ nhanh",
+            "lines": [
+              "A: 20, 42, [21], 22 → có 21 là số lẻ → Loại!",
+              "C: 42, 20, 36, [17] → có 17 là số lẻ → Loại!"
+            ],
+            "tone": "warning"
+          }
+        },
+        {
+          "id": "q02-s3",
+          "titleVi": "Ghép cặp tính tổng B, D, E",
+          "narrationVi": "Ta tính tổng 3 đáp án còn lại: Đáp án B là 42 + 20 + 22 + 24 = 108. Đáp án D là 18 + 36 + 20 + 42 = 116. Riêng đáp án E: ghép 24 với 36 được 60, ghép 18 với 22 được 40. 60 + 40 vừa tròn 100!",
+          "subtitleVi": "(24 + 36) + (18 + 22) = 60 + 40 = 100.",
+          "durationSec": 11,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Tính nhẩm ghép cặp tròn chục",
+            "lines": [
+              "B: 42 + 20 + 22 + 24 = 108 (khác 100)",
+              "D: 18 + 36 + 20 + 42 = 116 (khác 100)",
+              "E: (24 + 36) + (18 + 22) = 60 + 40 = 100 ✓"
+            ],
+            "highlight": "Đáp án đúng: E",
+            "badge": "E. 24, 18, 36, 22",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "section": "part1",
+      "kind": "multiple-choice",
+      "problemType": "fast-calc",
+      "promptEn": "If 9 × □ = 4 608, which product has the value equal to the number in □ ?",
+      "promptVi": "Nếu 9 × □ = 4 608, hỏi tích nào dưới đây có giá trị bằng đúng số trong ô vuông □?",
+      "hintVi": "Muốn tìm thừa số chưa biết □, ta lấy tích 4 608 chia cho 9, rồi so sánh với 5 phép nhân A–E.",
+      "paperTipVi": "Đặt phép chia 4608 : 9 ra nháp thật cẩn thận nhé! Sau đó nhẩm nhanh chữ số tận cùng của các tích A–E.",
+      "options": [
+        { "key": "A", "textEn": "4 × 64" },
+        { "key": "B", "textEn": "8 × 32" },
+        { "key": "C", "textEn": "12 × 32" },
+        { "key": "D", "textEn": "12 × 64" },
+        { "key": "E", "textEn": "16 × 32" }
+      ],
+      "correctAnswer": "E",
+      "glossaryTerms": ["product", "value", "equal-to"],
+      "lessonSteps": [
+        {
+          "id": "q03-s1",
+          "titleVi": "Tìm số trong ô vuông □",
+          "narrationVi": "Bài toán cho 9 nhân ô vuông bằng 4 608. Để tìm số trong ô vuông, con thực hiện phép chia ngược lại: lấy 4 608 chia cho 9.",
+          "subtitleVi": "□ = 4 608 ÷ 9.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "equation",
+            "title": "Tìm thừa số chưa biết",
+            "lines": [
+              "9 × □ = 4 608",
+              "□ = 4 608 ÷ 9"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q03-s2",
+          "titleVi": "Đặt tính chia 4608 cho 9",
+          "narrationVi": "Mình cùng chia nhé: 46 chia 9 được 5 dư 1. Hạ 0 được 10 chia 9 được 1 dư 1. Hạ 8 được 18 chia 9 được 2. Vậy ô vuông bằng 512!",
+          "subtitleVi": "4 608 ÷ 9 = 512.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "equation",
+            "title": "Kết quả phép chia",
+            "lines": [
+              "46 ÷ 9 = 5 (dư 1)",
+              "10 ÷ 9 = 1 (dư 1)",
+              "18 ÷ 9 = 2 → □ = 512"
+            ],
+            "highlight": "□ = 512",
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q03-s3",
+          "titleVi": "Tìm tích bằng 512",
+          "narrationVi": "Bây giờ ta xem tích nào bằng 512. Nhận xét 16 nhân 32: ta tách 16 = 8 × 2, hoặc tính thẳng 16 × 30 = 480 cộng 16 × 2 = 32, bằng đúng 512! Còn D (12 × 64 = 768) thì lớn hơn 512, A, B, C đều nhỏ hơn. Vậy đáp án là E!",
+          "subtitleVi": "16 × 32 = 512 = □.",
+          "durationSec": 11,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kiểm tra các đáp án",
+            "lines": [
+              "A: 4 × 64 = 256 | B: 8 × 32 = 256",
+              "C: 12 × 32 = 384 | D: 12 × 64 = 768",
+              "E: 16 × 32 = 512 ✓"
+            ],
+            "highlight": "Đáp án đúng: E",
+            "badge": "E. 16 × 32",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "section": "part1",
+      "kind": "multiple-choice",
+      "problemType": "geometry",
+      "promptEn": "Given that ABCD is a rectangle. Let E and F be points on AB and CD respectively to obtain the square AEFD. AE = 5 and EB = 4. What is the perimeter of BCFE?",
+      "promptVi": "Cho hình chữ nhật ABCD. Lấy điểm E trên AB và điểm F trên CD sao cho AEFD là hình vuông, biết AE = 5 và EB = 4. Hỏi chu vi của hình BCFE bằng bao nhiêu?",
+      "hintVi": "Vì AEFD là hình vuông nên tất cả 4 cạnh của nó đều bằng 5. Vậy cạnh EF của hình chữ nhật BCFE dài bao nhiêu nhỉ?",
+      "paperTipVi": "Hãy vẽ lại hình chữ nhật ABCD ra giấy, rồi điền số 5 lên cả 4 cạnh của hình vuông AEFD trước khi tính chu vi BCFE nhé!",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/itmc-2019-g3/q04-rectangle-abcd.svg",
+        "altEn": "Rectangle ABCD split into square AEFD (AE=5) and rectangle BCFE (EB=4)",
+        "altVi": "Hình chữ nhật ABCD chia thành hình vuông AEFD (cạnh 5) và hình chữ nhật BCFE (rộng 4)"
+      },
+      "options": [
+        { "key": "A", "textEn": "16" },
+        { "key": "B", "textEn": "18" },
+        { "key": "C", "textEn": "20" },
+        { "key": "D", "textEn": "24" },
+        { "key": "E", "textEn": "25" }
+      ],
+      "correctAnswer": "B",
+      "glossaryTerms": ["rectangle", "square", "perimeter", "length-of-side", "respectively", "obtain"],
+      "lessonSteps": [
+        {
+          "id": "q04-s1",
+          "titleVi": "Suy ra cạnh chung EF từ hình vuông",
+          "narrationVi": "Đề bài cho AEFD là một hình vuông (square) có cạnh AE = 5. Mà hình vuông có 4 cạnh bằng nhau nên cạnh AD, cạnh DF và cạnh EF cũng đều bằng 5!",
+          "subtitleVi": "AEFD là hình vuông ⇒ AE = EF = FD = DA = 5.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "diagram",
+            "title": "Dùng tính chất hình vuông",
+            "diagram": {
+              "type": "svg",
+              "src": "/diagrams/itmc-2019-g3/q04-rectangle-abcd.svg",
+              "altEn": "Rectangle ABCD",
+              "altVi": "Hình chữ nhật ABCD với EF = 5"
+            },
+            "lines": ["Vì AEFD là hình vuông nên EF = AE = 5."],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q04-s2",
+          "titleVi": "Xác định kích thước hình chữ nhật BCFE",
+          "narrationVi": "Nhìn sang hình chữ nhật BCFE bên phải: ta có chiều rộng EB = 4 (và FC cũng bằng 4), còn chiều dài EF = 5 (và BC cũng bằng 5).",
+          "subtitleVi": "BCFE là hình chữ nhật có chiều dài 5 và chiều rộng 4.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "equation",
+            "title": "4 cạnh của hình BCFE",
+            "lines": [
+              "EB = 4, FC = 4",
+              "EF = 5, BC = 5"
+            ],
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q04-s3",
+          "titleVi": "Tính chu vi BCFE",
+          "narrationVi": "Chu vi (perimeter) là tổng 4 cạnh bao quanh hình BCFE: ta lấy (5 + 4) nhân 2, hoặc cộng 5 + 4 + 5 + 4, đều bằng 18. Chọn đáp án B nhé!",
+          "subtitleVi": "Chu vi BCFE = (5 + 4) × 2 = 18.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Tính chu vi",
+            "lines": ["Chu vi BCFE = (5 + 4) × 2 = 9 × 2 = 18"],
+            "highlight": "Đáp án đúng: B",
+            "badge": "B. 18",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "section": "part1",
+      "kind": "multiple-choice",
+      "problemType": "geometry",
+      "promptEn": "Given 3 quadrilaterals as following figure. Each quadrilateral has a number of lines of symmetry. Which one of the followings is the decreasing order of number of lines of symmetry in each shape ?",
+      "promptVi": "Cho 3 hình tứ giác như hình vẽ sau. Mỗi hình có một số trục đối xứng. Thứ tự giảm dần về số trục đối xứng của các hình là phương án nào?",
+      "hintVi": "Hãy tưởng tượng gấp tờ giấy đôi lại để hai nửa trùng khít nhau: hình vuông gấp được mấy cách? Hình chữ nhật mấy cách? Hình cánh diều mấy cách?",
+      "paperTipVi": "Vẽ 3 hình ra giấy nháp rồi gạch các đường nét đứt chia đôi mỗi hình thành 2 nửa giống hệt nhau nhé!",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/itmc-2019-g3/q05-symmetry-quads.svg",
+        "altEn": "Square, rectangle, and kite",
+        "altVi": "Ba hình tứ giác: hình vuông (square), hình chữ nhật (rectangle), hình cánh diều (kite)"
+      },
+      "options": [
+        { "key": "A", "textEn": "square, rectangle, kite", "textVi": "hình vuông, hình chữ nhật, hình cánh diều" },
+        { "key": "B", "textEn": "rectangle, kite, square", "textVi": "hình chữ nhật, hình cánh diều, hình vuông" },
+        { "key": "C", "textEn": "kite, rectangle, square", "textVi": "hình cánh diều, hình chữ nhật, hình vuông" },
+        { "key": "D", "textEn": "square, kite, rectangle", "textVi": "hình vuông, hình cánh diều, hình chữ nhật" },
+        { "key": "E", "textEn": "the 3 quadrilaterals have the same number of lines of symmetry", "textVi": "cả 3 hình tứ giác có số trục đối xứng bằng nhau" }
+      ],
+      "correctAnswer": "A",
+      "glossaryTerms": ["quadrilateral", "line-of-symmetry", "decreasing-order", "square", "rectangle", "kite", "figure", "same"],
+      "lessonSteps": [
+        {
+          "id": "q05-s1",
+          "titleVi": "Hiểu thế nào là trục đối xứng",
+          "narrationVi": "Trục đối xứng (line of symmetry) là đường thẳng chia hình thành hai nửa giống hệt nhau, sao cho khi con gấp theo đường đó thì hai nửa chồng khít lên nhau.",
+          "subtitleVi": "Gấp theo trục đối xứng thì hai nửa trùng khít lên nhau.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Chú ý từ khóa",
+            "lines": [
+              "decreasing order = thứ tự GIẢM DẦN (từ nhiều nhất đến ít nhất)"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q05-s2",
+          "titleVi": "Đếm trục đối xứng của từng hình",
+          "narrationVi": "Hình vuông (square) gấp được theo 1 đường dọc, 1 đường ngang và 2 đường chéo, nên có tới 4 trục đối xứng. Hình chữ nhật (rectangle) chỉ gấp được theo đường dọc và đường ngang (đường chéo gấp lại bị lệch), nên có 2 trục đối xứng. Còn hình cánh diều (kite) chỉ gấp được theo đúng 1 đường chéo dài ở giữa, nên có 1 trục đối xứng.",
+          "subtitleVi": "Square: 4 trục | Rectangle: 2 trục | Kite: 1 trục.",
+          "durationSec": 13,
+          "visual": {
+            "kind": "diagram",
+            "title": "Bảng số trục đối xứng",
+            "diagram": {
+              "type": "table",
+              "headers": ["Hình (Shape)", "Số trục đối xứng"],
+              "rows": [
+                ["Square (Hình vuông)", 4],
+                ["Rectangle (Hình chữ nhật)", 2],
+                ["Kite (Hình cánh diều)", 1]
+              ]
+            },
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q05-s3",
+          "titleVi": "Sắp xếp theo thứ tự giảm dần",
+          "narrationVi": "Xếp theo thứ tự giảm dần từ 4 xuống 2 rồi xuống 1, ta được: square, rectangle, kite. Vậy đáp án đúng là A!",
+          "subtitleVi": "4 > 2 > 1 ⇒ square, rectangle, kite.",
+          "durationSec": 7,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Thứ tự giảm dần",
+            "lines": ["4 (square) > 2 (rectangle) > 1 (kite)"],
+            "highlight": "Đáp án đúng: A",
+            "badge": "A. square, rectangle, kite",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "section": "part1",
+      "kind": "multiple-choice",
+      "problemType": "geometry",
+      "promptEn": "Given geometric shapes as in the following figure. How many polygons with even numbers of sides are there?",
+      "promptVi": "Cho các hình học như hình vẽ sau. Hỏi có bao nhiêu hình đa giác có số cạnh là số chẵn?",
+      "hintVi": "Cẩn thận bẫy hình tròn! Hình tròn không có đoạn thẳng nào nên KHÔNG phải là đa giác. Với các hình còn lại, con hãy đếm kỹ từng cạnh của mỗi hình.",
+      "paperTipVi": "Nhìn từng hình từ trái sang phải, hàng trên rồi hàng dưới, ghi ra giấy số cạnh của 10 hình (ví dụ: 4, 3, 4, tròn, ...).",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/itmc-2019-g3/q06-polygons.svg",
+        "altEn": "10 geometric shapes in 2 rows",
+        "altVi": "10 hình học xếp thành 2 hàng (hình vuông, tam giác, tứ giác, hình tròn, các đa giác lồi và lõm)"
+      },
+      "options": [
+        { "key": "A", "textEn": "4" },
+        { "key": "B", "textEn": "5" },
+        { "key": "C", "textEn": "6" },
+        { "key": "D", "textEn": "7" },
+        { "key": "E", "textEn": "8" }
+      ],
+      "correctAnswer": "B",
+      "glossaryTerms": ["polygon", "even-number", "odd-number", "length-of-side", "geometric-shape", "circle"],
+      "lessonSteps": [
+        {
+          "id": "q06-s1",
+          "titleVi": "Nhớ định nghĩa đa giác (Polygon)",
+          "narrationVi": "Trước hết, đa giác (polygon) phải là hình khép kín được vẽ hoàn toàn bằng các đoạn thẳng. Vì vậy hình tròn ở hàng trên không phải là đa giác nên ta bỏ qua ngay.",
+          "subtitleVi": "Đa giác chỉ gồm các đoạn thẳng → Loại hình tròn.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Quy tắc phân loại",
+            "lines": [
+              "• Đa giác: chỉ có cạnh thẳng",
+              "• Số cạnh chẵn: 4 cạnh, 6 cạnh, 8 cạnh..."
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q06-s2",
+          "titleVi": "Đếm số cạnh hàng trên",
+          "narrationVi": "Xét 5 hình hàng trên từ trái qua phải: Hình 1 là hình vuông có 4 cạnh (chẵn!). Hình 2 là tam giác có 3 cạnh (lẻ). Hình 3 nhìn thật kỹ nhé: cạnh trái thẳng đứng, góc trên vát ngắn, cạnh phải nghiêng dài và đáy ngang — tổng cộng 4 cạnh (chẵn!). Hình 4 là hình tròn (loại). Hình 5 là tứ giác nghiêng có 4 cạnh (chẵn!). Vậy hàng trên có 3 hình chẵn.",
+          "subtitleVi": "Hàng trên: (1) 4 cạnh ✓, (2) 3 cạnh, (3) 4 cạnh ✓, (4) tròn, (5) 4 cạnh ✓.",
+          "durationSec": 14,
+          "visual": {
+            "kind": "diagram",
+            "title": "Kiểm tra hàng trên",
+            "diagram": {
+              "type": "table",
+              "headers": ["Hình", "Số cạnh", "Chẵn?"],
+              "rows": [
+                ["1. Hình vuông", "4", "Có ✓"],
+                ["2. Tam giác", "3", "Không"],
+                ["3. Tứ giác vát đỉnh", "4", "Có ✓"],
+                ["4. Hình tròn", "Không phải đa giác", "Loại"],
+                ["5. Tứ giác nghiêng", "4", "Có ✓"]
+              ]
+            },
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q06-s3",
+          "titleVi": "Đếm số cạnh hàng dưới & chốt kết quả",
+          "narrationVi": "Xét 5 hình hàng dưới: Hình 6 là hình chữ nhật hẹp có 4 cạnh (chẵn!). Hình 7 giống chiếc boomerang lõm vào trong: đếm kỹ có 5 cạnh (lẻ). Hình 8 giống mũi tên hướng sang phải: đếm quanh viền có 6 cạnh (chẵn!). Hình 9 là tam giác dẹt có 3 cạnh (lẻ). Hình 10 giống chiếc ủng có 5 cạnh (lẻ). Tổng cộng hàng trên 3 hình cộng hàng dưới 2 hình bằng 5 hình! Đáp án là B.",
+          "subtitleVi": "Hàng dưới: (6) 4 cạnh ✓, (7) 5 cạnh, (8) 6 cạnh ✓, (9) 3 cạnh, (10) 5 cạnh.",
+          "durationSec": 15,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Tổng hợp cả 2 hàng",
+            "lines": [
+              "Hàng trên có 3 hình: hình (1), (3), (5)",
+              "Hàng dưới có 2 hình: hình (6) [4 cạnh], hình (8) [6 cạnh]",
+              "Tổng cộng: 3 + 2 = 5 hình đa giác có số cạnh chẵn."
+            ],
+            "highlight": "Đáp án đúng: B",
+            "badge": "B. 5",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "section": "part1",
+      "kind": "multiple-choice",
+      "problemType": "time-calendar",
+      "promptEn": "Suppose that the 5th of August is Sunday. In the same year, what day is the 5th of September?",
+      "promptVi": "Giả sử ngày 5 tháng 8 là Chủ nhật. Trong cùng năm đó, hỏi ngày 5 tháng 9 là thứ mấy?",
+      "hintVi": "Tháng 8 có 31 ngày. Từ ngày 5/8 đến 5/9 cách nhau đúng 31 ngày. Một tuần có 7 ngày, vậy 31 chia 7 dư mấy ngày nhỉ?",
+      "paperTipVi": "Viết ra giấy số ngày của tháng 8 (31 ngày), rồi lấy 31 : 7 xem dư bao nhiêu ngày để đếm tiếp từ Chủ nhật!",
+      "options": [
+        { "key": "A", "textEn": "Monday", "textVi": "Thứ Hai" },
+        { "key": "B", "textEn": "Tuesday", "textVi": "Thứ Ba" },
+        { "key": "C", "textEn": "Wednesday", "textVi": "Thứ Tư" },
+        { "key": "D", "textEn": "Thursday", "textVi": "Thứ Năm" },
+        { "key": "E", "textEn": "Friday", "textVi": "Thứ Sáu" }
+      ],
+      "correctAnswer": "C",
+      "glossaryTerms": ["august-september", "day-of-week", "remainder", "suppose"],
+      "lessonSteps": [
+        {
+          "id": "q07-s1",
+          "titleVi": "Tìm số ngày từ 5/8 đến 5/9",
+          "narrationVi": "Trước tiên, con nhớ lại quy tắc nắm bàn tay nhé: tháng 8 (August) là tháng có 31 ngày! Vì vậy từ ngày 5 tháng 8 đến ngày 5 tháng 9 có đúng 31 ngày.",
+          "subtitleVi": "Tháng 8 có 31 ngày ⇒ Từ 5/8 đến 5/9 cách nhau 31 ngày.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Số ngày của tháng 8",
+            "lines": [
+              "Tháng 8 có 31 ngày.",
+              "Khoảng cách từ 5/8 → 5/9 = 31 ngày."
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q07-s2",
+          "titleVi": "Chia theo tuần 7 ngày",
+          "narrationVi": "Cứ sau 7 ngày (1 tuần) thì thứ lại lặp về đúng Chủ nhật. Ta chia 31 cho 7 được 4 tuần và còn dư 3 ngày!",
+          "subtitleVi": "31 = 7 × 4 + 3 (4 tuần và dư 3 ngày).",
+          "durationSec": 9,
+          "visual": {
+            "kind": "diagram",
+            "title": "Nhảy qua 4 tuần rồi cộng thêm 3 ngày",
+            "diagram": {
+              "type": "number-line",
+              "min": 0,
+              "max": 31,
+              "step": 7,
+              "marks": [
+                { "value": 0, "label": "5/8 (CN)" },
+                { "value": 28, "label": "+4 tuần (CN)" },
+                { "value": 31, "label": "5/9 (Thứ 4)", "highlight": true }
+              ],
+              "jumps": [
+                { "from": 0, "to": 28, "label": "+28 ngày (4 tuần)", "color": "#2563eb" },
+                { "from": 28, "to": 31, "label": "+3 ngày", "color": "#d97706" }
+              ]
+            },
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q07-s3",
+          "titleVi": "Đếm thêm 3 ngày từ Chủ nhật",
+          "narrationVi": "Sau 4 tuần vẫn là Chủ nhật. Đếm thêm 3 ngày nữa: Thứ Hai (1), Thứ Ba (2), Thứ Tư (3). Tiếng Anh Thứ Tư là Wednesday. Vậy ta chọn đáp án C!",
+          "subtitleVi": "Chủ nhật + 3 ngày = Thứ Tư (Wednesday).",
+          "durationSec": 9,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Đếm tiếp số ngày dư",
+            "lines": ["Chủ nhật → Thứ Hai (+1) → Thứ Ba (+2) → Thứ Tư (+3)"],
+            "highlight": "Đáp án đúng: C",
+            "badge": "C. Wednesday (Thứ Tư)",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "section": "part1",
+      "kind": "multiple-choice",
+      "problemType": "time-calendar",
+      "promptEn": "A train departs a station at 11:40 and takes 75 minutes to reach destination. At what time will the train reach the destination?",
+      "promptVi": "Một đoàn tàu khởi hành từ nhà ga lúc 11:40 và đi mất 75 phút để đến đích. Hỏi đoàn tàu sẽ đến đích lúc mấy giờ?",
+      "hintVi": "Hãy đổi 75 phút thành 1 giờ và mấy phút trước, hoặc cộng 20 phút cho tròn 12:00 rồi cộng nốt phần còn lại!",
+      "paperTipVi": "Vẽ 1 đoạn thẳng thời gian trên giấy: 11:40 ──(+20 phút)──▶ 12:00 ──(+? phút)──▶ giờ đến!",
+      "options": [
+        { "key": "A", "textEn": "12:15" },
+        { "key": "B", "textEn": "12:45" },
+        { "key": "C", "textEn": "12:55" },
+        { "key": "D", "textEn": "13:05" },
+        { "key": "E", "textEn": "13:15" }
+      ],
+      "correctAnswer": "C",
+      "glossaryTerms": ["depart", "destination", "minute", "reach", "station"],
+      "lessonSteps": [
+        {
+          "id": "q08-s1",
+          "titleVi": "Đổi 75 phút sang giờ và phút",
+          "narrationVi": "Mỗi giờ có 60 phút. Ta tách 75 phút bằng 60 phút cộng 15 phút, tức là 1 giờ 15 phút.",
+          "subtitleVi": "75 phút = 60 phút + 15 phút = 1 giờ 15 phút.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "equation",
+            "title": "Quy đổi thời gian",
+            "lines": [
+              "1 giờ = 60 phút",
+              "75 phút = 1 giờ 15 phút"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q08-s2",
+          "titleVi": "Cộng dần trên trục thời gian",
+          "narrationVi": "Từ 11 giờ 40 phút, ta cộng thêm 1 giờ sẽ thành 12 giờ 40 phút. Sau đó cộng tiếp 15 phút nữa: 40 + 15 = 55 phút, nên được 12 giờ 55 phút!",
+          "subtitleVi": "11:40 + 1 giờ = 12:40; 12:40 + 15 phút = 12:55.",
+          "durationSec": 10,
+          "visual": {
+            "kind": "diagram",
+            "title": "Trục thời gian hành trình của tàu",
+            "diagram": {
+              "type": "number-line",
+              "min": 0,
+              "max": 80,
+              "step": 20,
+              "marks": [
+                { "value": 0, "label": "11:40" },
+                { "value": 60, "label": "12:40" },
+                { "value": 75, "label": "12:55", "highlight": true }
+              ],
+              "jumps": [
+                { "from": 0, "to": 60, "label": "+1 giờ (60p)", "color": "#2563eb" },
+                { "from": 60, "to": 75, "label": "+15 phút", "color": "#16a34a" }
+              ]
+            },
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q08-s3",
+          "titleVi": "Chốt đáp án",
+          "narrationVi": "Vậy đoàn tàu đến ga đích lúc 12:55. Ta chọn đáp án C!",
+          "subtitleVi": "Đáp án đúng là C (12:55).",
+          "durationSec": 5,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết quả",
+            "lines": ["11:40 + 75 phút = 12:55"],
+            "highlight": "Đáp án đúng: C",
+            "badge": "C. 12:55",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "section": "part1",
+      "kind": "multiple-choice",
+      "problemType": "combinatorics-logic",
+      "promptEn": "There are 10 teams in Brighton Football League. Each team must play exactly one match with another team. How many matches are there in the league?",
+      "promptVi": "Có 10 đội bóng trong Giải bóng đá Brighton. Mỗi đội phải đấu đúng một trận với mỗi đội khác. Hỏi giải đấu có tất cả bao nhiêu trận?",
+      "hintVi": "Đội 1 đấu với 9 đội kia (9 trận). Đội 2 đã đấu với Đội 1 rồi, nên chỉ cần đấu thêm với 8 đội còn lại thôi!",
+      "paperTipVi": "Viết dãy tổng 9 + 8 + 7 + ... + 1 ra giấy rồi ghép từng cặp có tổng bằng 10 để cộng cho thật nhanh!",
+      "options": [
+        { "key": "A", "textEn": "10" },
+        { "key": "B", "textEn": "40" },
+        { "key": "C", "textEn": "20" },
+        { "key": "D", "textEn": "45" },
+        { "key": "E", "textEn": "50" }
+      ],
+      "correctAnswer": "D",
+      "glossaryTerms": ["team", "match", "exactly", "tournament-league"],
+      "lessonSteps": [
+        {
+          "id": "q09-s1",
+          "titleVi": "Đếm lần lượt không bị trùng",
+          "narrationVi": "Có 10 đội đánh số từ 1 đến 10. Đội 1 sẽ đấu với 9 đội còn lại nên có 9 trận. Tiếp theo, Đội 2 đã gặp Đội 1 rồi, nên chỉ đấu thêm với 8 đội từ 3 đến 10 (8 trận).",
+          "subtitleVi": "Đội 1: 9 trận; Đội 2: thêm 8 trận; Đội 3: thêm 7 trận...",
+          "durationSec": 10,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Quy tắc đếm không lặp",
+            "lines": [
+              "Đội 1 gặp 9 đội (2..10) → 9 trận",
+              "Đội 2 gặp 8 đội (3..10) → 8 trận",
+              "...",
+              "Đội 9 gặp Đội 10 → 1 trận"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q09-s2",
+          "titleVi": "Cộng dãy số bằng cách ghép cặp 10",
+          "narrationVi": "Tổng số trận là 9 + 8 + 7 + 6 + 5 + 4 + 3 + 2 + 1. Con ghép cặp: (9+1)=10, (8+2)=10, (7+3)=10, (6+4)=10, còn dư số 5 ở giữa! Bốn chục cộng 5 bằng 45 trận!",
+          "subtitleVi": "(9+1) + (8+2) + (7+3) + (6+4) + 5 = 45.",
+          "durationSec": 11,
+          "visual": {
+            "kind": "equation",
+            "title": "Tính tổng thông minh",
+            "lines": [
+              "9 + 8 + 7 + 6 + 5 + 4 + 3 + 2 + 1",
+              "= (9+1) + (8+2) + (7+3) + (6+4) + 5",
+              "= 10 + 10 + 10 + 10 + 5 = 45"
+            ],
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q09-s3",
+          "titleVi": "Ghi nhớ mẹo nhanh & chọn đáp án",
+          "narrationVi": "Hoặc dùng công thức: lấy 10 × 9 chia 2 cũng ra 45. Đáp án đúng là D!",
+          "subtitleVi": "10 × 9 ÷ 2 = 45 trận.",
+          "durationSec": 7,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết quả",
+            "lines": ["Số trận đấu = 45 trận"],
+            "highlight": "Đáp án đúng: D",
+            "badge": "D. 45",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "section": "part1",
+      "kind": "multiple-choice",
+      "problemType": "charts-probability",
+      "promptEn": "The following picture chart shows the number of cows in 3 farms. Let 1 cow picture represent 15 cows. Which one of the following statements is true?",
+      "promptVi": "Biểu đồ tranh dưới đây cho biết số con bò ở 3 trang trại. Quy ước 1 hình con bò đại diện cho 15 con bò. Phát biểu nào sau đây là đúng?",
+      "hintVi": "Đừng quên nhân số hình vẽ với 15! Trang trại A có 3 hình = 45 con, B có 1 hình = 15 con, C có 2 hình = 30 con.",
+      "paperTipVi": "Ghi ngay số bò thật của A, B, C (45, 15, 30) ra giấy trước khi đọc các đáp án A–E nhé!",
+      "diagram": {
+        "type": "picture-chart",
+        "headers": ["Farm", "Number of cows"],
+        "icon": "cow",
+        "iconValue": 15,
+        "unitLabelEn": "cows",
+        "unitLabelVi": "con bò",
+        "rows": [
+          { "label": "A", "count": 3 },
+          { "label": "B", "count": 1 },
+          { "label": "C", "count": 2 }
+        ]
+      },
+      "options": [
+        { "key": "A", "textEn": "Farm A has 3 cows", "textVi": "Trang trại A có 3 con bò" },
+        { "key": "B", "textEn": "Farm C has 20 cows", "textVi": "Trang trại C có 20 con bò" },
+        { "key": "C", "textEn": "Farm B has 10 cows.", "textVi": "Trang trại B có 10 con bò." },
+        { "key": "D", "textEn": "Farm C has 15 cows more than Farm B.", "textVi": "Trang trại C có nhiều hơn trang trại B 15 con bò." },
+        { "key": "E", "textEn": "Farm A has the smallest numbers of cows.", "textVi": "Trang trại A có số bò ít nhất." }
+      ],
+      "correctAnswer": "D",
+      "glossaryTerms": ["picture-chart", "represent", "true-statement", "more-than", "smallest"],
+      "lessonSteps": [
+        {
+          "id": "q10-s1",
+          "titleVi": "Đọc quy ước của biểu đồ tranh",
+          "narrationVi": "Với bài biểu đồ tranh (picture chart), bước quan trọng nhất là nhìn dòng quy ước ở dưới bảng: 1 hình con bò tương ứng với 15 con bò thật!",
+          "subtitleVi": "1 hình con bò = 15 con bò.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Tính số bò thật mỗi trang trại",
+            "lines": [
+              "• Farm A: 3 hình × 15 = 45 con",
+              "• Farm B: 1 hình × 15 = 15 con",
+              "• Farm C: 2 hình × 15 = 30 con"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q10-s2",
+          "titleVi": "So sánh từng phát biểu A–E",
+          "narrationVi": "Bây giờ ta xét từng câu: Câu A nói A có 3 con là sai (phải là 45). Câu B nói C có 20 con sai (phải là 30). Câu C nói B có 10 con sai (phải là 15). Câu E nói A ít nhất cũng sai vì A nhiều nhất. Riêng câu D: C có 30 con, B có 15 con, đúng là C nhiều hơn B 15 con bò!",
+          "subtitleVi": "30 − 15 = 15 ⇒ Câu D đúng.",
+          "durationSec": 13,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kiểm tra phát biểu D",
+            "lines": [
+              "Farm C (30 con) − Farm B (15 con) = 15 con.",
+              "Tức là Farm C có nhiều hơn Farm B 15 con bò!"
+            ],
+            "highlight": "Đáp án đúng: D",
+            "badge": "D. Farm C has 15 cows more than Farm B.",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "section": "part1",
+      "kind": "multiple-choice",
+      "problemType": "charts-probability",
+      "promptEn": "The number of students in a primary school are shown in the following table. How many students are in grade 3 of this school?",
+      "promptVi": "Số học sinh của một trường tiểu học được cho trong bảng sau. Hỏi khối lớp 3 của trường này có bao nhiêu học sinh?",
+      "hintVi": "Biết tổng cả 6 khối là 826 học sinh. Hãy cộng số học sinh 5 khối đã biết rồi lấy 826 trừ đi tổng đó.",
+      "paperTipVi": "Đặt tính cộng 5 số (139, 135, 136, 138, 140) thẳng hàng ra giấy nháp, hoặc tính phần dư so với 130 cho thật gọn!",
+      "diagram": {
+        "type": "table",
+        "headers": ["Grade", "Number of students"],
+        "rows": [
+          [1, 139],
+          [2, 135],
+          [3, "?"],
+          [4, 136],
+          [5, 138],
+          [6, 140]
+        ],
+        "footerRow": ["Total", 826],
+        "highlightRows": [2]
+      },
+      "options": [
+        { "key": "A", "textEn": "135" },
+        { "key": "B", "textEn": "136" },
+        { "key": "C", "textEn": "137" },
+        { "key": "D", "textEn": "138" },
+        { "key": "E", "textEn": "139" }
+      ],
+      "correctAnswer": "D",
+      "glossaryTerms": ["table", "total", "primary-school-grade"],
+      "lessonSteps": [
+        {
+          "id": "q11-s1",
+          "titleVi": "Hiểu cấu trúc bảng số liệu",
+          "narrationVi": "Bảng cho biết số học sinh từ khối 1 đến khối 6, riêng khối 3 là dấu hỏi chấm, và dòng cuối cùng Total cho tổng tất cả 6 khối là 826 bạn.",
+          "subtitleVi": "Tổng 6 khối = 826. Cần tìm số học sinh khối 3.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Kế hoạch giải",
+            "lines": [
+              "Bước 1: Cộng số học sinh của 5 khối (1, 2, 4, 5, 6).",
+              "Bước 2: Lấy Tổng 826 trừ đi tổng 5 khối đó."
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q11-s2",
+          "titleVi": "Cộng số học sinh 5 khối đã biết",
+          "narrationVi": "Ta cộng lần lượt: 139 + 135 = 274; cộng 136 = 410; cộng 138 = 548; cộng 140 = 688 học sinh.",
+          "subtitleVi": "139 + 135 + 136 + 138 + 140 = 688.",
+          "durationSec": 10,
+          "visual": {
+            "kind": "equation",
+            "title": "Tính tổng 5 khối",
+            "lines": [
+              "139 + 135 = 274",
+              "274 + 136 = 410",
+              "410 + 138 + 140 = 688"
+            ],
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q11-s3",
+          "titleVi": "Lấy tổng trừ đi 688",
+          "narrationVi": "Lấy 826 trừ 688: 16 trừ 8 bằng 8 nhớ 1; 12 trừ 9 bằng 3 nhớ 1; 8 trừ 7 bằng 1. Kết quả là 138 học sinh. Chọn đáp án D!",
+          "subtitleVi": "826 − 688 = 138.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Tìm số học sinh khối 3",
+            "lines": ["826 − 688 = 138 học sinh"],
+            "highlight": "Đáp án đúng: D",
+            "badge": "D. 138",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "section": "part1",
+      "kind": "multiple-choice",
+      "problemType": "charts-probability",
+      "promptEn": "Mary draws a marble from a bag. There are 2 white marbles, 7 green marbles, 1 blue marble, 4 yellow marbles, and 3 red marbles in the bag. What color of marble is the most possible chance to be drawn by Mary?",
+      "promptVi": "Mary bốc một viên bi từ trong túi. Trong túi có 2 bi trắng, 7 bi xanh lá, 1 bi xanh dương, 4 bi vàng và 3 bi đỏ. Hỏi màu bi nào có khả năng được Mary bốc trúng cao nhất?",
+      "hintVi": "Trong túi có màu nào NHIỀU viên bi nhất thì nhắm mắt bốc sẽ dễ trúng màu đó nhất!",
+      "paperTipVi": "Gạch chân từng cặp số + tên màu trong đề rồi so sánh xem số nào lớn nhất nhé.",
+      "options": [
+        { "key": "A", "textEn": "green", "textVi": "xanh lá" },
+        { "key": "B", "textEn": "yellow", "textVi": "vàng" },
+        { "key": "C", "textEn": "red", "textVi": "đỏ" },
+        { "key": "D", "textEn": "blue", "textVi": "xanh dương" },
+        { "key": "E", "textEn": "white", "textVi": "trắng" }
+      ],
+      "correctAnswer": "A",
+      "glossaryTerms": ["most-possible-chance", "draw-pick", "marble"],
+      "lessonSteps": [
+        {
+          "id": "q12-s1",
+          "titleVi": "Liệt kê số lượng từng màu bi",
+          "narrationVi": "Đề bài cho biết trong túi có: 2 trắng (white), 7 xanh lá (green), 1 xanh dương (blue), 4 vàng (yellow) và 3 đỏ (red).",
+          "subtitleVi": "Xanh lá: 7, Vàng: 4, Đỏ: 3, Trắng: 2, Xanh dương: 1.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "diagram",
+            "title": "So sánh số lượng bi mỗi màu",
+            "diagram": {
+              "type": "bar-model",
+              "bars": [
+                { "label": "Green (Xanh lá)", "value": 7, "color": "#4ade80" },
+                { "label": "Yellow (Vàng)", "value": 4, "color": "#facc15" },
+                { "label": "Red (Đỏ)", "value": 3, "color": "#f87171" },
+                { "label": "White (Trắng)", "value": 2, "color": "#e2e8f0" },
+                { "label": "Blue (Xanh dương)", "value": 1, "color": "#60a5fa" }
+              ]
+            },
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q12-s2",
+          "titleVi": "Tìm màu có khả năng cao nhất",
+          "narrationVi": "Cụm từ 'most possible chance' nghĩa là khả năng cao nhất. Vì màu xanh lá (green) có tới 7 viên — nhiều nhất trong túi — nên Mary dễ bốc trúng màu xanh lá nhất. Chọn đáp án A!",
+          "subtitleVi": "7 là số lớn nhất ⇒ màu green (xanh lá) dễ bốc trúng nhất.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết luận",
+            "lines": ["7 > 4 > 3 > 2 > 1 → Bi màu xanh lá (green) nhiều nhất."],
+            "highlight": "Đáp án đúng: A",
+            "badge": "A. green",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "section": "part2",
+      "kind": "multiple-choice",
+      "problemType": "fast-calc",
+      "promptEn": "Let N be the sum 9 + 99 + 999 + 9999 + 99999. How many digits of N are “9” ?",
+      "promptVi": "Đặt N là tổng 9 + 99 + 999 + 9999 + 99999. Hỏi trong số N có bao nhiêu chữ số “9”?",
+      "hintVi": "Thay vì cộng thẳng dễ nhầm, hãy bù thêm 1 vào mỗi số: 9 = 10 − 1, 99 = 100 − 1, ...",
+      "paperTipVi": "Viết trên giấy: (10 + 100 + 1000 + 10000 + 100000) trừ đi 5 đơn vị xem ra số nào nhé!",
+      "options": [
+        { "key": "A", "textEn": "0" },
+        { "key": "B", "textEn": "1" },
+        { "key": "C", "textEn": "2" },
+        { "key": "D", "textEn": "3" },
+        { "key": "E", "textEn": "4" }
+      ],
+      "correctAnswer": "A",
+      "glossaryTerms": ["sum", "digit"],
+      "lessonSteps": [
+        {
+          "id": "q13-s1",
+          "titleVi": "Dùng phép bù tròn 10, 100, 1000...",
+          "narrationVi": "Chào mừng con sang Phần II! Câu 13 có mẹo siêu hay: mỗi số toàn chữ số 9 đều chỉ kém số tròn chục, tròn trăm đúng 1 đơn vị. Ta viết 9 = 10 − 1, 99 = 100 − 1, cứ thế cho cả 5 số!",
+          "subtitleVi": "Mỗi số hạng kém 10, 100, 1000, 10000, 100000 đúng 1 đơn vị.",
+          "durationSec": 10,
+          "visual": {
+            "kind": "equation",
+            "title": "Biến đổi tổng N",
+            "lines": [
+              "N = (10 − 1) + (100 − 1) + (1000 − 1) + (10000 − 1) + (100000 − 1)",
+              "N = (10 + 100 + 1000 + 10000 + 100000) − 5"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q13-s2",
+          "titleVi": "Tính giá trị N",
+          "narrationVi": "Tổng các số tròn kia rất dễ: 111 110. Bây giờ lấy 111 110 trừ đi 5, ta được 111 105!",
+          "subtitleVi": "N = 111 110 − 5 = 111 105.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "equation",
+            "title": "Kết quả của N",
+            "lines": [
+              "111 110 − 5 = 111 105"
+            ],
+            "highlight": "N = 111 105",
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q13-s3",
+          "titleVi": "Đếm số chữ số 9 trong N",
+          "narrationVi": "Nhìn kỹ số 111 105 nhé: chỉ có các chữ số 1, 0 và 5, hoàn toàn KHÔNG CÓ chữ số 9 nào! Vậy số chữ số 9 là 0. Chọn đáp án A!",
+          "subtitleVi": "Số 111 105 có 0 chữ số 9.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Đếm chữ số 9",
+            "lines": ["Các chữ số của N = 111 105 là: 1, 1, 1, 1, 0, 5 → Không có số 9 nào!"],
+            "highlight": "Đáp án đúng: A",
+            "badge": "A. 0",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "section": "part2",
+      "kind": "multiple-choice",
+      "problemType": "cryptarithm",
+      "promptEn": "Let a, b, c be any one of digit 0 to 9 which make the following symbolic statement is true.\na23 + 2b9 + 31c = 1,000\nwhere a23, 2b9 , and 31c are 3 digit numbers.\nWhich statement is true?",
+      "promptVi": "Cho a, b, c là các chữ số từ 0 đến 9 làm cho phép tính sau đúng:\na23 + 2b9 + 31c = 1 000\ntrong đó a23, 2b9 và 31c là các số có 3 chữ số. Phát biểu nào dưới đây là đúng?",
+      "hintVi": "Hãy đặt phép cộng theo cột dọc từ phải sang trái: bắt đầu từ cột đơn vị (3 + 9 + c tận cùng bằng 0)!",
+      "paperTipVi": "Viết 3 số thành 3 hàng dọc thẳng cột trăm – chục – đơn vị, rồi ghi nhớ thật cẩn thận số nhớ sang cột bên trái!",
+      "options": [
+        { "key": "A", "textEn": "b is 1 greater than a.", "textVi": "b lớn hơn a là 1." },
+        { "key": "B", "textEn": "The sum of a, b, and c equals 18.", "textVi": "Tổng của a, b và c bằng 18." },
+        { "key": "C", "textEn": "a is 5 less than c.", "textVi": "a kém c là 5." },
+        { "key": "D", "textEn": "b is 4 and c is 8.", "textVi": "b bằng 4 và c bằng 8." },
+        { "key": "E", "textEn": "None of these.", "textVi": "Không có câu nào đúng." }
+      ],
+      "correctAnswer": "A",
+      "glossaryTerms": ["digit", "true-statement", "sum", "greater-than", "less-than", "none-of-these"],
+      "lessonSteps": [
+        {
+          "id": "q14-s1",
+          "titleVi": "Giải cột hàng đơn vị (tìm c)",
+          "narrationVi": "Ta đặt phép cộng theo cột dọc. Ở hàng đơn vị có 3 + 9 + c tận cùng bằng 0. Vì 3 + 9 = 12 nên 12 + c phải bằng 20 (không thể bằng 10 hay 30). Suy ra c = 8 và nhớ 2 sang hàng chục!",
+          "subtitleVi": "3 + 9 + c = 20 ⇒ c = 8 (nhớ 2).",
+          "durationSec": 10,
+          "visual": {
+            "kind": "equation",
+            "title": "Bước 1: Hàng đơn vị",
+            "lines": [
+              "3 + 9 + c = 12 + c → tận cùng 0",
+              "12 + c = 20 ⇒ c = 8 (nhớ 2)"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q14-s2",
+          "titleVi": "Giải cột hàng chục (tìm b)",
+          "narrationVi": "Sang hàng chục: có 2 + b + 1 cộng thêm 2 nhớ từ hàng đơn vị bằng 5 + b, tận cùng phải bằng 0 của số 1000. Vì b là chữ số từ 0 đến 9 nên 5 + b chỉ có thể bằng 10. Vậy b = 5 và nhớ 1 sang hàng trăm!",
+          "subtitleVi": "2 + b + 1 + 2 (nhớ) = 10 ⇒ b = 5 (nhớ 1).",
+          "durationSec": 11,
+          "visual": {
+            "kind": "equation",
+            "title": "Bước 2: Hàng chục",
+            "lines": [
+              "2 + b + 1 + 2 = 5 + b → tận cùng 0",
+              "5 + b = 10 ⇒ b = 5 (nhớ 1)"
+            ],
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q14-s3",
+          "titleVi": "Giải cột hàng trăm (tìm a) & kiểm tra",
+          "narrationVi": "Ở hàng trăm: a + 2 + 3 + 1 (nhớ) = 10, nên a = 4. Thử lại: 423 + 259 + 318 = 1000, quá chính xác! Với a = 4, b = 5, c = 8: ta thấy b = 5 lớn hơn a = 4 đúng 1 đơn vị. Vậy phát biểu A đúng!",
+          "subtitleVi": "a = 4, b = 5, c = 8 ⇒ b − a = 1 (Chọn A).",
+          "durationSec": 12,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Thử lại và đối chiếu A–E",
+            "lines": [
+              "a = 4, b = 5, c = 8 (423 + 259 + 318 = 1000)",
+              "A: b lớn hơn a là 1 (5 − 4 = 1) ✓",
+              "B: 4+5+8 = 17 ≠ 18 | C: 8−4 = 4 ≠ 5 | D: b=5 ≠ 4"
+            ],
+            "highlight": "Đáp án đúng: A",
+            "badge": "A. b is 1 greater than a.",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "section": "part2",
+      "kind": "multiple-choice",
+      "problemType": "fast-calc",
+      "promptEn": "Calculate: 45 × 19 + 23 × 19 + 32 × 19 = ?",
+      "promptVi": "Tính: 45 × 19 + 23 × 19 + 32 × 19 = ?",
+      "hintVi": "Cả 3 cụm phép nhân đều có chung số 19! Hãy đặt số 19 ra ngoài ngoặc nhé.",
+      "paperTipVi": "Viết dạng (45 + 23 + 32) × 19 ra giấy, cộng trong ngoặc trước rồi nhân với 19!",
+      "options": [
+        { "key": "A", "textEn": "1090" },
+        { "key": "B", "textEn": "1900" },
+        { "key": "C", "textEn": "2010" },
+        { "key": "D", "textEn": "2100" },
+        { "key": "E", "textEn": "2300" }
+      ],
+      "correctAnswer": "B",
+      "glossaryTerms": ["calculate", "product"],
+      "lessonSteps": [
+        {
+          "id": "q15-s1",
+          "titleVi": "Nhận diện thừa số chung 19",
+          "narrationVi": "Đừng vội nhân từng cái nhé con! Hãy nhìn kỹ cả 3 tích: 45 nhân 19, 23 nhân 19, và 32 nhân 19 đều có chung thừa số 19.",
+          "subtitleVi": "Cả 3 tích đều nhân với 19.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Tính chất phân phối",
+            "lines": [
+              "45 × [19] + 23 × [19] + 32 × [19]",
+              "= (45 + 23 + 32) × 19"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q15-s2",
+          "titleVi": "Cộng trong ngoặc & nhân nhẩm",
+          "narrationVi": "Bây giờ cộng các số trong ngoặc: 45 + 23 = 68, rồi 68 + 32 tròn đúng 100! Lấy 100 nhân 19 chỉ cần thêm hai số 0 vào sau số 19, được 1900. Chọn đáp án B!",
+          "subtitleVi": "(45 + 23 + 32) × 19 = 100 × 19 = 1900.",
+          "durationSec": 10,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Tính siêu tốc",
+            "lines": [
+              "45 + 23 + 32 = 100",
+              "100 × 19 = 1900"
+            ],
+            "highlight": "Đáp án đúng: B",
+            "badge": "B. 1900",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "section": "part2",
+      "kind": "multiple-choice",
+      "problemType": "measurement",
+      "promptEn": "Capacity of a big carton of milk is 2 liters 50 milliliters and capacity of a glass is 200 milliliters. How many glasses can milk in the big carton be fully poured into?",
+      "promptVi": "Dung tích của một hộp sữa lớn là 2 lít 50 mi-li-lít và dung tích một chiếc ly là 200 mi-li-lít. Hỏi lượng sữa trong hộp lớn có thể rót ĐẦY được nhiều nhất bao nhiêu chiếc ly?",
+      "hintVi": "1 lít = 1000 mi-li-lít, vậy 2 lít 50 mL bằng bao nhiêu mL? Chú ý 50 mL sữa còn thừa không đủ rót đầy thêm 1 ly đâu nhé!",
+      "paperTipVi": "Đổi 2 lít 50 mL thành 2050 mL trên giấy nháp (nhớ chữ số 0 ở hàng trăm!), rồi chia cho 200.",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/itmc-2019-g3/q16-milk-carton.svg",
+        "altEn": "3 glasses (200 mL) and a big carton of milk (2 L 50 mL)",
+        "altVi": "Các ly 200 mL và hộp sữa lớn 2 lít 50 mL"
+      },
+      "options": [
+        { "key": "A", "textEn": "10" },
+        { "key": "B", "textEn": "12" },
+        { "key": "C", "textEn": "13" },
+        { "key": "D", "textEn": "14" },
+        { "key": "E", "textEn": "15" }
+      ],
+      "correctAnswer": "A",
+      "glossaryTerms": ["capacity", "liter", "milliliter", "carton", "fully-poured", "glass", "remainder"],
+      "lessonSteps": [
+        {
+          "id": "q16-s1",
+          "titleVi": "Đổi đơn vị lít sang mi-li-lít",
+          "narrationVi": "Đề bài dùng hai đơn vị khác nhau là lít và mi-li-lít. Ta biết 1 lít bằng 1000 mi-li-lít, nên 2 lít bằng 2000 mi-li-lít. Cộng thêm 50 mi-li-lít nữa là 2050 mi-li-lít — cẩn thận kẻo viết nhầm thành 2500 con nhé!",
+          "subtitleVi": "2 lít 50 mL = 2000 mL + 50 mL = 2050 mL.",
+          "durationSec": 11,
+          "visual": {
+            "kind": "equation",
+            "title": "Quy đổi về cùng đơn vị mL",
+            "lines": [
+              "1 lít = 1000 mL",
+              "2 lít 50 mL = 2000 + 50 = 2050 mL"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q16-s2",
+          "titleVi": "Rót vào các ly 200 mL",
+          "narrationVi": "Mỗi ly đựng đầy 200 mL. Nếu rót 10 ly thì hết 10 × 200 = 2000 mL. Lúc này trong hộp chỉ còn dư 50 mL sữa, không thể rót đầy được ly thứ 11!",
+          "subtitleVi": "2050 mL = 10 × 200 mL + 50 mL (dư 50 mL).",
+          "durationSec": 10,
+          "visual": {
+            "kind": "diagram",
+            "title": "Sơ đồ lượng sữa rót vào ly",
+            "diagram": {
+              "type": "bar-model",
+              "totalLabel": "2050 mL",
+              "orientation": "stacked",
+              "bars": [
+                { "label": "10 ly đầy (×200 mL)", "value": 2000, "displayValue": "2000 mL", "color": "#60a5fa" },
+                { "label": "Dư", "value": 50, "displayValue": "50 mL", "color": "#fde68a" }
+              ]
+            },
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q16-s3",
+          "titleVi": "Chốt số ly rót đầy",
+          "narrationVi": "Đề hỏi số ly được rót ĐẦY (fully poured), nên ta chỉ lấy 10 ly thôi. Chọn đáp án A!",
+          "subtitleVi": "Rót đầy được tối đa 10 ly.",
+          "durationSec": 6,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết quả",
+            "lines": ["2050 ÷ 200 = 10 ly đầy (dư 50 mL)"],
+            "highlight": "Đáp án đúng: A",
+            "badge": "A. 10",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "section": "part2",
+      "kind": "multiple-choice",
+      "problemType": "measurement",
+      "promptEn": "There are 3 boxes of apples whose total weight is 42 kilograms 400 grams and weights of the boxes are 14 kilograms 800 grams, 13 kilograms 900 grams, and x kilograms y grams.\nWhat is x + (y ÷ 100) ?",
+      "promptVi": "Có 3 thùng táo có tổng cân nặng là 42 kg 400 g. Biết cân nặng của từng thùng lần lượt là 14 kg 800 g, 13 kg 900 g và x kg y g. Hỏi giá trị của x + (y ÷ 100) là bao nhiêu?",
+      "hintVi": "Hãy đổi tất cả sang gam (1 kg = 1000 g) để cộng trừ không bị nhầm phần nhớ từ gam sang kg, rồi tìm x và y!",
+      "paperTipVi": "Viết trên giấy: Tổng = 42 400 g; Thùng 1 = 14 800 g; Thùng 2 = 13 900 g. Lấy Tổng trừ (Thùng 1 + Thùng 2) nhé!",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/itmc-2019-g3/q17-apple-boxes.svg",
+        "altEn": "Three apple boxes: 1st box 14 kg 800 g, 2nd box 13 kg 900 g, 3rd box x kg y g",
+        "altVi": "Ba thùng táo: thùng 1 nặng 14 kg 800 g, thùng 2 nặng 13 kg 900 g, thùng 3 nặng x kg y g"
+      },
+      "options": [
+        { "key": "A", "textEn": "20" },
+        { "key": "B", "textEn": "21" },
+        { "key": "C", "textEn": "22" },
+        { "key": "D", "textEn": "24" },
+        { "key": "E", "textEn": "25" }
+      ],
+      "correctAnswer": "A",
+      "glossaryTerms": ["kilogram", "gram", "weight", "total", "value"],
+      "lessonSteps": [
+        {
+          "id": "q17-s1",
+          "titleVi": "Đổi tất cả sang gam",
+          "narrationVi": "Để tính thật chính xác, con đổi hết sang gam vì 1 kg = 1000 g: Tổng 3 thùng là 42 400 g; thùng 1 là 14 800 g; thùng 2 là 13 900 g.",
+          "subtitleVi": "Tổng = 42 400 g | Thùng 1 = 14 800 g | Thùng 2 = 13 900 g.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "diagram",
+            "title": "Sơ đồ đoạn thẳng cân nặng 3 thùng táo",
+            "diagram": {
+              "type": "bar-model",
+              "totalLabel": "42 kg 400 g (42 400 g)",
+              "orientation": "stacked",
+              "bars": [
+                { "label": "Thùng 1", "value": 14800, "displayValue": "14 800 g", "color": "#93c5fd" },
+                { "label": "Thùng 2", "value": 13900, "displayValue": "13 900 g", "color": "#6ee7b7" },
+                { "label": "Thùng 3", "value": 13700, "unknown": true, "color": "#fde68a" }
+              ]
+            },
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q17-s2",
+          "titleVi": "Tìm cân nặng thùng thứ 3",
+          "narrationVi": "Tổng cân nặng thùng 1 và thùng 2 là 14 800 + 13 900 = 28 700 gam. Lấy 42 400 trừ 28 700, ta được thùng thứ 3 nặng 13 700 gam, tức là 13 kg 700 g! Vậy x = 13 và y = 700.",
+          "subtitleVi": "Thùng 3 = 42 400 − 28 700 = 13 700 g = 13 kg 700 g.",
+          "durationSec": 11,
+          "visual": {
+            "kind": "equation",
+            "title": "Tìm x và y",
+            "lines": [
+              "Thùng 1 + Thùng 2 = 14 800 + 13 900 = 28 700 g",
+              "Thùng 3 = 42 400 − 28 700 = 13 700 g = 13 kg 700 g",
+              "⇒ x = 13, y = 700"
+            ],
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q17-s3",
+          "titleVi": "Tính biểu thức x + (y ÷ 100)",
+          "narrationVi": "Đề không chỉ hỏi x hay y, mà hỏi x + (y chia 100). Thay số vào: 700 chia 100 bằng 7, rồi 13 + 7 = 20! Chọn đáp án A nhé con.",
+          "subtitleVi": "13 + (700 ÷ 100) = 13 + 7 = 20.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Tính giá trị cuối cùng",
+            "lines": ["x + (y ÷ 100) = 13 + (700 ÷ 100) = 13 + 7 = 20"],
+            "highlight": "Đáp án đúng: A",
+            "badge": "A. 20",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "section": "part2",
+      "kind": "multiple-choice",
+      "problemType": "geometry",
+      "promptEn": "A square consists of 16 small squares. If 3 small squares are taken out of the square to make a polygon with the most possible number of sides, how many sides does the polygon have?",
+      "promptVi": "Một hình vuông lớn gồm 16 ô vuông nhỏ. Nếu bỏ đi 3 ô vuông nhỏ để tạo thành một hình đa giác có nhiều cạnh nhất có thể, hỏi đa giác đó có bao nhiêu cạnh?",
+      "hintVi": "Nếu bỏ ô ở góc thì chỉ thêm được ít cạnh. Để thêm được NHIỀU cạnh nhất, hãy bỏ 3 ô nằm ở giữa 3 cạnh khác nhau (không chạm góc và không chạm nhau)!",
+      "paperTipVi": "Vẽ lưới 4×4 ra giấy, thử gạch bỏ 3 ô ở giữa 3 cạnh ngoài rồi đi quanh viền đếm từng đoạn thẳng nhé!",
+      "diagram": {
+        "type": "grid",
+        "variant": "squares",
+        "rows": 4,
+        "cols": 4,
+        "showRemovedPiece": true,
+        "captionVi": "Hình vuông 4×4 gồm 16 ô vuông nhỏ (minh họa bỏ bớt ô)"
+      },
+      "options": [
+        { "key": "A", "textEn": "6" },
+        { "key": "B", "textEn": "8" },
+        { "key": "C", "textEn": "10" },
+        { "key": "D", "textEn": "12" },
+        { "key": "E", "textEn": "16" }
+      ],
+      "correctAnswer": "E",
+      "glossaryTerms": ["square", "polygon", "length-of-side", "consists-of", "taken-out", "as-much-as-possible"],
+      "lessonSteps": [
+        {
+          "id": "q18-s1",
+          "titleVi": "Ý tưởng tạo thêm cạnh mới",
+          "narrationVi": "Ban đầu hình vuông 4×4 có 4 cạnh. Khi ta khoét 1 ô vuông nhỏ nằm ở GIỮA một cạnh ngoài (không phải góc), vết lõm chữ U sẽ biến 1 cạnh thẳng thành 5 đoạn: trái cạnh cũ, đi vào, đáy lõm, đi ra, phải cạnh cũ — tức là tăng thêm 4 cạnh mới!",
+          "subtitleVi": "Khoét 1 ô ở giữa cạnh (không ở góc) sẽ tăng thêm 4 cạnh!",
+          "durationSec": 11,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "So sánh vị trí bỏ ô",
+            "lines": [
+              "• Bỏ ở GÓC: 2 cạnh ngoài tạo góc lồi chỉ thành góc lõm → chỉ +2 cạnh.",
+              "• Bỏ ở GIỮA CẠNH: 1 cạnh thẳng tách thành 5 đoạn → +4 cạnh!"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q18-s2",
+          "titleVi": "Chọn 3 ô rời nhau ở 3 cạnh khác nhau",
+          "narrationVi": "Nếu 3 ô bị bỏ đi nằm rời nhau ở giữa 3 cạnh khác nhau (như ô đỏ trong hình minh họa), mỗi ô làm tăng thêm 4 cạnh mà không đụng nhau và không làm đứt rời hình. Vậy từ 4 cạnh ban đầu, ta tăng thêm 3 lần 4 bằng 12 cạnh nữa!",
+          "subtitleVi": "4 cạnh ban đầu + (3 × 4) cạnh tăng thêm = 16 cạnh.",
+          "durationSec": 12,
+          "visual": {
+            "kind": "diagram",
+            "title": "Cách bỏ 3 ô tối ưu để được 16 cạnh",
+            "diagram": {
+              "type": "grid",
+              "variant": "squares",
+              "rows": 4,
+              "cols": 4,
+              "cells": [
+                { "r": 0, "c": 1, "state": "removed", "label": "×" },
+                { "r": 1, "c": 3, "state": "removed", "label": "×" },
+                { "r": 2, "c": 0, "state": "removed", "label": "×" }
+              ],
+              "captionVi": "Đếm quanh viền hình còn lại: đúng 16 đoạn thẳng!"
+            },
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q18-s3",
+          "titleVi": "Đếm lại và chọn đáp án",
+          "narrationVi": "Tổng số cạnh nhiều nhất có thể đạt được là 4 + 4 + 4 + 4 = 16 cạnh! Ta chọn đáp án E.",
+          "subtitleVi": "Tối đa 16 cạnh (Đáp án E).",
+          "durationSec": 7,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết quả tối đa",
+            "lines": ["4 + 3 × 4 = 16 cạnh"],
+            "highlight": "Đáp án đúng: E",
+            "badge": "E. 16",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "section": "part2",
+      "kind": "multiple-choice",
+      "problemType": "patterns",
+      "promptEn": "Given a pattern of shapes as follows: What is the 29th shape?",
+      "promptVi": "Cho dãy quy luật các hình như sau. Hỏi hình thứ 29 là hình nào?",
+      "hintVi": "Hãy đếm xem cứ sau bao nhiêu hình thì dãy lại lặp lại y hệt như ban đầu, rồi lấy 29 chia cho độ dài chu kỳ đó!",
+      "paperTipVi": "Gạch vạch ngăn từng nhóm 5 hình trên giấy, rồi lấy 29 chia 5 xem dư mấy để đếm tiếp từ đầu nhóm nhé!",
+      "diagram": {
+        "type": "shape-sequence",
+        "items": [
+          "square",
+          "rectangle",
+          "trapezoid",
+          "parallelogram",
+          "rhombus",
+          "square",
+          "rectangle",
+          "trapezoid",
+          "parallelogram",
+          "rhombus",
+          "square"
+        ],
+        "ellipsis": true,
+        "groupSize": 5
+      },
+      "options": [
+        { "key": "A", "textEn": "rhombus", "textVi": "hình thoi", "shape": "rhombus" },
+        { "key": "B", "textEn": "parallelogram", "textVi": "hình bình hành", "shape": "parallelogram" },
+        { "key": "C", "textEn": "trapezoid", "textVi": "hình thang", "shape": "trapezoid" },
+        { "key": "D", "textEn": "rectangle", "textVi": "hình chữ nhật", "shape": "rectangle" },
+        { "key": "E", "textEn": "square", "textVi": "hình vuông", "shape": "square" }
+      ],
+      "correctAnswer": "B",
+      "glossaryTerms": ["pattern", "square", "rectangle", "trapezoid", "parallelogram", "rhombus", "remainder"],
+      "lessonSteps": [
+        {
+          "id": "q19-s1",
+          "titleVi": "Tìm chu kỳ lặp lại của dãy hình",
+          "narrationVi": "Quan sát dãy hình từ trái sang phải, ta thấy 5 hình đầu tiên là: 1 hình vuông, 2 hình chữ nhật, 3 hình thang vuông, 4 hình bình hành, 5 hình thoi. Sang hình thứ 6 lại quay về hình vuông! Vậy chu kỳ lặp lại gồm 5 hình.",
+          "subtitleVi": "Chu kỳ lặp lại có 5 hình: Vuông → Chữ nhật → Thang → Bình hành → Thoi.",
+          "durationSec": 11,
+          "visual": {
+            "kind": "diagram",
+            "title": "1 chu kỳ gồm 5 hình",
+            "diagram": {
+              "type": "shape-sequence",
+              "items": ["square", "rectangle", "trapezoid", "parallelogram", "rhombus"],
+              "ellipsis": false,
+              "highlightIndices": [3]
+            },
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q19-s2",
+          "titleVi": "Chia 29 cho 5 tìm số dư",
+          "narrationVi": "Để biết hình thứ 29 ở vị trí nào trong nhóm 5 hình, ta lấy 29 chia 5: được 5 nhóm trọn vẹn (25 hình) và còn dư 4 hình!",
+          "subtitleVi": "29 = 5 × 5 + 4 (dư 4).",
+          "durationSec": 8,
+          "visual": {
+            "kind": "equation",
+            "title": "Phép chia tìm vị trí",
+            "lines": [
+              "29 ÷ 5 = 5 (nhóm) dư 4",
+              "⇒ Hình thứ 29 giống hệt hình thứ 4 trong chu kỳ!"
+            ],
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q19-s3",
+          "titleVi": "Đếm đến hình thứ 4",
+          "narrationVi": "Ta đếm 4 hình đầu của chu kỳ: 1 hình vuông, 2 hình chữ nhật, 3 hình thang, 4 là hình bình hành (parallelogram)! Đối chiếu với hình vẽ phương án thì đó là đáp án B.",
+          "subtitleVi": "Hình thứ 4 là hình bình hành (Đáp án B).",
+          "durationSec": 9,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Hình thứ 29",
+            "lines": ["Vị trí #4 trong chu kỳ 5 hình là hình bình hành (parallelogram)."],
+            "highlight": "Đáp án đúng: B",
+            "badge": "B. Hình bình hành",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "section": "part2",
+      "kind": "multiple-choice",
+      "problemType": "charts-probability",
+      "promptEn": "Let ● represent a candy. There are a number of candies as in the following figure. Equally divide those candies into 3 boxes as much as possible. Which one of the following statements is true?",
+      "promptVi": "Mỗi chấm tròn ● tượng trưng cho một viên kẹo. Có một số viên kẹo xếp như hình dưới đây. Chia đều nhất có thể số kẹo đó vào 3 chiếc hộp. Phát biểu nào sau đây là đúng?",
+      "hintVi": "Đừng đếm từng chấm rời rạc kẻo nhầm! Hãy cắt hình chữ L thành 2 phần hình chữ nhật: 4 hàng trên (mỗi hàng 10 chấm) và 4 hàng dưới (mỗi hàng 6 chấm).",
+      "paperTipVi": "Tách hình chấm chữ L thành 2 phần rồi nhân cộng lại ra tổng số kẹo, sau đó chia cho 3 nhé!",
+      "diagram": {
+        "type": "grid",
+        "variant": "dots",
+        "rows": 8,
+        "cols": 10,
+        "dotMask": [
+          [1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+          [1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+          [1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+          [1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+          [1, 1, 1, 1, 1, 1, 0, 0, 0, 0],
+          [1, 1, 1, 1, 1, 1, 0, 0, 0, 0],
+          [1, 1, 1, 1, 1, 1, 0, 0, 0, 0],
+          [1, 1, 1, 1, 1, 1, 0, 0, 0, 0]
+        ],
+        "captionVi": "Số kẹo xếp thành hình chữ L và 3 chiếc hộp"
+      },
+      "options": [
+        { "key": "A", "textEn": "There are exactly 20 candies in each box.", "textVi": "Mỗi hộp có đúng 20 viên kẹo." },
+        { "key": "B", "textEn": "There are 20 candies in each box, and 2 candies left.", "textVi": "Mỗi hộp có 20 viên kẹo và còn dư 2 viên." },
+        { "key": "C", "textEn": "There are 21 candies in each box, and 1 candy left.", "textVi": "Mỗi hộp có 21 viên kẹo và còn dư 1 viên." },
+        { "key": "D", "textEn": "There are 21 candies in each box, and 2 candies left.", "textVi": "Mỗi hộp có 21 viên kẹo và còn dư 2 viên." },
+        { "key": "E", "textEn": "There are exactly 21 candies in each box.", "textVi": "Mỗi hộp có đúng 21 viên kẹo." }
+      ],
+      "correctAnswer": "C",
+      "glossaryTerms": ["represent", "divided-equally", "remainder", "true-statement", "as-much-as-possible", "exactly"],
+      "lessonSteps": [
+        {
+          "id": "q20-s1",
+          "titleVi": "Đếm tổng số kẹo theo hàng",
+          "narrationVi": "Để đếm thật chuẩn không bị sót, ta đếm theo từng phần: 4 hàng ở trên mỗi hàng có 10 chấm nên có 4 × 10 = 40 viên kẹo. 4 hàng ở dưới mỗi hàng có 6 chấm nên có 4 × 6 = 24 viên kẹo. Tổng số kẹo là 40 + 24 = 64 viên!",
+          "subtitleVi": "4 × 10 + 4 × 6 = 40 + 24 = 64 viên kẹo.",
+          "durationSec": 11,
+          "visual": {
+            "kind": "equation",
+            "title": "Tính nhanh tổng số kẹo",
+            "lines": [
+              "4 hàng trên: 4 × 10 = 40 viên",
+              "4 hàng dưới: 4 × 6 = 24 viên",
+              "Tổng cộng = 40 + 24 = 64 viên"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q20-s2",
+          "titleVi": "Chia 64 viên kẹo vào 3 hộp",
+          "narrationVi": "Bây giờ chia đều 64 viên kẹo vào 3 hộp: 64 chia 3 được 21 và còn dư 1 viên (vì 21 × 3 = 63, cộng 1 bằng 64). Vậy mỗi hộp có 21 viên kẹo và còn thừa 1 viên!",
+          "subtitleVi": "64 ÷ 3 = 21 (dư 1).",
+          "durationSec": 10,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết quả chia đều",
+            "lines": [
+              "64 = 21 × 3 + 1",
+              "Mỗi hộp có 21 viên kẹo, còn dư 1 viên (1 candy left)."
+            ],
+            "highlight": "Đáp án đúng: C",
+            "badge": "C. 21 candies each, 1 left",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "section": "part2",
+      "kind": "multiple-choice",
+      "problemType": "time-calendar",
+      "promptEn": "There are 4 steps to make a pizza as follows:\nStep 1 : 15 minutes to mix flour\nStep 2 : 30 minutes to make topping\nStep 3 : 20 minutes to bake a pizza\nStep 4 : 10 minutes to decorate pizza\nManee starts to make a pizza during daytime shown as the clock in the figure.\nAt what time will Manee finish making a pizza?",
+      "promptVi": "Có 4 bước làm bánh pizza như sau:\nBước 1: 15 phút nhào bột\nBước 2: 30 phút chuẩn bị nhân phủ\nBước 3: 20 phút nướng bánh\nBước 4: 10 phút trang trí bánh\nManee bắt đầu làm pizza vào ban ngày theo giờ chỉ trên đồng hồ. Hỏi Manee làm xong pizza lúc mấy giờ?",
+      "hintVi": "Nhìn kỹ hai kim đồng hồ: kim dài ở vạch số 11 (55 phút), kim ngắn chưa chạm hẳn số 12 nên đang là 11:55 (chứ không phải 12:55 nhé!).",
+      "paperTipVi": "Cộng tổng thời gian cả 4 bước ra giấy (15 + 30 + 20 + 10), đổi sang giờ và phút rồi cộng với 11:55!",
+      "diagram": {
+        "type": "clock",
+        "hour": 11,
+        "minute": 55,
+        "showNumbers": false,
+        "showTickMarks": true,
+        "captionVi": "Đồng hồ chỉ giờ Manee bắt đầu làm bánh vào ban ngày"
+      },
+      "options": [
+        { "key": "A", "textEn": "12:50" },
+        { "key": "B", "textEn": "12:55" },
+        { "key": "C", "textEn": "13:05" },
+        { "key": "D", "textEn": "13:10" },
+        { "key": "E", "textEn": "13:15" }
+      ],
+      "correctAnswer": "D",
+      "glossaryTerms": ["clock", "daytime", "minute", "during", "finish", "flour-topping", "bake-decorate"],
+      "lessonSteps": [
+        {
+          "id": "q21-s1",
+          "titleVi": "Đọc đúng giờ trên đồng hồ không số",
+          "narrationVi": "Chú ý chiếc đồng hồ này không ghi số! Kim dài chỉ vạch thứ 11 tức là 55 phút. Kim ngắn chỉ gần sát vạch số 12 (bên trái một chút) và đây là ban ngày (daytime), nên đồng hồ đang chỉ 11 giờ 55 phút!",
+          "subtitleVi": "Kim ngắn gần 12, kim dài ở vạch 11 ⇒ 11:55.",
+          "durationSec": 10,
+          "visual": {
+            "kind": "diagram",
+            "title": "Giờ bắt đầu là 11:55",
+            "diagram": {
+              "type": "clock",
+              "hour": 11,
+              "minute": 55,
+              "showNumbers": true,
+              "showTickMarks": true,
+              "captionVi": "Khi hiện số lên ta thấy rõ là 11:55!"
+            },
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q21-s2",
+          "titleVi": "Tính tổng thời gian 4 bước làm pizza",
+          "narrationVi": "Tổng thời gian của 4 bước là: 15 + 30 + 20 + 10 = 75 phút, tức là 1 giờ 15 phút.",
+          "subtitleVi": "15 + 30 + 20 + 10 = 75 phút = 1 giờ 15 phút.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "equation",
+            "title": "Cộng thời gian 4 bước",
+            "lines": [
+              "15 + 30 + 20 + 10 = 75 phút",
+              "75 phút = 1 giờ 15 phút"
+            ],
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q21-s3",
+          "titleVi": "Cộng thời gian để tìm giờ hoàn thành",
+          "narrationVi": "Từ 11:55 cộng thêm 5 phút là tròn 12:00. Ta còn 70 phút (tức 1 giờ 10 phút) nữa. 12:00 cộng 1 giờ 10 phút thành 13:10! Đáp án đúng là D.",
+          "subtitleVi": "11:55 + 75 phút = 13:10.",
+          "durationSec": 10,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Giờ làm xong bánh",
+            "lines": [
+              "11:55 + 5 phút = 12:00",
+              "12:00 + 70 phút (1 giờ 10 phút) = 13:10"
+            ],
+            "highlight": "Đáp án đúng: D",
+            "badge": "D. 13:10",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "section": "part2",
+      "kind": "multiple-choice",
+      "problemType": "combinatorics-logic",
+      "sharedContextId": "wc-2018",
+      "promptEn": "In the first round, the match results of group F consisting of nation teams of South Korea, Sweden, Germany, and Mexico were as follows:\nAfter the first round ended, what was the total point of group F?",
+      "promptVi": "Ở vòng bảng thứ nhất, kết quả 6 trận đấu của bảng F (gồm Hàn Quốc, Thụy Điển, Đức và Mexico) như bảng sau. Sau khi vòng 1 kết thúc, tổng số điểm của cả bảng F là bao nhiêu?",
+      "hintVi": "Có tất cả 6 trận đấu và KHÔNG có trận nào hòa! Mỗi trận có 1 đội thắng (3 điểm) và 1 đội thua (0 điểm), vậy mỗi trận tạo ra mấy điểm nhỉ?",
+      "paperTipVi": "Kiểm tra xem có trận nào tỉ số hòa không. Nếu cả 6 trận đều phân thắng thua thì lấy 6 × 3 là xong ngay!",
+      "diagram": {
+        "type": "table",
+        "headers": ["Match", "Result", "Score"],
+        "rows": [
+          ["Germany VS Mexico", "Germany lost", "0 – 1"],
+          ["Sweden VS South Korea", "Sweden won", "1 – 0"],
+          ["South Korea VS Mexico", "South Korea lost", "1 – 2"],
+          ["Germany VS Sweden", "Germany won", "2 – 1"],
+          ["Mexico VS Sweden", "Mexico lost", "0 – 3"],
+          ["South Korea VS Germany", "South Korea won", "2 – 0"]
+        ]
+      },
+      "options": [
+        { "key": "A", "textEn": "14" },
+        { "key": "B", "textEn": "15" },
+        { "key": "C", "textEn": "16" },
+        { "key": "D", "textEn": "17" },
+        { "key": "E", "textEn": "18" }
+      ],
+      "correctAnswer": "E",
+      "glossaryTerms": ["group", "match", "winner-loser", "tie-draw", "total", "round", "result", "point-score", "consists-of"],
+      "lessonSteps": [
+        {
+          "id": "q22-s1",
+          "titleVi": "Kiểm tra kết quả 6 trận bảng F",
+          "narrationVi": "Theo luật World Cup: mỗi trận thắng được 3 điểm, thua 0 điểm (tổng 3 điểm mỗi trận); nếu hòa thì mỗi đội 1 điểm (tổng 2 điểm mỗi trận). Nhìn tỉ số cả 6 trận bảng F: 0-1, 1-0, 1-2, 2-1, 0-3, 2-0 — không có trận nào hòa cả!",
+          "subtitleVi": "Cả 6 trận đều phân thắng – thua (không có trận hòa).",
+          "durationSec": 11,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Số điểm sinh ra sau mỗi trận",
+            "lines": [
+              "• Trận thắng–thua: 3 + 0 = 3 điểm",
+              "• Trận hòa: 1 + 1 = 2 điểm",
+              "Bảng F có 6 trận đều thắng–thua!"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q22-s2",
+          "titleVi": "Tính tổng điểm bảng F",
+          "narrationVi": "Vì cả 6 trận đều có đội thắng và đội thua nên mỗi trận đóng góp 3 điểm cho bảng F. Ta lấy 6 × 3 = 18 điểm! Đáp án đúng là E.",
+          "subtitleVi": "6 trận × 3 điểm/trận = 18 điểm.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Tổng điểm bảng F",
+            "lines": ["6 × 3 = 18 điểm (Đức 3, Hàn Quốc 3, Mexico 6, Thụy Điển 6 → 3+3+6+6 = 18)"],
+            "highlight": "Đáp án đúng: E",
+            "badge": "E. 18",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "section": "part2",
+      "kind": "multiple-choice",
+      "problemType": "combinatorics-logic",
+      "sharedContextId": "wc-2018",
+      "promptEn": "In the first round of the 2018 FIFA world cup tournaments, how many matches in total were there in this round?",
+      "promptVi": "Trong vòng bảng thứ nhất của giải World Cup 2018, có tất cả bao nhiêu trận đấu diễn ra?",
+      "hintVi": "Có 8 bảng (A đến H), mỗi bảng 4 đội đấu vòng tròn 1 lượt. Hãy tính số trận trong 1 bảng trước rồi nhân với 8!",
+      "paperTipVi": "Liệt kê nhanh các cặp đấu của 4 đội (3 + 2 + 1 = 6 trận/bảng) trên giấy rồi nhân 8 bảng!",
+      "options": [
+        { "key": "A", "textEn": "24" },
+        { "key": "B", "textEn": "32" },
+        { "key": "C", "textEn": "40" },
+        { "key": "D", "textEn": "48" },
+        { "key": "E", "textEn": "64" }
+      ],
+      "correctAnswer": "D",
+      "glossaryTerms": ["team", "group", "match", "total", "tournament-league", "round"],
+      "lessonSteps": [
+        {
+          "id": "q23-s1",
+          "titleVi": "Đếm số trận trong 1 bảng 4 đội",
+          "narrationVi": "Mỗi bảng có 4 đội. Giống như bài bảng F ở Câu 22, 4 đội đấu vòng tròn 1 lượt sẽ có 3 + 2 + 1 = 6 trận đấu trong một bảng.",
+          "subtitleVi": "1 bảng (4 đội) có: 3 + 2 + 1 = 6 trận.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "equation",
+            "title": "Số trận của 1 bảng",
+            "lines": ["4 đội ⇒ 3 + 2 + 1 = 6 trận / bảng"],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q23-s2",
+          "titleVi": "Nhân với 8 bảng đấu",
+          "narrationVi": "Giải World Cup có 8 bảng A, B, C, D, E, F, G, H giống hệt nhau. Vậy tổng số trận ở vòng bảng là 8 × 6 = 48 trận! Ta chọn đáp án D.",
+          "subtitleVi": "8 bảng × 6 trận/bảng = 48 trận.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Tổng số trận vòng 1",
+            "lines": ["8 × 6 = 48 trận đấu"],
+            "highlight": "Đáp án đúng: D",
+            "badge": "D. 48",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "section": "part2",
+      "kind": "multiple-choice",
+      "problemType": "combinatorics-logic",
+      "sharedContextId": "wc-2018",
+      "promptEn": "After the first round of the 2018 FIFA world cup tournaments ended, what was the possible minimum total points of 4 teams?",
+      "promptVi": "Sau khi vòng thứ nhất của giải World Cup 2018 kết thúc, tổng số điểm nhỏ nhất có thể của 4 đội trong một bảng là bao nhiêu?",
+      "hintVi": "Mỗi trận thắng-thua tạo ra 3 điểm, còn mỗi trận hòa chỉ tạo ra 2 điểm (1 + 1). Để tổng điểm NHỎ NHẤT thì cả 6 trận phải có kết quả thế nào?",
+      "paperTipVi": "So sánh tổng điểm của 1 trận (thắng–thua = 3đ vs hòa = 2đ) trên giấy nháp, rồi nhân cho 6 trận nhé!",
+      "options": [
+        { "key": "A", "textEn": "10" },
+        { "key": "B", "textEn": "11" },
+        { "key": "C", "textEn": "12" },
+        { "key": "D", "textEn": "13" },
+        { "key": "E", "textEn": "14" }
+      ],
+      "correctAnswer": "C",
+      "glossaryTerms": ["minimum", "tie-draw", "total", "team", "tournament-league", "round", "point-score", "highest"],
+      "lessonSteps": [
+        {
+          "id": "q24-s1",
+          "titleVi": "So sánh điểm của 1 trận thắng–thua và 1 trận hòa",
+          "narrationVi": "Trong một trận đấu: nếu có đội thắng, tổng điểm cộng cho cả hai đội là 3 + 0 = 3 điểm. Nhưng nếu hai đội hòa nhau (tie), mỗi đội chỉ được 1 điểm nên tổng điểm chỉ có 1 + 1 = 2 điểm thôi!",
+          "subtitleVi": "Thắng–thua: +3 điểm/trận | Hòa: +2 điểm/trận.",
+          "durationSec": 10,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Cách làm tổng điểm nhỏ nhất",
+            "lines": [
+              "Muốn tổng điểm của bảng nhỏ nhất (minimum),",
+              "ta cần càng nhiều trận HÒA càng tốt!"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q24-s2",
+          "titleVi": "Trường hợp tất cả 6 trận đều hòa",
+          "narrationVi": "Hoàn toàn có thể xảy ra trường hợp cả 6 trận trong bảng đều kết thúc hòa (ví dụ đều 0–0), khi đó mỗi đội có 3 điểm. Tổng điểm nhỏ nhất của 4 đội sẽ là 6 trận × 2 điểm = 12 điểm! Đáp án đúng là C.",
+          "subtitleVi": "6 trận hòa × 2 điểm = 12 điểm.",
+          "durationSec": 10,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Tổng điểm nhỏ nhất có thể",
+            "lines": [
+              "Cả 6 trận đều hòa ⇒ mỗi đội 3 điểm (3 + 3 + 3 + 3 = 12)",
+              "Hoặc 6 × 2 = 12 điểm."
+            ],
+            "highlight": "Đáp án đúng: C",
+            "badge": "C. 12",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "section": "part3",
+      "kind": "short-answer",
+      "problemType": "patterns",
+      "promptEn": "What is the next number?\n125, 362, 127, 364, 129, 366, 131, ...",
+      "promptVi": "Số tiếp theo của dãy là số nào?\n125, 362, 127, 364, 129, 366, 131, ...",
+      "hintVi": "Đây là 2 dãy số đang đan xen vào nhau! Hãy khoanh tròn các số ở vị trí lẻ (125, 127, 129, 131) và gạch chân các số ở vị trí chẵn (362, 364, 366).",
+      "paperTipVi": "Viết dãy số ra giấy, dùng 2 nét (khoanh tròn và gạch dưới) để tách thành 2 hàng riêng biệt nhé!",
+      "correctAnswer": "368",
+      "acceptedAnswers": ["368"],
+      "glossaryTerms": ["next-number", "pattern"],
+      "lessonSteps": [
+        {
+          "id": "q25-s1",
+          "titleVi": "Tách dãy số thành 2 dãy xen kẽ",
+          "narrationVi": "Chào con bước vào Phần III — phần điền số nguyên, mỗi câu đúng được 7 điểm! Nhìn dãy 125, 362, 127, 364, 129, 366, 131: ta thấy số lớn và số nhỏ nhảy xen kẽ nhau. Hãy tách thành 2 dãy riêng!",
+          "subtitleVi": "Dãy vị trí lẻ: 125, 127, 129, 131 | Dãy vị trí chẵn: 362, 364, 366, ...",
+          "durationSec": 11,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Hai dãy xen kẽ nhau",
+            "lines": [
+              "• Vị trí 1, 3, 5, 7: 125 → 127 → 129 → 131 (cùng +2)",
+              "• Vị trí 2, 4, 6, [8]: 362 → 364 → 366 → [?]"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q25-s2",
+          "titleVi": "Tìm số ở vị trí thứ 8",
+          "narrationVi": "Số cần điền nằm ngay sau 131, tức là ở vị trí thứ 8 — thuộc dãy vị trí chẵn! Dãy 362, 364, 366 cũng tăng đều 2 đơn vị mỗi bước. Vậy ta lấy 366 + 2 = 368!",
+          "subtitleVi": "366 + 2 = 368.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Số tiếp theo cần điền",
+            "lines": ["366 + 2 = 368"],
+            "highlight": "Đáp án: 368",
+            "badge": "368",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "section": "part3",
+      "kind": "short-answer",
+      "problemType": "geometry",
+      "promptEn": "In the given figure, the equilateral octagon ABCDEFGH consists of the equilateral triangle ABH, the square BCGH, and the equilateral pentagon CDEFG. The area of the square BCGH is 196 square units. What is the perimeter of the equilateral octagon ABCDEFGH equals to?\n(Area of a square = length of side × length of side)",
+      "promptVi": "Trong hình vẽ cho trước, hình bát giác đều cạnh ABCDEFGH được ghép bởi tam giác đều ABH, hình vuông BCGH và ngũ giác đều CDEFG. Diện tích hình vuông BCGH là 196 đơn vị vuông. Hỏi chu vi của hình bát giác ABCDEFGH bằng bao nhiêu?",
+      "hintVi": "Tìm độ dài cạnh hình vuông bằng cách thử số nào nhân chính nó bằng 196 (nhẩm: 10×10=100, 15×15=225, tận cùng 6 nên thử 14×14!). Sau đó chỉ đếm 8 cạnh viền ngoài!",
+      "paperTipVi": "Tô đậm viền ngoài cùng 8 cạnh A-B-C-D-E-F-G-H trên giấy để không cộng nhầm hai đoạn nối BH và CG bên trong nhé!",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/itmc-2019-g3/q26-octagon-abcdefgh.svg",
+        "altEn": "Equilateral octagon ABCDEFGH made of triangle ABH, square BCGH, and pentagon CDEFG",
+        "altVi": "Hình bát giác đều cạnh ABCDEFGH ghép từ tam giác đều ABH, hình vuông BCGH và ngũ giác đều CDEFG"
+      },
+      "correctAnswer": "112",
+      "acceptedAnswers": ["112"],
+      "answerUnitVi": "đơn vị dài",
+      "glossaryTerms": ["octagon", "equilateral", "triangle", "square", "pentagon", "area", "perimeter", "length-of-side", "consists-of", "equal-to"],
+      "lessonSteps": [
+        {
+          "id": "q26-s1",
+          "titleVi": "Tìm cạnh của hình vuông BCGH",
+          "narrationVi": "Đề bài cho diện tích hình vuông BCGH bằng 196. Vì diện tích hình vuông = cạnh × cạnh, ta thử nhẩm: 10 × 10 = 100, 15 × 15 = 225, số cần tìm nằm giữa 10 và 15 và có tận cùng là 4 hoặc 6. Thử 14 × 14 = 196! Vậy mỗi cạnh của hình vuông dài 14.",
+          "subtitleVi": "14 × 14 = 196 ⇒ Độ dài mỗi cạnh = 14.",
+          "durationSec": 12,
+          "visual": {
+            "kind": "equation",
+            "title": "Tìm độ dài cạnh",
+            "lines": [
+              "Cạnh × Cạnh = 196",
+              "Vì 14 × 14 = 196 nên cạnh = 14"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q26-s2",
+          "titleVi": "Xác định các cạnh viền của bát giác ABCDEFGH",
+          "narrationVi": "Vì cả tam giác ABH, hình vuông BCGH, ngũ giác CDEFG và bát giác ABCDEFGH đều có các cạnh bằng nhau (equilateral), nên tất cả 8 cạnh viền ngoài AB, BC, CD, DE, EF, FG, GH, HA đều dài 14! Nhớ đừng cộng đoạn BH và CG bên trong nhé.",
+          "subtitleVi": "Bát giác có 8 cạnh bằng nhau, mỗi cạnh dài 14.",
+          "durationSec": 11,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Cảnh báo bẫy hay gặp",
+            "lines": [
+              "Chu vi chỉ tính 8 cạnh VIỀN NGOÀI:",
+              "AB, BC, CD, DE, EF, FG, GH, HA (không tính BH và CG)"
+            ],
+            "tone": "warning"
+          }
+        },
+        {
+          "id": "q26-s3",
+          "titleVi": "Tính chu vi bát giác",
+          "narrationVi": "Ta lấy 8 × 14: 8 × 10 = 80 cộng 8 × 4 = 32, bằng 112! Điền số 112 vào ô đáp án nhé.",
+          "subtitleVi": "Chu vi = 8 × 14 = 112.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết quả chu vi",
+            "lines": ["Chu vi bát giác ABCDEFGH = 8 × 14 = 112"],
+            "highlight": "Đáp án: 112",
+            "badge": "112",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "section": "part3",
+      "kind": "short-answer",
+      "problemType": "fast-calc",
+      "promptEn": "What is the number which is divided exactly by 6 and its value is nearest to 1000?",
+      "promptVi": "Số nào chia hết cho 6 và có giá trị gần 1000 nhất?",
+      "hintVi": "Lấy 1000 chia cho 6 xem dư mấy, rồi so sánh hai số chia hết cho 6 kẹp ngay hai bên số 1000 (một số nhỏ hơn 1000 và một số lớn hơn 1000)!",
+      "paperTipVi": "Đặt phép chia 1000 : 6 ra giấy, tìm bội của 6 ngay trước 1000 và ngay sau 1000 rồi xem số nào gần 1000 hơn!",
+      "correctAnswer": "1002",
+      "acceptedAnswers": ["1002"],
+      "glossaryTerms": ["divided-exactly", "nearest", "value"],
+      "lessonSteps": [
+        {
+          "id": "q27-s1",
+          "titleVi": "Chia 1000 cho 6 tìm hai số kẹp hai bên",
+          "narrationVi": "Ta đặt tính chia 1000 cho 6: 10 chia 6 được 1 dư 4; 40 chia 6 được 6 dư 4; 40 chia 6 tiếp được 6 dư 4. Vậy 1000 = 6 × 166 + 4.",
+          "subtitleVi": "1000 ÷ 6 = 166 dư 4.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "equation",
+            "title": "Tìm hai bội của 6 gần 1000 nhất",
+            "lines": [
+              "1000 ÷ 6 = 166 dư 4",
+              "• Số nhỏ hơn 1000: 1000 − 4 = 996",
+              "• Số lớn hơn 1000: 996 + 6 = 1002"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q27-s2",
+          "titleVi": "So sánh khoảng cách tới 1000",
+          "narrationVi": "Hai số chia hết cho 6 sát 1000 nhất là 996 và 1002. Từ 996 đến 1000 cách 4 đơn vị, còn từ 1000 đến 1002 chỉ cách đúng 2 đơn vị thôi! Vì 2 < 4 nên 1002 gần 1000 nhất!",
+          "subtitleVi": "Khoảng cách đến 1000: |1000 − 996| = 4; |1002 − 1000| = 2.",
+          "durationSec": 10,
+          "visual": {
+            "kind": "diagram",
+            "title": "So sánh khoảng cách trên tia số",
+            "diagram": {
+              "type": "number-line",
+              "min": 995,
+              "max": 1004,
+              "step": 1,
+              "marks": [
+                { "value": 996, "label": "996" },
+                { "value": 1000, "label": "1000" },
+                { "value": 1002, "label": "1002", "highlight": true }
+              ],
+              "jumps": [
+                { "from": 996, "to": 1000, "label": "cách 4", "color": "#dc2626" },
+                { "from": 1000, "to": 1002, "label": "cách 2 (gần hơn!)", "color": "#16a34a" }
+              ]
+            },
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q27-s3",
+          "titleVi": "Chốt đáp án 1002",
+          "narrationVi": "Đáp án cần điền là 1002 nhé con!",
+          "subtitleVi": "Số chia hết cho 6 gần 1000 nhất là 1002.",
+          "durationSec": 5,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết quả",
+            "lines": ["1002 = 6 × 167 (cách 1000 đúng 2 đơn vị)"],
+            "highlight": "Đáp án: 1002",
+            "badge": "1002",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "section": "part3",
+      "kind": "short-answer",
+      "problemType": "cryptarithm",
+      "promptEn": "Let TMC represent a 3-digit number where different letters represent different digits. If TMC × T × M = 2560, what is the value of TMC + T + M ?",
+      "promptVi": "Cho TMC là một số có 3 chữ số trong đó các chữ cái khác nhau biểu diễn các chữ số khác nhau. Nếu TMC × T × M = 2560, hỏi giá trị của TMC + T + M là bao nhiêu?",
+      "hintVi": "Số 2560 tận cùng bằng 0 nên chắc chắn chia hết cho 10 = 2 × 5! Hãy phân tích 2560 = 256 × 10 = 256 × 2 × 5 rồi kiểm tra ngay xem T, M, C khớp không nhé!",
+      "paperTipVi": "Viết 2560 = 256 × 10 = 256 × 2 × 5 ra giấy nháp, kiểm tra xem T=2, M=5, C=6 có tạo đúng số TMC = 256 không!",
+      "correctAnswer": "263",
+      "acceptedAnswers": ["263", "518"],
+      "glossaryTerms": ["digit", "without-repeating", "different-letters", "product", "value", "represent"],
+      "lessonSteps": [
+        {
+          "id": "q28-s1",
+          "titleVi": "Phân tích số 2560 thành tích",
+          "narrationVi": "Ta nhìn thấy 2560 có chữ số 0 ở cuối nên tách ngay thành 256 × 10! Tiếp tục tách số 10 thành 2 × 5, ta có 2560 = 256 × 2 × 5.",
+          "subtitleVi": "2560 = 256 × 10 = 256 × 2 × 5.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "equation",
+            "title": "Tách thừa số đẹp từ 2560",
+            "lines": [
+              "2560 = 256 × 10",
+              "2560 = 256 × 2 × 5"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q28-s2",
+          "titleVi": "Kiểm tra điều kiện chữ số T, M, C",
+          "narrationVi": "Thật tuyệt vời! Nhìn số 256: chữ số đầu là T = 2, chữ số giữa là M = 5, chữ số cuối là C = 6. Ba chữ số 2, 5, 6 hoàn toàn khác nhau và khớp y hệt phép nhân 256 × 2 × 5 = 2560!",
+          "subtitleVi": "T = 2, M = 5, C = 6 (khác nhau đôi một) ⇒ TMC = 256.",
+          "durationSec": 10,
+          "visual": {
+            "kind": "callout",
+            "title": "Kiểm tra thêm trường hợp mở rộng",
+            "lines": [
+              "• Nghiệm chuẩn lớp 3: 256 × 2 × 5 = 2560 (T=2, M=5, C=6) → 256 + 2 + 5 = 263.",
+              "• Ghi chú toán học: 512 × 5 × 1 = 2560 (T=5, M=1, C=2) → 512 + 5 + 1 = 518 cũng thỏa mãn (hệ thống chấp nhận cả 263 và 518)."
+            ],
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q28-s3",
+          "titleVi": "Tính tổng TMC + T + M",
+          "narrationVi": "Đừng quên câu hỏi cuối nhé: đề hỏi TMC + T + M, nên ta lấy 256 + 2 + 5 = 263! Điền 263 là chuẩn nhất (nếu ai tìm ra 512 + 5 + 1 = 518 hệ thống vẫn ghi nhận đúng).",
+          "subtitleVi": "256 + 2 + 5 = 263.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Tính giá trị cuối cùng",
+            "lines": ["TMC + T + M = 256 + 2 + 5 = 263"],
+            "highlight": "Đáp án: 263 (cũng chấp nhận 518)",
+            "badge": "263",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "section": "part3",
+      "kind": "short-answer",
+      "problemType": "combinatorics-logic",
+      "promptEn": "A game of putting marbles in a row of 10 small squares, there are two players. The rule of the game are the following:\n(i) The players alternate turns.\n(ii) Each player, when it is their turn, put at least one marble but not exceed 5 marbles into the squares. The players must put marbles started from the most left square continuously. The last player who put marble(s) is the loser.\nA winning strategy for this game is that player who puts marbles at first is always the winner. If there is a row of 30 squares in the game, how many marbles should the player in Turn 1 put in squares in order to guarantee a win?",
+      "promptVi": "Trò chơi đặt bi vào một hàng ô vuông nhỏ giữa 2 người chơi theo luật:\n(i) Hai người chơi lần lượt thay phiên nhau.\n(ii) Mỗi lượt đặt ít nhất 1 viên và nhiều nhất 5 viên bi liên tiếp từ trái sang phải. Người đặt viên bi cuối cùng là người THUA.\nNếu có một hàng gồm 30 ô vuông, ở Lượt 1 người đi trước cần đặt bao nhiêu viên bi để đảm bảo chắc chắn thắng?",
+      "hintVi": "Muốn đối thủ thua, ta phải ép đối thủ đặt vào ô số 30! Trước ô 30 là những 'ô bẫy' cách nhau 6 ô (vì 1 + 5 = 6): ô 29, ô 23, ô 17, ô 11, ô 5!",
+      "paperTipVi": "Viết dãy số từ 30 lùi về 1 trên giấy, khoanh tròn các mốc thắng (ô 29, rồi trừ dần 6: 23, 17, 11, 5) nhé!",
+      "diagram": {
+        "type": "grid",
+        "variant": "marble-row",
+        "rows": 1,
+        "cols": 10,
+        "rowExamples": [
+          {
+            "title": "Turn 1: Player A put 2 marbles",
+            "cells": ["A", "A", "", "", "", "", "", "", "", ""]
+          },
+          {
+            "title": "Turn 2: Player B put 3 marbles",
+            "cells": ["A", "A", "B", "B", "B", "", "", "", "", ""]
+          },
+          {
+            "title": "Turn 3: Player A put 2 marbles",
+            "cells": ["A", "A", "B", "B", "B", "A", "A", "", "", ""]
+          },
+          {
+            "title": "Turn 4: Player B put 2 marbles",
+            "cells": ["A", "A", "B", "B", "B", "A", "A", "B", "B", ""]
+          }
+        ],
+        "captionVi": "Ví dụ minh họa trên hàng 10 ô (Lượt 5 chỉ còn 1 ô cuối nên A phải đặt và A thua)"
+      },
+      "correctAnswer": "5",
+      "acceptedAnswers": ["5"],
+      "answerUnitVi": "viên bi",
+      "glossaryTerms": ["square", "marble", "row", "most-left", "rule", "alternate-turns", "at-least-not-exceed", "continuously", "winner-loser", "winning-strategy", "in-order-to"],
+      "lessonSteps": [
+        {
+          "id": "q29-s1",
+          "titleVi": "Suy luận ngược từ ô cuối cùng (ô 30)",
+          "narrationVi": "Người đặt viên bi cuối cùng vào ô số 30 sẽ THUA. Vậy để thắng, con phải là người đặt tới đúng ô số 29 — để lại đúng 1 ô trống số 30 cho đối thủ đặt và thua!",
+          "subtitleVi": "Mục tiêu cuối: chiếm được ô số 29 (chừa lại 1 ô 30 cho đối thủ).",
+          "durationSec": 9,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Bí quyết cặp số 6 (1 + 5)",
+            "lines": [
+              "Mỗi lượt đặt từ 1 đến 5 viên.",
+              "Nếu đối thủ đặt k viên, ta luôn đặt được (6 − k) viên để tổng 2 người luôn là 6!"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q29-s2",
+          "titleVi": "Tìm các mốc thắng bằng phép trừ 6",
+          "narrationVi": "Vì mỗi cặp 2 lượt ta luôn giữ tổng bằng 6, từ mốc 29 ta trừ lùi dần đi 6: 29 − 6 = 23; 23 − 6 = 17; 17 − 6 = 11; 11 − 6 = 5! Như vậy, ngay ở Lượt 1, người đi trước chỉ cần đặt đúng 5 viên bi!",
+          "subtitleVi": "Các mốc chắc thắng: 5 → 11 → 17 → 23 → 29.",
+          "durationSec": 11,
+          "visual": {
+            "kind": "diagram",
+            "title": "Các mốc thắng lùi từ 29",
+            "diagram": {
+              "type": "number-line",
+              "min": 0,
+              "max": 30,
+              "step": 5,
+              "marks": [
+                { "value": 5, "label": "5 (Lượt 1)", "highlight": true },
+                { "value": 11, "label": "11" },
+                { "value": 17, "label": "17" },
+                { "value": 23, "label": "23" },
+                { "value": 29, "label": "29 (Thắng!)", "highlight": true },
+                { "value": 30, "label": "30 (Thua)" }
+              ],
+              "jumps": [
+                { "from": 0, "to": 5, "label": "Đặt 5", "color": "#16a34a" },
+                { "from": 5, "to": 11, "label": "+6", "color": "#2563eb" },
+                { "from": 11, "to": 17, "label": "+6", "color": "#2563eb" },
+                { "from": 17, "to": 23, "label": "+6", "color": "#2563eb" },
+                { "from": 23, "to": 29, "label": "+6", "color": "#2563eb" }
+              ]
+            },
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q29-s3",
+          "titleVi": "Kiểm chứng nhanh & chốt đáp án",
+          "narrationVi": "Dù đối thủ đặt 1, 2, 3, 4 hay 5 viên ở các lượt sau, con cứ đặt bù đủ 6 viên thì chắc chắn con sẽ chạm tới các mốc 11, 17, 23 và cuối cùng là 29! Vậy Lượt 1 đặt 5 viên bi.",
+          "subtitleVi": "Lượt 1 đặt 5 viên bi.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết quả chiến thuật",
+            "lines": ["29 ÷ 6 = 4 dư 5 ⇒ Lượt 1 cần đặt 5 viên bi."],
+            "highlight": "Đáp án: 5",
+            "badge": "5",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "section": "bonus",
+      "kind": "short-answer",
+      "problemType": "combinatorics-logic",
+      "promptEn": "Mary and David play a game of guessing a row of 4 digits each of which can be any one of 0 to 9 and without repeating. Mary writes 4 digits on a piece of paper and David guesses the 4 digits. Each time David guesses the 4 digits, Mary will tell the number of right digits and right positions in the row of the 4 digits being guessed.\nFor example, Mary writes a row of 4 digits as 2561 and David guesses as 2018. That is “David guesses 2 right digits (2 and 1) and 1 right position (2 is in the first position)”.\nSuppose that David guesses 5 times a row of 4 digits written by Mary and Mary tells the number of right digits and right positions as in the following table.\nWhat is the row of 4 digits written by Mary?",
+      "promptVi": "Mary và David chơi trò đoán một dãy 4 chữ số khác nhau (từ 0 đến 9, không lặp lại). Sau mỗi lần David đoán, Mary sẽ báo số lượng chữ số đúng và số lượng đúng vị trí.\nGiả sử David đoán 5 lần và được Mary phản hồi như bảng sau. Hỏi dãy 4 chữ số Mary đã viết là số nào?",
+      "hintVi": "Bắt đầu từ lượt 5 (2061: 3 chữ số đúng và cả 3 đều đúng vị trí!) kết hợp với lượt 3 (0123: 3 chữ số đúng nhưng 0 vị trí đúng) để tìm ngay 3 chữ số đúng là 0, 1, 2!",
+      "paperTipVi": "Kẻ 4 ô trống _ _ _ _ ra giấy! Dùng lượt 5 (2061 → 3 đúng, 3 vị trí) và lượt 3 (0123 → 3 đúng, 0 vị trí) để chốt vị trí từng số nhé.",
+      "diagram": {
+        "type": "table",
+        "groupHeaders": [
+          { "label": "Time", "colSpan": 1 },
+          { "label": "David guesses", "colSpan": 1 },
+          { "label": "Mary tells", "colSpan": 2 }
+        ],
+        "headers": ["", "", "Number of right digits", "Number of right positions"],
+        "rows": [
+          [1, "2345", 1, 1],
+          [2, "6789", 1, 1],
+          [3, "0123", 3, 0],
+          [4, "1037", 2, 1],
+          [5, "2061", 3, 3]
+        ],
+        "highlightRows": [2, 4]
+      },
+      "correctAnswer": "2081",
+      "acceptedAnswers": ["2081"],
+      "glossaryTerms": ["digit", "without-repeating", "right-position", "table", "guess", "row", "suppose"],
+      "lessonSteps": [
+        {
+          "id": "q30-s1",
+          "titleVi": "Tìm 3 chữ số từ Lượt 5 (2061) và Lượt 3 (0123)",
+          "narrationVi": "Đây là câu Bonus +20 điểm nhưng sai bị trừ 7 điểm nên mình giải thật chắc chắn nhé! Nhìn Lượt 5: 2061 có tới 3 chữ số đúng và cả 3 đều đứng đúng vị trí. Nhìn Lượt 1: 2345 chỉ có 1 chữ số đúng. Nhìn Lượt 2: 6789 cũng chỉ có 1 chữ số đúng. Nhưng Lượt 3: 0123 có tận 3 chữ số đúng mà 0 vị trí đúng!",
+          "subtitleVi": "Xét giao giữa Lượt 5 (2,0,6,1) và Lượt 3 (0,1,2,3).",
+          "durationSec": 13,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Manh mối vàng từ Lượt 5 và Lượt 3",
+            "lines": [
+              "• Lượt 5 (2061): đúng 3 số, đúng cả 3 vị trí!",
+              "• Lượt 3 (0123): có 3 số thuộc đáp án, nhưng 0 số đúng chỗ.",
+              "• Lượt 1 (2345) chỉ có 1 số đúng → nếu 2 đã đúng ở Lượt 5 (đầu) thì 3 sai! Nếu 2 sai thì trong {0,1,3} phải đúng cả 3 (mâu thuẫn vì Lượt 1 chỉ cho tối đa 1 số trong {2,3,4,5})."
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q30-s2",
+          "titleVi": "Chốt ngay 3 vị trí: 2 0 _ 1",
+          "narrationVi": "Thử hai khả năng cho Lượt 5: nếu chữ số 6 sai (tức 2, 0, 1 đều đúng ở vị trí 1, 2, 4 thành 2 0 _ 1), thì ở Lượt 3 là 0123 sẽ có đúng 3 chữ số là 0, 1, 2 và cả 3 đều sai vị trí (0 vị trí đúng) — hoàn toàn khớp! Còn số 3 sai (vì Lượt 1 đã dùng số 2 rồi, nên 3, 4, 5 đều sai).",
+          "subtitleVi": "Ba vị trí chắc chắn là: 2 0 _ 1 (với chữ số 6, 3, 4, 5 bị loại).",
+          "durationSec": 13,
+          "visual": {
+            "kind": "equation",
+            "title": "Kiểm tra với Lượt 4 (1037)",
+            "lines": [
+              "Hiện có: 2 0 _ 1 (loại 3, 4, 5, 6)",
+              "Lượt 4 (1037): có 1 và 0 đúng (2 chữ số đúng),",
+              "chỉ có 0 ở vị trí thứ 2 đúng chỗ (1 vị trí đúng) → Khớp!",
+              "⇒ Chữ số 7 cũng BỊ LOẠI!"
+            ],
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q30-s3",
+          "titleVi": "Tìm chữ số cuối cùng từ Lượt 2 (6789)",
+          "narrationVi": "Bây giờ nhìn Lượt 2: 6789 có 1 chữ số đúng và 1 đúng vị trí. Chữ số 6 đã loại ở bước trước, chữ số 7 vừa loại ở Lượt 4. Chỉ còn vị trí thứ 3 (số 8) hoặc thứ 4 (số 9). Nhưng vị trí thứ 4 đã là số 1 rồi! Vậy vị trí thứ 3 chắc chắn phải là số 8!",
+          "subtitleVi": "Vị trí thứ 3 là số 8 ⇒ Dãy số là 2081.",
+          "durationSec": 11,
+          "visual": {
+            "kind": "equation",
+            "title": "Xác định ô thứ 3",
+            "lines": [
+              "Lượt 2: 6 7 8 9 (đúng 1 số và đúng 1 vị trí)",
+              "• Vị trí 1 (6): loại | Vị trí 2 (7): loại",
+              "• Vị trí 4 (9): đã là số 1 → loại",
+              "• Vị trí 3: phải là số 8!"
+            ],
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q30-s4",
+          "titleVi": "Kiểm tra lại cả 5 lượt với 2081",
+          "narrationVi": "Thử lại 2081 với cả 5 lượt: 2345 đúng số 2 (1/1); 6789 đúng số 8 (1/1); 0123 đúng 0,1,2 nhưng sai chỗ (3/0); 1037 đúng 1,0 và 0 đúng chỗ (2/1); 2061 đúng 2,0,1 và đúng chỗ (3/3). Chính xác 100%! Đáp án là 2081.",
+          "subtitleVi": "2081 thỏa mãn trọn vẹn cả 5 lượt đoán!",
+          "durationSec": 12,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Dãy 4 chữ số của Mary",
+            "lines": ["2 0 8 1 (bốn chữ số khác nhau, khớp 5/5 lượt kiểm tra)"],
+            "highlight": "Đáp án: 2081",
+            "badge": "2081",
+            "tone": "success"
+          }
+        }
+      ]
+    }
+  ]
+}

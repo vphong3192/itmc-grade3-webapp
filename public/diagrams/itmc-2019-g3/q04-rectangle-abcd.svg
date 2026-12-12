@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="190" viewBox="0 0 320 190" role="img" aria-label="Rectangle ABCD divided into square AEFD and rectangle BCFE">
+  <rect width="320" height="190" fill="#ffffff" />
+  <!-- Square AEFD (left) and Rectangle BCFE (right) -->
+  <rect x="46" y="42" width="115" height="115" fill="#f8fafc" stroke="#0f172a" stroke-width="3" />
+  <rect x="161" y="42" width="92" height="115" fill="#ffffff" stroke="#0f172a" stroke-width="3" />
+
+  <!-- Vertex labels -->
+  <text x="34" y="34" font-family="Georgia, serif" font-style="italic" font-size="22" font-weight="700" fill="#0f172a">D</text>
+  <text x="154" y="34" font-family="Georgia, serif" font-style="italic" font-size="22" font-weight="700" fill="#0f172a">F</text>
+  <text x="258" y="34" font-family="Georgia, serif" font-style="italic" font-size="22" font-weight="700" fill="#0f172a">C</text>
+
+  <text x="34" y="176" font-family="Georgia, serif" font-style="italic" font-size="22" font-weight="700" fill="#0f172a">A</text>
+  <text x="154" y="176" font-family="Georgia, serif" font-style="italic" font-size="22" font-weight="700" fill="#0f172a">E</text>
+  <text x="258" y="176" font-family="Georgia, serif" font-style="italic" font-size="22" font-weight="700" fill="#0f172a">B</text>
+
+  <!-- Dimension numbers -->
+  <text x="103" y="178" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="700" fill="#0f172a">5</text>
+  <text x="207" y="178" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="700" fill="#0f172a">4</text>
+</svg>

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-ssr/
+.env
+.env.local
+.env.*.local
+*.local
+.vite/
+.cache/
+coverage/
+.DS_Store
+Thumbs.db

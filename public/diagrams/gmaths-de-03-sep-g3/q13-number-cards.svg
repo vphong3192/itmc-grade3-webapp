@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 96" width="500" height="96" role="img" aria-label="Five number cards: 377, 469, 357, 250, 281">
+  <rect width="500" height="96" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <g font-family="system-ui, sans-serif" font-size="20" font-weight="800" text-anchor="middle" dominant-baseline="central">
+    <rect x="20" y="22" width="76" height="52" rx="10" fill="#fb923c" stroke="#c2410c" stroke-width="2"/>
+    <text x="58" y="48" fill="#ffffff">377</text>
+
+    <rect x="116" y="22" width="76" height="52" rx="10" fill="#4ade80" stroke="#15803d" stroke-width="2"/>
+    <text x="154" y="48" fill="#0f172a">469</text>
+
+    <rect x="212" y="22" width="76" height="52" rx="10" fill="#38bdf8" stroke="#0369a1" stroke-width="2"/>
+    <text x="250" y="48" fill="#ffffff">357</text>
+
+    <rect x="308" y="22" width="76" height="52" rx="10" fill="#f87171" stroke="#b91c1c" stroke-width="2"/>
+    <text x="346" y="48" fill="#ffffff">250</text>
+
+    <rect x="404" y="22" width="76" height="52" rx="10" fill="#a855f7" stroke="#6b21a8" stroke-width="2"/>
+    <text x="442" y="48" fill="#ffffff">281</text>
+  </g>
+</svg>

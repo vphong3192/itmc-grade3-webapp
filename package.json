@@ -1,0 +1,31 @@
+{
+  "name": "itmc-grade3-webapp",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "validate:exams": "node scripts/validate-exam.mjs",
+    "verify:math": "node scripts/verify-itmc-2019-g3.mjs",
+    "audition:voices": "node scripts/audition-voices.mjs",
+    "generate:audio": "node scripts/generate-audio.mjs --exam=itmc-2019-g3",
+    "generate:audio:all": "node scripts/generate-audio.mjs --all"
+  },
+  "dependencies": {
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.9",
+    "@types/node": "^22.13.5",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.9",
+    "typescript": "~5.7.3",
+    "vite": "^6.2.0"
+  }
+}

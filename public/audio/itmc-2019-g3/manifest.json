@@ -1,0 +1,508 @@
+{
+  "examId": "itmc-2019-g3",
+  "voiceId": "vi-VN-HoaiMyNeural",
+  "voiceName": "Cô Hoài My - Hà Nội",
+  "modelId": "edge-tts",
+  "languageCode": "vi",
+  "generatedAt": "2026-12-05T11:25:42.379Z",
+  "steps": {
+    "q01-s1": {
+      "url": "/audio/itmc-2019-g3/q01-s1.mp3",
+      "durationSec": 11.5,
+      "hash": "ddaa91ce1f1f295b",
+      "fileSizeKb": 68
+    },
+    "q01-s2": {
+      "url": "/audio/itmc-2019-g3/q01-s2.mp3",
+      "durationSec": 15.2,
+      "hash": "075001f014a0f851",
+      "fileSizeKb": 89
+    },
+    "q01-s3": {
+      "url": "/audio/itmc-2019-g3/q01-s3.mp3",
+      "durationSec": 16.3,
+      "hash": "752bce6123c94048",
+      "fileSizeKb": 96
+    },
+    "q02-s1": {
+      "url": "/audio/itmc-2019-g3/q02-s1.mp3",
+      "durationSec": 10.2,
+      "hash": "ee19ee4e64bf76d1",
+      "fileSizeKb": 60
+    },
+    "q02-s2": {
+      "url": "/audio/itmc-2019-g3/q02-s2.mp3",
+      "durationSec": 10.1,
+      "hash": "6d305b3b1340155b",
+      "fileSizeKb": 59
+    },
+    "q02-s3": {
+      "url": "/audio/itmc-2019-g3/q02-s3.mp3",
+      "durationSec": 22.5,
+      "hash": "894aa6aac56dc6da",
+      "fileSizeKb": 132
+    },
+    "q03-s1": {
+      "url": "/audio/itmc-2019-g3/q03-s1.mp3",
+      "durationSec": 10.6,
+      "hash": "9783824553eae40d",
+      "fileSizeKb": 62
+    },
+    "q03-s2": {
+      "url": "/audio/itmc-2019-g3/q03-s2.mp3",
+      "durationSec": 13.1,
+      "hash": "0145f0ceb4bfd8a6",
+      "fileSizeKb": 77
+    },
+    "q03-s3": {
+      "url": "/audio/itmc-2019-g3/q03-s3.mp3",
+      "durationSec": 24.5,
+      "hash": "7c09f62c530cc3af",
+      "fileSizeKb": 144
+    },
+    "q04-s1": {
+      "url": "/audio/itmc-2019-g3/q04-s1.mp3",
+      "durationSec": 11.2,
+      "hash": "ad1b6beec8badce8",
+      "fileSizeKb": 66
+    },
+    "q04-s2": {
+      "url": "/audio/itmc-2019-g3/q04-s2.mp3",
+      "durationSec": 10.3,
+      "hash": "3b99040e998e783c",
+      "fileSizeKb": 61
+    },
+    "q04-s3": {
+      "url": "/audio/itmc-2019-g3/q04-s3.mp3",
+      "durationSec": 12.9,
+      "hash": "ae782f55faf3db35",
+      "fileSizeKb": 76
+    },
+    "q05-s1": {
+      "url": "/audio/itmc-2019-g3/q05-s1.mp3",
+      "durationSec": 9.1,
+      "hash": "06e4254ad840ad21",
+      "fileSizeKb": 54
+    },
+    "q05-s2": {
+      "url": "/audio/itmc-2019-g3/q05-s2.mp3",
+      "durationSec": 21.5,
+      "hash": "500e22f4b98922a6",
+      "fileSizeKb": 126
+    },
+    "q05-s3": {
+      "url": "/audio/itmc-2019-g3/q05-s3.mp3",
+      "durationSec": 9,
+      "hash": "3d9e5d3ac3fe1452",
+      "fileSizeKb": 53
+    },
+    "q06-s1": {
+      "url": "/audio/itmc-2019-g3/q06-s1.mp3",
+      "durationSec": 10.7,
+      "hash": "3d480868d517d68f",
+      "fileSizeKb": 63
+    },
+    "q06-s2": {
+      "url": "/audio/itmc-2019-g3/q06-s2.mp3",
+      "durationSec": 26.7,
+      "hash": "0620ad597c30c14a",
+      "fileSizeKb": 157
+    },
+    "q06-s3": {
+      "url": "/audio/itmc-2019-g3/q06-s3.mp3",
+      "durationSec": 29.1,
+      "hash": "89387776bd7c558d",
+      "fileSizeKb": 170
+    },
+    "q07-s1": {
+      "url": "/audio/itmc-2019-g3/q07-s1.mp3",
+      "durationSec": 11.5,
+      "hash": "3ad404af0808b463",
+      "fileSizeKb": 67
+    },
+    "q07-s2": {
+      "url": "/audio/itmc-2019-g3/q07-s2.mp3",
+      "durationSec": 8.7,
+      "hash": "45d22252169959e4",
+      "fileSizeKb": 51
+    },
+    "q07-s3": {
+      "url": "/audio/itmc-2019-g3/q07-s3.mp3",
+      "durationSec": 14.2,
+      "hash": "874ef38ff0d30528",
+      "fileSizeKb": 83
+    },
+    "q08-s1": {
+      "url": "/audio/itmc-2019-g3/q08-s1.mp3",
+      "durationSec": 7.6,
+      "hash": "f3e657531c79c8cd",
+      "fileSizeKb": 45
+    },
+    "q08-s2": {
+      "url": "/audio/itmc-2019-g3/q08-s2.mp3",
+      "durationSec": 12,
+      "hash": "4ee0130568bf9587",
+      "fileSizeKb": 70
+    },
+    "q08-s3": {
+      "url": "/audio/itmc-2019-g3/q08-s3.mp3",
+      "durationSec": 6.1,
+      "hash": "2f0499c46c02d132",
+      "fileSizeKb": 36
+    },
+    "q09-s1": {
+      "url": "/audio/itmc-2019-g3/q09-s1.mp3",
+      "durationSec": 13.8,
+      "hash": "d36a97a3b1958d3c",
+      "fileSizeKb": 81
+    },
+    "q09-s2": {
+      "url": "/audio/itmc-2019-g3/q09-s2.mp3",
+      "durationSec": 18.8,
+      "hash": "fa11656e7090f9b5",
+      "fileSizeKb": 110
+    },
+    "q09-s3": {
+      "url": "/audio/itmc-2019-g3/q09-s3.mp3",
+      "durationSec": 6.6,
+      "hash": "eb05a0273cbb6411",
+      "fileSizeKb": 39
+    },
+    "q10-s1": {
+      "url": "/audio/itmc-2019-g3/q10-s1.mp3",
+      "durationSec": 8.6,
+      "hash": "4afe12c574f931cd",
+      "fileSizeKb": 51
+    },
+    "q10-s2": {
+      "url": "/audio/itmc-2019-g3/q10-s2.mp3",
+      "durationSec": 24.6,
+      "hash": "534aee8e9bdcfb03",
+      "fileSizeKb": 144
+    },
+    "q11-s1": {
+      "url": "/audio/itmc-2019-g3/q11-s1.mp3",
+      "durationSec": 9.3,
+      "hash": "72599f82b678c820",
+      "fileSizeKb": 54
+    },
+    "q11-s2": {
+      "url": "/audio/itmc-2019-g3/q11-s2.mp3",
+      "durationSec": 12.5,
+      "hash": "5e5f90cd6e533c91",
+      "fileSizeKb": 73
+    },
+    "q11-s3": {
+      "url": "/audio/itmc-2019-g3/q11-s3.mp3",
+      "durationSec": 13.4,
+      "hash": "e8e3cd033f3db62d",
+      "fileSizeKb": 79
+    },
+    "q12-s1": {
+      "url": "/audio/itmc-2019-g3/q12-s1.mp3",
+      "durationSec": 10.5,
+      "hash": "982e2b271b53f9bd",
+      "fileSizeKb": 62
+    },
+    "q12-s2": {
+      "url": "/audio/itmc-2019-g3/q12-s2.mp3",
+      "durationSec": 13.3,
+      "hash": "c564597c68ba9bcd",
+      "fileSizeKb": 78
+    },
+    "q13-s1": {
+      "url": "/audio/itmc-2019-g3/q13-s1.mp3",
+      "durationSec": 15,
+      "hash": "177cc3a9f6a17b7d",
+      "fileSizeKb": 88
+    },
+    "q13-s2": {
+      "url": "/audio/itmc-2019-g3/q13-s2.mp3",
+      "durationSec": 10.6,
+      "hash": "afd27c263f56b202",
+      "fileSizeKb": 62
+    },
+    "q13-s3": {
+      "url": "/audio/itmc-2019-g3/q13-s3.mp3",
+      "durationSec": 12.5,
+      "hash": "7fb97dae2847c2d5",
+      "fileSizeKb": 73
+    },
+    "q14-s1": {
+      "url": "/audio/itmc-2019-g3/q14-s1.mp3",
+      "durationSec": 16.3,
+      "hash": "081719f87d53140c",
+      "fileSizeKb": 95
+    },
+    "q14-s2": {
+      "url": "/audio/itmc-2019-g3/q14-s2.mp3",
+      "durationSec": 15.8,
+      "hash": "64b440837f345044",
+      "fileSizeKb": 93
+    },
+    "q14-s3": {
+      "url": "/audio/itmc-2019-g3/q14-s3.mp3",
+      "durationSec": 21.7,
+      "hash": "dee7ceace30448a3",
+      "fileSizeKb": 127
+    },
+    "q15-s1": {
+      "url": "/audio/itmc-2019-g3/q15-s1.mp3",
+      "durationSec": 10.8,
+      "hash": "bd7e9145c3a62715",
+      "fileSizeKb": 63
+    },
+    "q15-s2": {
+      "url": "/audio/itmc-2019-g3/q15-s2.mp3",
+      "durationSec": 15.2,
+      "hash": "29d0e18e795438d4",
+      "fileSizeKb": 89
+    },
+    "q16-s1": {
+      "url": "/audio/itmc-2019-g3/q16-s1.mp3",
+      "durationSec": 15.8,
+      "hash": "5bbca692bac0e938",
+      "fileSizeKb": 93
+    },
+    "q16-s2": {
+      "url": "/audio/itmc-2019-g3/q16-s2.mp3",
+      "durationSec": 12.6,
+      "hash": "cfcbdb4ebce591d8",
+      "fileSizeKb": 74
+    },
+    "q16-s3": {
+      "url": "/audio/itmc-2019-g3/q16-s3.mp3",
+      "durationSec": 7.5,
+      "hash": "1e7f2f118bfe3cbf",
+      "fileSizeKb": 44
+    },
+    "q17-s1": {
+      "url": "/audio/itmc-2019-g3/q17-s1.mp3",
+      "durationSec": 11.6,
+      "hash": "c494f3d06ae613ce",
+      "fileSizeKb": 68
+    },
+    "q17-s2": {
+      "url": "/audio/itmc-2019-g3/q17-s2.mp3",
+      "durationSec": 18.4,
+      "hash": "6e172f5294b91e0a",
+      "fileSizeKb": 108
+    },
+    "q17-s3": {
+      "url": "/audio/itmc-2019-g3/q17-s3.mp3",
+      "durationSec": 12.8,
+      "hash": "ef6d1b55878c99ba",
+      "fileSizeKb": 75
+    },
+    "q18-s1": {
+      "url": "/audio/itmc-2019-g3/q18-s1.mp3",
+      "durationSec": 16.5,
+      "hash": "9b6b79e3880fea8b",
+      "fileSizeKb": 96
+    },
+    "q18-s2": {
+      "url": "/audio/itmc-2019-g3/q18-s2.mp3",
+      "durationSec": 14.6,
+      "hash": "c5ef14541ac7dc42",
+      "fileSizeKb": 86
+    },
+    "q18-s3": {
+      "url": "/audio/itmc-2019-g3/q18-s3.mp3",
+      "durationSec": 7.7,
+      "hash": "27bfac925f956dbb",
+      "fileSizeKb": 45
+    },
+    "q19-s1": {
+      "url": "/audio/itmc-2019-g3/q19-s1.mp3",
+      "durationSec": 15.7,
+      "hash": "710d85cc47b0c704",
+      "fileSizeKb": 92
+    },
+    "q19-s2": {
+      "url": "/audio/itmc-2019-g3/q19-s2.mp3",
+      "durationSec": 9.5,
+      "hash": "127eb8252558f196",
+      "fileSizeKb": 56
+    },
+    "q19-s3": {
+      "url": "/audio/itmc-2019-g3/q19-s3.mp3",
+      "durationSec": 12.1,
+      "hash": "2c9f3f625e021241",
+      "fileSizeKb": 71
+    },
+    "q20-s1": {
+      "url": "/audio/itmc-2019-g3/q20-s1.mp3",
+      "durationSec": 17.2,
+      "hash": "81bae17b263b238f",
+      "fileSizeKb": 101
+    },
+    "q20-s2": {
+      "url": "/audio/itmc-2019-g3/q20-s2.mp3",
+      "durationSec": 14.4,
+      "hash": "383ff555a7cf174e",
+      "fileSizeKb": 84
+    },
+    "q21-s1": {
+      "url": "/audio/itmc-2019-g3/q21-s1.mp3",
+      "durationSec": 15.1,
+      "hash": "6334ed648b8fab8b",
+      "fileSizeKb": 89
+    },
+    "q21-s2": {
+      "url": "/audio/itmc-2019-g3/q21-s2.mp3",
+      "durationSec": 7.1,
+      "hash": "0264ad07ce3253c8",
+      "fileSizeKb": 41
+    },
+    "q21-s3": {
+      "url": "/audio/itmc-2019-g3/q21-s3.mp3",
+      "durationSec": 14.3,
+      "hash": "781338beca30e64c",
+      "fileSizeKb": 84
+    },
+    "q22-s1": {
+      "url": "/audio/itmc-2019-g3/q22-s1.mp3",
+      "durationSec": 17.5,
+      "hash": "fe647a5b580c1898",
+      "fileSizeKb": 102
+    },
+    "q22-s2": {
+      "url": "/audio/itmc-2019-g3/q22-s2.mp3",
+      "durationSec": 9.5,
+      "hash": "df1cd45d61a43626",
+      "fileSizeKb": 56
+    },
+    "q23-s1": {
+      "url": "/audio/itmc-2019-g3/q23-s1.mp3",
+      "durationSec": 9.8,
+      "hash": "f5f8e9b0d930f1c8",
+      "fileSizeKb": 57
+    },
+    "q23-s2": {
+      "url": "/audio/itmc-2019-g3/q23-s2.mp3",
+      "durationSec": 14,
+      "hash": "f0d76e72ee763eae",
+      "fileSizeKb": 82
+    },
+    "q24-s1": {
+      "url": "/audio/itmc-2019-g3/q24-s1.mp3",
+      "durationSec": 12.9,
+      "hash": "c5eb5c26ff0d7737",
+      "fileSizeKb": 76
+    },
+    "q24-s2": {
+      "url": "/audio/itmc-2019-g3/q24-s2.mp3",
+      "durationSec": 14.8,
+      "hash": "ee24cacf7e45e21b",
+      "fileSizeKb": 86
+    },
+    "q25-s1": {
+      "url": "/audio/itmc-2019-g3/q25-s1.mp3",
+      "durationSec": 20.1,
+      "hash": "24a9a6872309ca46",
+      "fileSizeKb": 118
+    },
+    "q25-s2": {
+      "url": "/audio/itmc-2019-g3/q25-s2.mp3",
+      "durationSec": 17,
+      "hash": "8a1e4875598c6a8d",
+      "fileSizeKb": 100
+    },
+    "q26-s1": {
+      "url": "/audio/itmc-2019-g3/q26-s1.mp3",
+      "durationSec": 22.3,
+      "hash": "62ecb2eac9514d77",
+      "fileSizeKb": 130
+    },
+    "q26-s2": {
+      "url": "/audio/itmc-2019-g3/q26-s2.mp3",
+      "durationSec": 21,
+      "hash": "0616480c445fa9db",
+      "fileSizeKb": 123
+    },
+    "q26-s3": {
+      "url": "/audio/itmc-2019-g3/q26-s3.mp3",
+      "durationSec": 10.1,
+      "hash": "35c84baf9cbab513",
+      "fileSizeKb": 59
+    },
+    "q27-s1": {
+      "url": "/audio/itmc-2019-g3/q27-s1.mp3",
+      "durationSec": 12.2,
+      "hash": "267b802200f0f7ff",
+      "fileSizeKb": 71
+    },
+    "q27-s2": {
+      "url": "/audio/itmc-2019-g3/q27-s2.mp3",
+      "durationSec": 17.4,
+      "hash": "0dc4355ed56eb082",
+      "fileSizeKb": 102
+    },
+    "q27-s3": {
+      "url": "/audio/itmc-2019-g3/q27-s3.mp3",
+      "durationSec": 3.9,
+      "hash": "ace3413ddd85d73f",
+      "fileSizeKb": 23
+    },
+    "q28-s1": {
+      "url": "/audio/itmc-2019-g3/q28-s1.mp3",
+      "durationSec": 12.8,
+      "hash": "a58f300c77f1e405",
+      "fileSizeKb": 75
+    },
+    "q28-s2": {
+      "url": "/audio/itmc-2019-g3/q28-s2.mp3",
+      "durationSec": 17.9,
+      "hash": "d6fb9d339368207c",
+      "fileSizeKb": 105
+    },
+    "q28-s3": {
+      "url": "/audio/itmc-2019-g3/q28-s3.mp3",
+      "durationSec": 16.4,
+      "hash": "1d00c2c2378ace5d",
+      "fileSizeKb": 96
+    },
+    "q29-s1": {
+      "url": "/audio/itmc-2019-g3/q29-s1.mp3",
+      "durationSec": 11.5,
+      "hash": "ab046b6778e827a2",
+      "fileSizeKb": 67
+    },
+    "q29-s2": {
+      "url": "/audio/itmc-2019-g3/q29-s2.mp3",
+      "durationSec": 17.4,
+      "hash": "ee700412d1fdd845",
+      "fileSizeKb": 102
+    },
+    "q29-s3": {
+      "url": "/audio/itmc-2019-g3/q29-s3.mp3",
+      "durationSec": 14.5,
+      "hash": "63a471938d459f34",
+      "fileSizeKb": 85
+    },
+    "q30-s1": {
+      "url": "/audio/itmc-2019-g3/q30-s1.mp3",
+      "durationSec": 26.3,
+      "hash": "d604c01a7636b2f6",
+      "fileSizeKb": 154
+    },
+    "q30-s2": {
+      "url": "/audio/itmc-2019-g3/q30-s2.mp3",
+      "durationSec": 23.4,
+      "hash": "6495616df5de47ca",
+      "fileSizeKb": 137
+    },
+    "q30-s3": {
+      "url": "/audio/itmc-2019-g3/q30-s3.mp3",
+      "durationSec": 22.3,
+      "hash": "f7c066636c28a052",
+      "fileSizeKb": 131
+    },
+    "q30-s4": {
+      "url": "/audio/itmc-2019-g3/q30-s4.mp3",
+      "durationSec": 26.5,
+      "hash": "1d424e4203f918a5",
+      "fileSizeKb": 156
+    }
+  }
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="110" viewBox="0 0 460 110" role="img" aria-label="Three quadrilaterals: square, rectangle, kite">
+  <rect width="460" height="110" fill="#ffffff" />
+
+  <!-- Square -->
+  <rect x="20" y="18" width="76" height="76" fill="#ffffff" stroke="#0f172a" stroke-width="3" />
+  <text x="58" y="61" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#0f172a">square</text>
+
+  <!-- Rectangle -->
+  <rect x="118" y="26" width="114" height="60" fill="#ffffff" stroke="#0f172a" stroke-width="3" />
+  <text x="175" y="61" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#0f172a">rectangle</text>
+
+  <!-- Kite -->
+  <polygon points="252,56 296,18 440,56 296,94" fill="#ffffff" stroke="#0f172a" stroke-width="3" stroke-linejoin="round" />
+  <text x="312" y="61" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#0f172a">kite</text>
+</svg>

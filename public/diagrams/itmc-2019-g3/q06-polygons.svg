@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="205" viewBox="0 0 440 205" role="img" aria-label="Ten geometric shapes: polygons and one circle">
+  <rect width="440" height="205" fill="#ffffff" />
+
+  <!-- Top Row -->
+  <!-- 1. Square (4 sides - even) -->
+  <rect x="24" y="22" width="60" height="60" fill="#ffffff" stroke="#0f172a" stroke-width="3" stroke-linejoin="round" />
+
+  <!-- 2. Triangle (3 sides - odd) -->
+  <polygon points="126,22 104,62 142,82" fill="#ffffff" stroke="#0f172a" stroke-width="3" stroke-linejoin="round" />
+
+  <!-- 3. 4-sided house-like quadrilateral (4 sides - even) -->
+  <polygon points="164,42 184,22 224,82 164,82" fill="#ffffff" stroke="#0f172a" stroke-width="3" stroke-linejoin="round" />
+
+  <!-- 4. Circle (not a polygon) -->
+  <circle cx="264" cy="52" r="24" fill="#ffffff" stroke="#0f172a" stroke-width="3" />
+
+  <!-- 5. Tilted quadrilateral (4 sides - even) -->
+  <polygon points="330,22 372,42 372,82 308,64" fill="#ffffff" stroke="#0f172a" stroke-width="3" stroke-linejoin="round" />
+
+  <!-- Bottom Row -->
+  <!-- 6. Tall thin rectangle (4 sides - even) -->
+  <rect x="24" y="102" width="22" height="80" fill="#ffffff" stroke="#0f172a" stroke-width="3" stroke-linejoin="round" />
+
+  <!-- 7. Concave boomerang pentagon (5 sides - odd) -->
+  <polygon points="86,102 64,144 86,184 126,158 86,142" fill="#ffffff" stroke="#0f172a" stroke-width="3" stroke-linejoin="round" />
+
+  <!-- 8. Right-pointing chevron hexagon (6 sides - even) -->
+  <polygon points="146,102 168,102 206,142 184,182 146,182 166,142" fill="#ffffff" stroke="#0f172a" stroke-width="3" stroke-linejoin="round" />
+
+  <!-- 9. Thin obtuse triangle (3 sides - odd) -->
+  <polygon points="224,142 288,162 266,182" fill="#ffffff" stroke="#0f172a" stroke-width="3" stroke-linejoin="round" />
+
+  <!-- 10. Concave hook/boot pentagon (5 sides - odd) -->
+  <polygon points="326,102 284,122 306,142 306,182 346,182" fill="#ffffff" stroke="#0f172a" stroke-width="3" stroke-linejoin="round" />
+</svg>

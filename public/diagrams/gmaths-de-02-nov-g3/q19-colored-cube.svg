@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 190" width="460" height="190" role="img" aria-label="Two views of a six-colored cube">
+  <rect width="460" height="190" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Cube 1: Top=Green, Front=White, Right=Yellow -->
+  <g transform="translate(65, 36)">
+    <!-- Top face -->
+    <polygon points="0,30 32,0 122,0 90,30" fill="#bbf7d0" stroke="#1e293b" stroke-width="2"/>
+    <!-- Front face -->
+    <rect x="0" y="30" width="90" height="90" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+    <!-- Right face -->
+    <polygon points="90,30 122,0 122,90 90,120" fill="#fef08a" stroke="#1e293b" stroke-width="2"/>
+    <g font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#0f172a" text-anchor="middle">
+      <text x="61" y="20">Green</text>
+      <text x="45" y="80">White</text>
+      <text x="106" y="64" font-size="12">Yellow</text>
+    </g>
+    <text x="61" y="142" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#64748b">Góc nhìn 1</text>
+  </g>
+
+  <!-- Cube 2: Top=White, Front=Red, Right=Blue -->
+  <g transform="translate(270, 36)">
+    <!-- Top face -->
+    <polygon points="0,30 32,0 122,0 90,30" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+    <!-- Front face -->
+    <rect x="0" y="30" width="90" height="90" fill="#fecaca" stroke="#1e293b" stroke-width="2"/>
+    <!-- Right face -->
+    <polygon points="90,30 122,0 122,90 90,120" fill="#bfdbfe" stroke="#1e293b" stroke-width="2"/>
+    <g font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#0f172a" text-anchor="middle">
+      <text x="61" y="20">White</text>
+      <text x="45" y="80">Red</text>
+      <text x="106" y="64" font-size="13">Blue</text>
+    </g>
+    <text x="61" y="142" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#64748b">Góc nhìn 2</text>
+  </g>
+</svg>

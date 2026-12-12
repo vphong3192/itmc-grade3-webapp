@@ -1,0 +1,1219 @@
+{
+  "id": "gmaths-de-02-nov-g3",
+  "titleEn": "Set 2 – GMaths Advanced Practice (November, Grade 3)",
+  "titleVi": "Đề 2 – Toán nâng cao Lớp 3 (GMaths November)",
+  "subtitleEn": "Mathematics – Grade 3 • Advanced Practice Worksheet (20 Questions)",
+  "subtitleVi": "Phiếu luyện nâng cao 20 câu gồm Biểu đồ cột, Biểu đồ tròn, Phép chia có dư, Quy luật hình thoi và Tư duy ngược",
+  "grade": 3,
+  "year": 2026,
+  "sourceType": "worksheet",
+  "difficulty": "challenge",
+  "verified": true,
+  "durationMinutes": 60,
+  "maxScore": 100,
+  "sections": [
+    {
+      "id": "part1",
+      "titleEn": "Part I: Charts & Data Reading (Questions 1 – 10)",
+      "titleVi": "Phần I: Đọc Biểu đồ cột & Biểu đồ tròn (Câu 1 – 10)",
+      "questionRange": [1, 10],
+      "scoring": { "correct": 5, "blank": 0, "incorrect": 0 },
+      "instructionsEn": "Questions 1 – 10: Each correct answer is worth 5 points.",
+      "instructionsVi": "Câu 1 – 10: Mỗi câu trả lời đúng được +5 điểm, sai hoặc bỏ trống 0 điểm."
+    },
+    {
+      "id": "part2",
+      "titleEn": "Part II: Logic & Problem Solving (Questions 11 – 20)",
+      "titleVi": "Phần II: Thử thách Tư duy & Toán nâng cao (Câu 11 – 20)",
+      "questionRange": [11, 20],
+      "scoring": { "correct": 5, "blank": 0, "incorrect": 0 },
+      "instructionsEn": "Questions 11 – 20: Each correct answer is worth 5 points.",
+      "instructionsVi": "Câu 11 – 20: Mỗi câu trả lời đúng được +5 điểm, sai hoặc bỏ trống 0 điểm."
+    }
+  ],
+  "sharedContexts": [
+    {
+      "id": "nov-notebooks-bar",
+      "titleEn": "Questions 1–5: Notebooks Bar Graph",
+      "titleVi": "Câu 1–5: Biểu đồ số quyển vở của 5 bạn",
+      "bodyEn": "This bar graph shows the number of notebooks that five students have. Use the data in the bar graph to answer Questions 1–5.",
+      "bodyVi": "Biểu đồ cột dưới đây cho biết số quyển vở của năm bạn: Jack, Melanie, Sarah, Kareem và Fiona. Con hãy dựa vào biểu đồ để trả lời các câu 1–5.",
+      "questionNumbers": [1, 2, 3, 4, 5]
+    },
+    {
+      "id": "nov-camping-pie",
+      "titleEn": "Questions 6–10: Richard's Camping Store Pie Graph",
+      "titleVi": "Câu 6–10: Biểu đồ tròn cửa hàng cắm trại của Richard",
+      "bodyEn": "Richard's camping store is the best for camping gear supplies. They made a pie graph on the sale of certain items during July. Use the graph to answer Questions 6–10.",
+      "bodyVi": "Cửa hàng đồ cắm trại của Richard lập biểu đồ tròn thống kê số lượng các mặt hàng bán ra trong tháng 7 (Đèn pin Torch, Túi Bag, Ống nhòm Binocular, Lều Tent). Con hãy dựa vào biểu đồ để trả lời các câu 6–10.",
+      "questionNumbers": [6, 7, 8, 9, 10]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "section": "part1",
+      "kind": "short-answer",
+      "problemType": "charts-probability",
+      "sharedContextId": "nov-notebooks-bar",
+      "promptEn": "Who has one-fifth of the total notebooks?",
+      "promptVi": "Bạn nào có số quyển vở bằng một phần năm (1/5) tổng số vở của cả 5 bạn?",
+      "hintVi": "Con đọc số vở của từng bạn trên biểu đồ (Jack: 20, Melanie: 35, Sarah: 15, Kareem: 30, Fiona: 25), tính tổng rồi chia cho 5 nhé!",
+      "paperTipVi": "Ghi nhanh số vở của 5 bạn ra giấy nháp, cộng tổng lại rồi chia 5 để tìm xem ứng với bạn nào!",
+      "correctAnswer": "Fiona",
+      "acceptedAnswers": ["Fiona", "fiona"],
+      "inputType": "text",
+      "answerPlaceholder": "Nhập tên bạn (VD: Fiona)",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/gmaths-de-02-nov-g3/q01-05-notebooks-bar-graph.svg",
+        "altEn": "Bar graph of notebooks: Jack 20, Melanie 35, Sarah 15, Kareem 30, Fiona 25",
+        "altVi": "Biểu đồ cột số quyển vở của 5 bạn",
+        "width": 560,
+        "height": 320,
+        "captionVi": "Biểu đồ số quyển vở của Jack, Melanie, Sarah, Kareem và Fiona"
+      },
+      "glossaryTerms": ["total", "division"],
+      "lessonSteps": [
+        {
+          "id": "q01-s1",
+          "titleVi": "Đọc số liệu từ biểu đồ",
+          "narrationVi": "Quan sát biểu đồ cột, ta thấy: Jack có 20 quyển, Melanie có 35 quyển, Sarah có 15 quyển, Kareem có 30 quyển và Fiona có 25 quyển.",
+          "subtitleVi": "Jack: 20, Melanie: 35, Sarah: 15, Kareem: 30, Fiona: 25.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Số vở của 5 bạn",
+            "lines": [
+              "Jack = 20 • Melanie = 35 • Sarah = 15",
+              "Kareem = 30 • Fiona = 25"
+            ],
+            "highlight": "Cộng tất cả để tìm tổng số vở",
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q01-s2",
+          "titleVi": "Tính 1/5 tổng số vở",
+          "narrationVi": "Tổng số vở là 20 cộng 35 cộng 15 cộng 30 cộng 25 bằng 125 quyển. Một phần năm của 125 là 125 chia 5 bằng 25 quyển.",
+          "subtitleVi": "Tổng = 125; 125 ÷ 5 = 25 (quyển).",
+          "durationSec": 8,
+          "visual": {
+            "kind": "equation",
+            "title": "Tính tổng và chia 5",
+            "lines": [
+              "Tổng = 20 + 35 + 15 + 30 + 25 = 125",
+              "1/5 tổng số vở = 125 ÷ 5 = 25"
+            ],
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q01-s3",
+          "titleVi": "Đối chiếu tên bạn",
+          "narrationVi": "Bạn có đúng 25 quyển vở chính là Fiona. Vậy đáp án là Fiona!",
+          "subtitleVi": "Fiona có 25 quyển vở.",
+          "durationSec": 6,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết luận",
+            "lines": ["Fiona có 25 quyển vở = 1/5 tổng số vở"],
+            "highlight": "Đáp án đúng: Fiona",
+            "badge": "Fiona",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "section": "part1",
+      "kind": "short-answer",
+      "problemType": "charts-probability",
+      "sharedContextId": "nov-notebooks-bar",
+      "promptEn": "Who has more notebooks than Sarah but fewer than Fiona?",
+      "promptVi": "Bạn nào có nhiều vở hơn Sarah nhưng ít vở hơn Fiona?",
+      "hintVi": "Sarah có 15 quyển, Fiona có 25 quyển. Con tìm bạn có số vở nằm giữa 15 và 25 nhé!",
+      "paperTipVi": "Viết dãy so sánh 15 < ? < 25 rồi nhìn lên biểu đồ tìm thanh có độ dài nằm giữa Sarah và Fiona.",
+      "correctAnswer": "Jack",
+      "acceptedAnswers": ["Jack", "jack"],
+      "inputType": "text",
+      "answerPlaceholder": "Nhập tên bạn (VD: Jack)",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/gmaths-de-02-nov-g3/q01-05-notebooks-bar-graph.svg",
+        "altEn": "Bar graph of notebooks: Jack 20, Melanie 35, Sarah 15, Kareem 30, Fiona 25",
+        "altVi": "Biểu đồ cột số quyển vở của 5 bạn",
+        "width": 560,
+        "height": 320
+      },
+      "glossaryTerms": ["more-than", "less-than"],
+      "lessonSteps": [
+        {
+          "id": "q02-s1",
+          "titleVi": "Tìm số vở của Sarah và Fiona",
+          "narrationVi": "Trên biểu đồ, Sarah có 15 quyển vở và Fiona có 25 quyển vở.",
+          "subtitleVi": "Sarah = 15, Fiona = 25.",
+          "durationSec": 7,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Khoảng cần tìm",
+            "lines": [
+              "Sarah: 15 quyển",
+              "Fiona: 25 quyển",
+              "Cần tìm bạn có số vở lớn hơn 15 và bé hơn 25"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q02-s2",
+          "titleVi": "Chọn bạn phù hợp",
+          "narrationVi": "Jack có 20 quyển vở, nằm giữa 15 và 25. Vậy đáp án là Jack!",
+          "subtitleVi": "15 < 20 < 25 → Jack.",
+          "durationSec": 6,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết quả",
+            "lines": ["Jack có 20 quyển (15 < 20 < 25)"],
+            "highlight": "Đáp án đúng: Jack",
+            "badge": "Jack",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "section": "part1",
+      "kind": "short-answer",
+      "problemType": "charts-probability",
+      "sharedContextId": "nov-notebooks-bar",
+      "promptEn": "How many more notebooks does Melanie need to have 3 times as many as Kareem's notebooks?",
+      "promptVi": "Melanie cần thêm bao nhiêu quyển vở nữa để có số vở gấp 3 lần số vở của Kareem?",
+      "hintVi": "Kareem có 30 quyển. Gấp 3 lần của 30 là bao nhiêu? Sau đó lấy số đó trừ đi 35 quyển Melanie đang có nhé!",
+      "paperTipVi": "Tính 2 bước trên giấy: Bước 1 tính 30 × 3, Bước 2 trừ đi số vở hiện tại của Melanie (35).",
+      "correctAnswer": "55",
+      "acceptedAnswers": ["55", "55 notebooks"],
+      "answerUnitVi": "quyển vở",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/gmaths-de-02-nov-g3/q01-05-notebooks-bar-graph.svg",
+        "altEn": "Bar graph of notebooks",
+        "altVi": "Biểu đồ cột số quyển vở của 5 bạn",
+        "width": 560,
+        "height": 320
+      },
+      "glossaryTerms": ["more-than", "multiplication", "subtraction"],
+      "lessonSteps": [
+        {
+          "id": "q03-s1",
+          "titleVi": "Tính gấp 3 lần số vở của Kareem",
+          "narrationVi": "Kareem có 30 quyển vở. Gấp 3 lần số vở của Kareem là 30 nhân 3 bằng 90 quyển.",
+          "subtitleVi": "30 × 3 = 90 (quyển).",
+          "durationSec": 7,
+          "visual": {
+            "kind": "equation",
+            "title": "Mục tiêu của Melanie",
+            "lines": [
+              "Kareem = 30 quyển",
+              "Gấp 3 lần Kareem = 30 × 3 = 90 quyển"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q03-s2",
+          "titleVi": "Tính số vở cần thêm",
+          "narrationVi": "Melanie hiện đang có 35 quyển, nên bạn ấy cần thêm 90 trừ 35 bằng 55 quyển vở nữa!",
+          "subtitleVi": "90 − 35 = 55 (quyển).",
+          "durationSec": 7,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Số vở cần thêm",
+            "lines": ["90 − 35 = 55 (quyển vở)"],
+            "highlight": "Đáp án đúng: 55",
+            "badge": "55",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "section": "part1",
+      "kind": "short-answer",
+      "problemType": "charts-probability",
+      "sharedContextId": "nov-notebooks-bar",
+      "promptEn": "How many more notebooks does Fiona need at least so that she has more notebooks than Kareem?",
+      "promptVi": "Fiona cần thêm ít nhất bao nhiêu quyển vở để có nhiều vở hơn Kareem?",
+      "hintVi": "Cẩn thận nhé! Nếu Fiona thêm 5 quyển thì chỉ BẰNG Kareem (30 quyển). Muốn NHIỀU HƠN Kareem thì cần ít nhất 31 quyển!",
+      "paperTipVi": "Kareem có 30, nhiều hơn 30 ít nhất là 31. Lấy 31 − 25 là ra ngay!",
+      "correctAnswer": "6",
+      "acceptedAnswers": ["6", "6 notebooks"],
+      "answerUnitVi": "quyển vở",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/gmaths-de-02-nov-g3/q01-05-notebooks-bar-graph.svg",
+        "altEn": "Bar graph of notebooks",
+        "altVi": "Biểu đồ cột số quyển vở của 5 bạn",
+        "width": 560,
+        "height": 320
+      },
+      "glossaryTerms": ["at-least-not-exceed", "more-than"],
+      "lessonSteps": [
+        {
+          "id": "q04-s1",
+          "titleVi": "Cẩn thận bẫy 'nhiều hơn'",
+          "narrationVi": "Fiona có 25 quyển, Kareem có 30 quyển. Để có nhiều vở hơn Kareem, Fiona cần ít nhất 30 cộng 1 bằng 31 quyển vở.",
+          "subtitleVi": "Nhiều hơn 30 ít nhất là 31 quyển.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Tránh nhầm với 'bằng nhau'",
+            "lines": [
+              "Fiona = 25 • Kareem = 30",
+              "Nếu thêm 5 quyển: 25 + 5 = 30 (chỉ mới bằng Kareem)",
+              "Muốn nhiều hơn Kareem: ít nhất phải là 31 quyển"
+            ],
+            "highlight": "Ít nhất 31 quyển",
+            "tone": "warning"
+          }
+        },
+        {
+          "id": "q04-s2",
+          "titleVi": "Tính số vở cần thêm ít nhất",
+          "narrationVi": "Ta lấy 31 trừ 25 bằng 6. Vậy Fiona cần thêm ít nhất 6 quyển vở!",
+          "subtitleVi": "31 − 25 = 6 (quyển).",
+          "durationSec": 6,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết quả",
+            "lines": ["31 − 25 = 6 (quyển vở)"],
+            "highlight": "Đáp án đúng: 6",
+            "badge": "6",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "section": "part1",
+      "kind": "short-answer",
+      "problemType": "charts-probability",
+      "sharedContextId": "nov-notebooks-bar",
+      "promptEn": "Which 2 students have the sum of notebooks that is equal to the number of Melanie's notebooks?",
+      "promptVi": "Hai bạn nào có tổng số vở bằng đúng số vở của Melanie?",
+      "hintVi": "Melanie có 35 quyển vở. Con thử ghép đôi các bạn còn lại (20, 15, 30, 25) xem hai số nào cộng lại bằng 35 nhé!",
+      "paperTipVi": "Thử cộng nhanh: 20 + 15 = 35! Xem đó là hai bạn nào trên biểu đồ.",
+      "correctAnswer": "Jack and Sarah",
+      "acceptedAnswers": [
+        "Jack and Sarah",
+        "Sarah and Jack",
+        "Jack, Sarah",
+        "Sarah, Jack",
+        "Jack & Sarah",
+        "Sarah & Jack",
+        "Jack và Sarah",
+        "Sarah và Jack"
+      ],
+      "inputType": "text",
+      "answerPlaceholder": "VD: Jack and Sarah",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/gmaths-de-02-nov-g3/q01-05-notebooks-bar-graph.svg",
+        "altEn": "Bar graph of notebooks",
+        "altVi": "Biểu đồ cột số quyển vở của 5 bạn",
+        "width": 560,
+        "height": 320
+      },
+      "glossaryTerms": ["sum", "equal-to"],
+      "lessonSteps": [
+        {
+          "id": "q05-s1",
+          "titleVi": "Tìm hai số có tổng bằng 35",
+          "narrationVi": "Melanie có 35 quyển vở. Trong 4 bạn còn lại, Jack có 20 quyển và Sarah có 15 quyển. Ta thấy 20 cộng 15 bằng đúng 35!",
+          "subtitleVi": "20 + 15 = 35 (bằng Melanie).",
+          "durationSec": 8,
+          "visual": {
+            "kind": "equation",
+            "title": "Ghép cặp có tổng bằng 35",
+            "lines": [
+              "Melanie = 35",
+              "Jack (20) + Sarah (15) = 35"
+            ],
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q05-s2",
+          "titleVi": "Chốt đáp án",
+          "narrationVi": "Vậy hai bạn đó là Jack và Sarah!",
+          "subtitleVi": "Đáp án: Jack and Sarah.",
+          "durationSec": 5,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết quả",
+            "lines": ["Jack (20) + Sarah (15) = Melanie (35)"],
+            "highlight": "Đáp án đúng: Jack and Sarah",
+            "badge": "Jack and Sarah",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "section": "part1",
+      "kind": "short-answer",
+      "problemType": "charts-probability",
+      "sharedContextId": "nov-camping-pie",
+      "promptEn": "Which item was sold as many as the sum of the other items in Richard store?",
+      "promptVi": "Mặt hàng nào có số lượng bán ra bằng tổng của tất cả các mặt hàng còn lại trong cửa hàng của Richard?",
+      "hintVi": "Bằng tổng các mặt hàng còn lại nghĩa là chiếm đúng MỘT NỬA (1/2) hình tròn! Con nhìn xem phần nào chiếm nửa trên của biểu đồ nhé!",
+      "paperTipVi": "Nửa hình tròn = 1/2 = tổng tất cả các phần ở nửa dưới.",
+      "correctAnswer": "Torch",
+      "acceptedAnswers": ["Torch", "torch", "Torches", "torches"],
+      "inputType": "text",
+      "answerPlaceholder": "Nhập tên đồ vật (VD: Torch)",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/gmaths-de-02-nov-g3/q06-10-camping-pie-graph.svg",
+        "altEn": "Pie graph: Torch 1/2, Bag 1/4, Binocular 1/8, Tent 1/8",
+        "altVi": "Biểu đồ tròn bán hàng tháng 7",
+        "width": 420,
+        "height": 300,
+        "captionVi": "Biểu đồ tròn: Torch (1/2), Bag (1/4), Binocular (1/8), Tent (1/8)"
+      },
+      "glossaryTerms": ["sum", "double-half"],
+      "lessonSteps": [
+        {
+          "id": "q06-s1",
+          "titleVi": "Phân tích biểu đồ tròn",
+          "narrationVi": "Đường kính nằm ngang chia hình tròn thành 2 nửa bằng nhau. Nửa trên là đèn pin Torch chiếm đúng 1/2 hình tròn. Nửa dưới gồm Binocular, Tent và Bag gộp lại cũng chiếm 1/2 hình tròn.",
+          "subtitleVi": "Torch = 1/2; Binocular + Tent + Bag = 1/2.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "So sánh hai nửa hình tròn",
+            "lines": [
+              "Nửa trên: Torch = 1/2",
+              "Nửa dưới: Binocular + Tent + Bag = 1/8 + 1/8 + 1/4 = 1/2"
+            ],
+            "highlight": "Torch bằng tổng 3 mặt hàng còn lại",
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q06-s2",
+          "titleVi": "Chốt đáp án",
+          "narrationVi": "Vậy mặt hàng bán được bằng tổng các mặt hàng khác là Torch!",
+          "subtitleVi": "Đáp án: Torch.",
+          "durationSec": 5,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết quả",
+            "lines": ["Torch chiếm đúng 1/2 tổng số hàng bán ra"],
+            "highlight": "Đáp án đúng: Torch",
+            "badge": "Torch",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "section": "part1",
+      "kind": "short-answer",
+      "problemType": "charts-probability",
+      "sharedContextId": "nov-camping-pie",
+      "promptEn": "Did the store sell fewer tents and torches than binoculars and bags?",
+      "promptVi": "Cửa hàng có bán ít lều (tents) và đèn pin (torches) hơn ống nhòm (binoculars) và túi (bags) không? (Trả lời Yes hoặc No)",
+      "hintVi": "Chỉ riêng đèn pin (Torch) đã chiếm 1/2 hình tròn, nhiều hơn cả ống nhòm và túi cộng lại rồi! Vậy cửa hàng bán ÍT HƠN là đúng hay sai?",
+      "paperTipVi": "So sánh: Tent + Torch = 1/8 + 1/2 = 5/8; Binocular + Bag = 1/8 + 1/4 = 3/8.",
+      "correctAnswer": "No",
+      "acceptedAnswers": ["No", "no", "Không", "khong"],
+      "inputType": "text",
+      "answerPlaceholder": "Nhập Yes hoặc No",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/gmaths-de-02-nov-g3/q06-10-camping-pie-graph.svg",
+        "altEn": "Pie graph of Richard's camping store",
+        "altVi": "Biểu đồ tròn bán hàng tháng 7",
+        "width": 420,
+        "height": 300
+      },
+      "glossaryTerms": ["less-than", "sum"],
+      "lessonSteps": [
+        {
+          "id": "q07-s1",
+          "titleVi": "So sánh hai nhóm mặt hàng",
+          "narrationVi": "Nhóm Tent và Torch gồm 1/8 cộng 1/2 bằng 5/8 hình tròn. Nhóm Binocular và Bag gồm 1/8 cộng 1/4 bằng 3/8 hình tròn.",
+          "subtitleVi": "5/8 > 3/8 nên nhóm Tent + Torch nhiều hơn.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "equation",
+            "title": "Tính tỉ phần của 2 nhóm",
+            "lines": [
+              "Tent + Torch = 1/8 + 4/8 = 5/8",
+              "Binocular + Bag = 1/8 + 2/8 = 3/8",
+              "Vì 5/8 > 3/8 nên bán NHIỀU HƠN, không phải ít hơn!"
+            ],
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q07-s2",
+          "titleVi": "Trả lời câu hỏi Yes/No",
+          "narrationVi": "Đề hỏi cửa hàng có bán ít hơn không, câu trả lời là No!",
+          "subtitleVi": "Đáp án: No.",
+          "durationSec": 5,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết luận",
+            "lines": ["Cửa hàng bán nhiều Tents và Torches hơn → No"],
+            "highlight": "Đáp án đúng: No",
+            "badge": "No",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "section": "part1",
+      "kind": "short-answer",
+      "problemType": "charts-probability",
+      "sharedContextId": "nov-camping-pie",
+      "promptEn": "What is the fraction presenting the number of tents sold?",
+      "promptVi": "Phân số biểu diễn số lượng lều (tents) đã bán là bao nhiêu?",
+      "hintVi": "Góc phần tư bên dưới bên trái chiếm 1/4 hình tròn, và được chia đôi thành 2 phần bằng nhau cho Binocular và Tent. Một nửa của 1/4 là mấy phần?",
+      "paperTipVi": "Chia cả hình tròn thành 8 miếng bánh bằng nhau: Tent chiếm đúng 1 miếng → 1/8!",
+      "correctAnswer": "1/8",
+      "acceptedAnswers": ["1/8", "one-eighth", "one eighth"],
+      "inputType": "text",
+      "answerPlaceholder": "Nhập phân số (VD: 1/8)",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/gmaths-de-02-nov-g3/q06-10-camping-pie-graph.svg",
+        "altEn": "Pie graph of Richard's camping store",
+        "altVi": "Biểu đồ tròn bán hàng tháng 7",
+        "width": 420,
+        "height": 300
+      },
+      "glossaryTerms": ["represent", "double-half"],
+      "lessonSteps": [
+        {
+          "id": "q08-s1",
+          "titleVi": "Chia hình tròn thành các phần bằng nhau",
+          "narrationVi": "Nửa dưới hình tròn (1/2) được chia đôi thành 2 góc phần tư (mỗi góc 1/4). Góc phần tư bên trái lại chia đôi tiếp thành Binocular và Tent, nên mỗi phần bằng 1/8 hình tròn.",
+          "subtitleVi": "1/2 của 1/4 là 1/8.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "equation",
+            "title": "Tìm phân số của Tent",
+            "lines": [
+              "Cả hình tròn = 8 phần bằng nhau",
+              "Torch = 4/8 • Bag = 2/8 • Binocular = 1/8 • Tent = 1/8"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q08-s2",
+          "titleVi": "Chốt đáp án",
+          "narrationVi": "Vậy phân số biểu diễn số lượng lều bán ra là 1/8!",
+          "subtitleVi": "Đáp án: 1/8.",
+          "durationSec": 5,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết quả",
+            "lines": ["Tent chiếm 1/8 hình tròn"],
+            "highlight": "Đáp án đúng: 1/8",
+            "badge": "1/8",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "section": "part1",
+      "kind": "short-answer",
+      "problemType": "charts-probability",
+      "sharedContextId": "nov-camping-pie",
+      "promptEn": "Which kind of item was more popular: binoculars or bag?",
+      "promptVi": "Mặt hàng nào được ưa chuộng (bán chạy) hơn: ống nhòm (binoculars) hay túi (bag)?",
+      "hintVi": "Con so sánh diện tích phần Bag (1/4) và phần Binocular (1/8) trên biểu đồ tròn nhé!",
+      "paperTipVi": "Phần hình quạt càng lớn thì bán càng chạy: Bag = 1/4 lớn gấp đôi Binocular = 1/8!",
+      "correctAnswer": "Bag",
+      "acceptedAnswers": ["Bag", "bag", "Bags", "bags"],
+      "inputType": "text",
+      "answerPlaceholder": "Nhập Bag hoặc Binoculars",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/gmaths-de-02-nov-g3/q06-10-camping-pie-graph.svg",
+        "altEn": "Pie graph of Richard's camping store",
+        "altVi": "Biểu đồ tròn bán hàng tháng 7",
+        "width": 420,
+        "height": 300
+      },
+      "glossaryTerms": ["more-than", "greater-than"],
+      "lessonSteps": [
+        {
+          "id": "q09-s1",
+          "titleVi": "So sánh Bag và Binocular",
+          "narrationVi": "Trên biểu đồ, Bag chiếm 1/4 (tức 2/8) hình tròn, còn Binocular chỉ chiếm 1/8 hình tròn. Vì 2/8 lớn hơn 1/8 nên Bag bán chạy hơn!",
+          "subtitleVi": "Bag (1/4) > Binocular (1/8).",
+          "durationSec": 7,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "So sánh hai mặt hàng",
+            "lines": [
+              "Bag = 1/4 = 2/8",
+              "Binocular = 1/8",
+              "Bag lớn gấp đôi Binocular"
+            ],
+            "highlight": "Đáp án đúng: Bag",
+            "badge": "Bag",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "section": "part1",
+      "kind": "short-answer",
+      "problemType": "charts-probability",
+      "sharedContextId": "nov-camping-pie",
+      "promptEn": "What fraction presents the number of binoculars and tents sold in total?",
+      "promptVi": "Phân số biểu diễn tổng số ống nhòm (binoculars) và lều (tents) đã bán là bao nhiêu?",
+      "hintVi": "Ghép hai phần Binocular (1/8) và Tent (1/8) lại với nhau, con thấy chúng tạo thành đúng một góc phần tư của hình tròn!",
+      "paperTipVi": "1/8 + 1/8 = 2/8 = 1/4 hình tròn.",
+      "correctAnswer": "1/4",
+      "acceptedAnswers": ["1/4", "2/8", "one-fourth", "one quarter"],
+      "inputType": "text",
+      "answerPlaceholder": "Nhập phân số (VD: 1/4)",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/gmaths-de-02-nov-g3/q06-10-camping-pie-graph.svg",
+        "altEn": "Pie graph of Richard's camping store",
+        "altVi": "Biểu đồ tròn bán hàng tháng 7",
+        "width": 420,
+        "height": 300
+      },
+      "glossaryTerms": ["total", "represent"],
+      "lessonSteps": [
+        {
+          "id": "q10-s1",
+          "titleVi": "Gộp Binocular và Tent",
+          "narrationVi": "Binocular chiếm 1/8 và Tent chiếm 1/8. Khi gộp hai phần này lại, ta được 1/8 cộng 1/8 bằng 2/8, rút gọn thành 1/4 hình tròn!",
+          "subtitleVi": "1/8 + 1/8 = 2/8 = 1/4.",
+          "durationSec": 7,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Tổng phân số",
+            "lines": ["Binocular + Tent = 1/8 + 1/8 = 2/8 = 1/4"],
+            "highlight": "Đáp án đúng: 1/4",
+            "badge": "1/4",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "section": "part2",
+      "kind": "short-answer",
+      "problemType": "measurement",
+      "promptEn": "A mug weighs 180 g when water is filled to its brim. It weighs 120 g when it is half-filled with water. How heavy is the mug?",
+      "promptVi": "Một chiếc cốc đựng đầy nước nặng 180 g. Khi đựng một nửa nước thì cốc nặng 120 g. Hỏi riêng chiếc cốc nặng bao nhiêu gam?",
+      "hintVi": "Hiệu 180 g − 120 g chính là cân nặng của MỘT NỬA lượng nước! Biết nửa lượng nước rồi, con lấy 120 g trừ đi nửa lượng nước là ra cân nặng của chiếc cốc ngay!",
+      "paperTipVi": "Vẽ sơ đồ trên giấy: [Cốc + 1/2 nước + 1/2 nước] = 180 g; [Cốc + 1/2 nước] = 120 g.",
+      "correctAnswer": "60",
+      "acceptedAnswers": ["60", "60g", "60 g"],
+      "answerUnitVi": "g",
+      "glossaryTerms": ["weight", "gram", "double-half"],
+      "lessonSteps": [
+        {
+          "id": "q11-s1",
+          "titleVi": "Tìm cân nặng nửa lượng nước",
+          "narrationVi": "Khi đổ đi một nửa nước, cân nặng giảm từ 180 gam xuống 120 gam. Vậy nửa lượng nước nặng 180 trừ 120 bằng 60 gam.",
+          "subtitleVi": "Nửa lượng nước = 180 − 120 = 60 g.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "equation",
+            "title": "Bước 1: Tìm nửa lượng nước",
+            "lines": [
+              "Cốc + đầy nước = 180 g",
+              "Cốc + nửa nước = 120 g",
+              "Nửa lượng nước = 180 − 120 = 60 g"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q11-s2",
+          "titleVi": "Tìm cân nặng chiếc cốc",
+          "narrationVi": "Vì cốc cộng nửa nước nặng 120 gam, mà nửa nước nặng 60 gam, nên riêng chiếc cốc nặng 120 trừ 60 bằng 60 gam!",
+          "subtitleVi": "Chiếc cốc = 120 − 60 = 60 g.",
+          "durationSec": 7,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Bước 2: Cân nặng của chiếc cốc",
+            "lines": ["Cốc = 120 − 60 = 60 g"],
+            "highlight": "Đáp án đúng: 60 g",
+            "badge": "60 g",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "section": "part2",
+      "kind": "short-answer",
+      "problemType": "geometry",
+      "promptEn": "Some circles are used to form three squares shown below. How many circles are there in all?",
+      "promptVi": "Một số hình tròn được xếp thành ba hình vuông lồng nhau như hình dưới đây. Hỏi có tất cả bao nhiêu hình tròn?",
+      "hintVi": "Con đếm xem hình vuông lớn bên ngoài có bao nhiêu hàng × bao nhiêu cột (10 × 10), rồi trừ đi khoảng trống hình vuông ở giữa (4 × 4) nhé!",
+      "paperTipVi": "Cách siêu nhanh: Lưới đầy đủ 10 × 10 = 100 hình tròn, trừ đi lõi rỗng 4 × 4 = 16!",
+      "correctAnswer": "84",
+      "acceptedAnswers": ["84", "84 circles"],
+      "answerUnitVi": "hình tròn",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/gmaths-de-02-nov-g3/q12-three-squares-circles.svg",
+        "altEn": "10x10 grid of circles with 4x4 hollow center",
+        "altVi": "Ba hình vuông lồng nhau xếp từ các hình tròn",
+        "width": 320,
+        "height": 320,
+        "captionVi": "Hình vuông ngoài 10×10, ở giữa trống 4×4"
+      },
+      "glossaryTerms": ["circle", "square", "total"],
+      "lessonSteps": [
+        {
+          "id": "q12-s1",
+          "titleVi": "Đếm kích thước khung ngoài và lõi trống",
+          "narrationVi": "Đếm theo cạnh ngoài cùng ta thấy có 10 hàng và 10 cột. Ở chính giữa có một khoảng trống hình vuông kích thước 4 nhân 4.",
+          "subtitleVi": "Lưới ngoài 10×10, lõi trống 4×4.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Phương pháp bù trừ",
+            "lines": [
+              "Nếu xếp kín cả hình vuông lớn: 10 × 10 = 100 hình tròn",
+              "Phần trống ở giữa: 4 × 4 = 16 vị trí"
+            ],
+            "highlight": "Số hình tròn = 100 − 16",
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q12-s2",
+          "titleVi": "Tính tổng số hình tròn",
+          "narrationVi": "Lấy 100 trừ 16 bằng 84 hình tròn. Hoặc ta đếm từng vòng: vòng ngoài 36, vòng giữa 28, vòng trong 20; 36 cộng 28 cộng 20 cũng bằng 84!",
+          "subtitleVi": "100 − 16 = 84 (hình tròn).",
+          "durationSec": 8,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết quả",
+            "lines": [
+              "Cách 1: 10 × 10 − 4 × 4 = 100 − 16 = 84",
+              "Cách 2: 36 + 28 + 20 = 84"
+            ],
+            "highlight": "Đáp án đúng: 84",
+            "badge": "84",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "section": "part2",
+      "kind": "short-answer",
+      "problemType": "combinatorics-logic",
+      "promptEn": "How many 3-distinct-digit numbers are formed by digits 0, 2, 4, 5?",
+      "promptVi": "Có thể lập được bao nhiêu số có 3 chữ số khác nhau từ các chữ số 0, 2, 4, 5?",
+      "hintVi": "Chữ số hàng trăm KHÔNG được là số 0 nên có 3 cách chọn (2, 4 hoặc 5). Tiếp theo hàng chục có 3 cách chọn, hàng đơn vị có 2 cách chọn!",
+      "paperTipVi": "Viết 3 ô trống [_][_][_] lên giấy và ghi số cách chọn cho từng ô rồi nhân lại!",
+      "correctAnswer": "18",
+      "acceptedAnswers": ["18", "18 numbers"],
+      "answerUnitVi": "số",
+      "glossaryTerms": ["digit", "without-repeating"],
+      "lessonSteps": [
+        {
+          "id": "q13-s1",
+          "titleVi": "Đếm số cách chọn từng hàng",
+          "narrationVi": "Số có 3 chữ số khác nhau gồm hàng trăm, hàng chục, hàng đơn vị. Hàng trăm khác 0 nên có 3 cách chọn là 2, 4 hoặc 5. Hàng chục chọn trong 3 chữ số còn lại nên có 3 cách. Hàng đơn vị chọn trong 2 chữ số cuối nên có 2 cách.",
+          "subtitleVi": "Hàng trăm: 3 cách • Hàng chục: 3 cách • Hàng đơn vị: 2 cách.",
+          "durationSec": 10,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Quy tắc nhân",
+            "lines": [
+              "Hàng trăm (khác 0): 3 cách chọn (2, 4, 5)",
+              "Hàng chục (khác hàng trăm): 3 cách chọn",
+              "Hàng đơn vị (khác 2 chữ số trước): 2 cách chọn"
+            ],
+            "highlight": "Tổng số cách = 3 × 3 × 2",
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q13-s2",
+          "titleVi": "Tính kết quả",
+          "narrationVi": "Nhân lại ta được 3 nhân 3 nhân 2 bằng 18 số. Vậy có tất cả 18 số thỏa mãn!",
+          "subtitleVi": "3 × 3 × 2 = 18 (số).",
+          "durationSec": 6,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết quả",
+            "lines": ["3 × 3 × 2 = 18 số"],
+            "highlight": "Đáp án đúng: 18",
+            "badge": "18",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "section": "part2",
+      "kind": "short-answer",
+      "problemType": "fast-calc",
+      "promptEn": "Find the values of A and B, given that the remainder is the greatest: A : B = 7 Remainder 6",
+      "promptVi": "Tìm giá trị của A và B, biết rằng số dư là số dư lớn nhất có thể: A : B = 7 dư 6",
+      "hintVi": "Trong phép chia có dư, số dư lớn nhất luôn nhỏ hơn số chia đúng 1 đơn vị! Biết số dư lớn nhất là 6, vậy số chia B bằng mấy?",
+      "paperTipVi": "Số chia B = số dư lớn nhất + 1 = 6 + 1 = 7. Sau đó tính A = 7 × B + 6!",
+      "correctAnswer": "A = 55, B = 7",
+      "acceptedAnswers": [
+        "A = 55, B = 7",
+        "55, 7",
+        "55 and 7",
+        "55 và 7",
+        "A=55, B=7",
+        "A=55 B=7",
+        "A = 55; B = 7"
+      ],
+      "inputType": "text",
+      "answerPlaceholder": "VD: A = 55, B = 7",
+      "glossaryTerms": ["remainder", "division", "largest"],
+      "lessonSteps": [
+        {
+          "id": "q14-s1",
+          "titleVi": "Tìm số chia B",
+          "narrationVi": "Trong phép chia có dư, số dư lớn nhất luôn kém số chia 1 đơn vị. Vì số dư lớn nhất là 6, nên số chia B bằng 6 cộng 1 bằng 7.",
+          "subtitleVi": "B = 6 + 1 = 7.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Quy tắc số dư lớn nhất",
+            "lines": [
+              "Số dư lớn nhất = Số chia − 1",
+              "6 = B − 1  ⇒  B = 7"
+            ],
+            "highlight": "B = 7",
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q14-s2",
+          "titleVi": "Tìm số bị chia A",
+          "narrationVi": "Thay B bằng 7 vào phép chia: A bằng thương nhân số chia cộng số dư, tức là 7 nhân 7 cộng 6 bằng 49 cộng 6 bằng 55!",
+          "subtitleVi": "A = 7 × 7 + 6 = 55.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết quả cuối cùng",
+            "lines": [
+              "B = 7",
+              "A = 7 × 7 + 6 = 49 + 6 = 55"
+            ],
+            "highlight": "Đáp án đúng: A = 55, B = 7",
+            "badge": "A = 55, B = 7",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "section": "part2",
+      "kind": "short-answer",
+      "problemType": "patterns",
+      "promptEn": "Find the missing number in the pattern below.",
+      "promptVi": "Tìm số còn thiếu ở dấu hỏi chấm (?) theo quy luật của hình dưới đây.",
+      "hintVi": "Xét từng hình thoi: lấy số bên trái nhân với số ở trên, rồi trừ đi số ở dưới xem có ra số bên phải không nhé!",
+      "paperTipVi": "Kiểm tra quy luật trên giấy: 9 × 2 − 4 = 14; 14 × 4 − 6 = 50. Áp dụng cho hình thoi thứ 3!",
+      "correctAnswer": "92",
+      "acceptedAnswers": ["92"],
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/gmaths-de-02-nov-g3/q15-diamond-pattern.svg",
+        "altEn": "Three connected diamonds: (9,2,4->14), (14,4,6->50), (50,2,8->?)",
+        "altVi": "Quy luật 3 hình thoi nối tiếp nhau",
+        "width": 540,
+        "height": 200,
+        "captionVi": "Tìm quy luật từ số bên trái, trên, dưới để ra số bên phải"
+      },
+      "glossaryTerms": ["pattern", "rule"],
+      "lessonSteps": [
+        {
+          "id": "q15-s1",
+          "titleVi": "Khám phá quy luật hình thoi",
+          "narrationVi": "Ở hình thoi thứ nhất: 9 nhân 2 bằng 18, trừ 4 bằng 14. Ở hình thoi thứ hai: 14 nhân 4 bằng 56, trừ 6 bằng 50. Quy luật là: số bên phải bằng số bên trái nhân số ở trên, rồi trừ số ở dưới!",
+          "subtitleVi": "Phải = Trái × Trên − Dưới.",
+          "durationSec": 10,
+          "visual": {
+            "kind": "equation",
+            "title": "Kiểm chứng quy luật",
+            "lines": [
+              "Hình thoi 1: 9 × 2 − 4 = 18 − 4 = 14 ✓",
+              "Hình thoi 2: 14 × 4 − 6 = 56 − 6 = 50 ✓"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q15-s2",
+          "titleVi": "Tìm số ở dấu hỏi chấm",
+          "narrationVi": "Áp dụng cho hình thoi thứ ba: 50 nhân 2 bằng 100, trừ 8 bằng 92. Vậy số cần tìm là 92!",
+          "subtitleVi": "50 × 2 − 8 = 100 − 8 = 92.",
+          "durationSec": 7,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Áp dụng cho hình thoi 3",
+            "lines": ["50 × 2 − 8 = 100 − 8 = 92"],
+            "highlight": "Đáp án đúng: 92",
+            "badge": "92",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "section": "part2",
+      "kind": "short-answer",
+      "problemType": "patterns",
+      "promptEn": "A squirrel swallowed a total of 105 nuts in 5 days. Each day that squirrel ate eight more than it did on the previous day. How many nuts did it eat on the first day?",
+      "promptVi": "Một chú sóc ăn hết tất cả 105 hạt trong 5 ngày. Mỗi ngày sóc ăn nhiều hơn ngày trước đó 8 hạt. Hỏi ngày đầu tiên chú sóc ăn bao nhiêu hạt?",
+      "hintVi": "Vì số hạt tăng đều 8 hạt mỗi ngày trong 5 ngày, số hạt ngày chính giữa (ngày thứ 3) chính bằng trung bình cộng 105 ÷ 5! Từ ngày 3 lùi về ngày 1 nhé!",
+      "paperTipVi": "Ngày 3 = 105 ÷ 5 = 21 hạt. Rồi trừ dần 8 để tìm Ngày 2 và Ngày 1!",
+      "correctAnswer": "5",
+      "acceptedAnswers": ["5", "5 nuts"],
+      "answerUnitVi": "hạt",
+      "glossaryTerms": ["total", "more-than", "consecutive"],
+      "lessonSteps": [
+        {
+          "id": "q16-s1",
+          "titleVi": "Tìm số hạt ăn vào ngày chính giữa",
+          "narrationVi": "Số hạt 5 ngày lập thành dãy tăng đều 8 đơn vị. Vì có 5 số (số lẻ), nên số ở chính giữa là ngày thứ 3 bằng đúng tổng chia 5: 105 chia 5 bằng 21 hạt!",
+          "subtitleVi": "Ngày 3 = 105 ÷ 5 = 21 (hạt).",
+          "durationSec": 9,
+          "visual": {
+            "kind": "equation",
+            "title": "Mẹo tìm số ở giữa dãy cách đều",
+            "lines": [
+              "5 ngày: [N1]  [N2]  [N3]  [N4]  [N5]",
+              "Ngày 3 (ở giữa) = 105 ÷ 5 = 21 hạt"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q16-s2",
+          "titleVi": "Lùi về ngày thứ nhất",
+          "narrationVi": "Mỗi ngày tăng 8 hạt nên lùi 1 ngày ta trừ 8: ngày 2 ăn 21 trừ 8 bằng 13 hạt, ngày 1 ăn 13 trừ 8 bằng 5 hạt. Thử lại: 5 + 13 + 21 + 29 + 37 = 105 hạt!",
+          "subtitleVi": "Ngày 2 = 13; Ngày 1 = 5 (hạt).",
+          "durationSec": 9,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Tính ngược về ngày 1",
+            "lines": [
+              "Ngày 2 = 21 − 8 = 13 hạt",
+              "Ngày 1 = 13 − 8 = 5 hạt",
+              "Kiểm tra: 5 + 13 + 21 + 29 + 37 = 105 ✓"
+            ],
+            "highlight": "Đáp án đúng: 5",
+            "badge": "5 hạt",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "section": "part2",
+      "kind": "multiple-choice",
+      "problemType": "geometry",
+      "promptEn": "Of the following figures, which one does not have exactly one-fourth of its area shaded? (IMAS 2015)",
+      "promptVi": "Trong các hình dưới đây, hình nào KHÔNG có đúng một phần tư (1/4) diện tích được tô đậm? (IMAS 2015)",
+      "hintVi": "Con chú ý hình (D): đường kính dọc chia làm 4 đoạn bằng nhau nhưng dải ngang ở gần tâm hình tròn RỘNG hơn nhiều so với dải ở trên đỉnh và dưới đáy!",
+      "paperTipVi": "Dùng phép ghép hình cho (A), (B), (C), (E) để thấy cả 4 hình đều có đúng 1/4 diện tích tô đậm, chỉ riêng (D) bị phình to ở giữa!",
+      "options": [
+        { "key": "A", "textEn": "Figure (A)", "textVi": "Hình (A)" },
+        { "key": "B", "textEn": "Figure (B)", "textVi": "Hình (B)" },
+        { "key": "C", "textEn": "Figure (C)", "textVi": "Hình (C)" },
+        { "key": "D", "textEn": "Figure (D)", "textVi": "Hình (D)" },
+        { "key": "E", "textEn": "Figure (E)", "textVi": "Hình (E)" }
+      ],
+      "correctAnswer": "D",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/gmaths-de-02-nov-g3/q17-shaded-quarters.svg",
+        "altEn": "Five geometric figures A, B, C, D, E with shaded areas",
+        "altVi": "Năm hình (A), (B), (C), (D), (E) có phần tô đậm",
+        "width": 650,
+        "height": 170,
+        "captionVi": "Tìm hình KHÔNG có đúng 1/4 diện tích được tô đậm"
+      },
+      "glossaryTerms": ["figure", "area", "exactly"],
+      "lessonSteps": [
+        {
+          "id": "q17-s1",
+          "titleVi": "Kiểm tra các hình (A), (B), (C), (E)",
+          "narrationVi": "Ở hình A, xoay vòng tròn nhỏ thì ghép vừa khít 1 góc phần tư bằng 1/4. Hình B có 2 tam giác mỗi cái bằng 1/8 nên tổng là 1/4. Hình C và E đều có diện tích tô đậm bằng 2/8 tức 1/4.",
+          "subtitleVi": "(A), (B), (C), (E) đều có đúng 1/4 diện tích tô đậm.",
+          "durationSec": 10,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "4 hình đều bằng 1/4",
+            "lines": [
+              "(A): Ghép phần trong ra ngoài = 1/4 hình tròn",
+              "(B): 1/8 + 1/8 = 2/8 = 1/4 hình vuông",
+              "(C): 1 + 1 = 2 ô trên tổng 8 ô = 1/4",
+              "(E): 1 + 1 = 2 dải trên tổng 8 dải = 1/4"
+            ],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q17-s2",
+          "titleVi": "Vì sao hình (D) không bằng 1/4?",
+          "narrationVi": "Ở hình D, hình tròn được cắt thành 4 dải ngang có chiều cao bằng nhau, nhưng dải ở giữa phình rộng hơn hẳn 2 dải ở đầu và cuối. Vì thế diện tích tô đậm lớn hơn 1/4 hình tròn! Đáp án là D.",
+          "subtitleVi": "Dải ở giữa hình tròn rộng hơn 2 dải ngoài cùng → lớn hơn 1/4.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết luận",
+            "lines": ["Hình (D) có phần tô đậm LỚN HƠN 1/4 diện tích hình tròn"],
+            "highlight": "Đáp án đúng: D",
+            "badge": "D",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "section": "part2",
+      "kind": "short-answer",
+      "problemType": "combinatorics-logic",
+      "promptEn": "From a box of marbles, Mickey takes out half of marbles and puts one back. Then he takes out half of the remaining and puts one back. After he does this for a total of 5 times, there are only 5 marbles left in the box. How many marbles are there in the box initially?",
+      "promptVi": "Từ một hộp bi, Mickey lấy ra một nửa số bi rồi bỏ lại 1 viên. Sau đó bạn lại lấy ra một nửa số bi còn lại rồi bỏ lại 1 viên. Sau khi làm như vậy tổng cộng 5 lần, trong hộp chỉ còn 5 viên bi. Hỏi lúc đầu trong hộp có bao nhiêu viên bi?",
+      "hintVi": "Con làm ngược từ cuối lên đầu nhé! Mỗi lần xuôi là 'chia 2 rồi cộng 1', vậy làm ngược lại sẽ là 'trừ 1 rồi nhân 2'. Thực hiện 5 lần từ số 5!",
+      "paperTipVi": "Lập chuỗi tính ngược 5 bước trên giấy: (5 − 1) × 2 = 8 → (8 − 1) × 2 = 14 → ...",
+      "correctAnswer": "98",
+      "acceptedAnswers": ["98", "98 marbles"],
+      "answerUnitVi": "viên bi",
+      "glossaryTerms": ["marble", "double-half", "taken-out"],
+      "lessonSteps": [
+        {
+          "id": "q18-s1",
+          "titleVi": "Xác định phép tính ngược",
+          "narrationVi": "Mỗi lần Mickey lấy đi một nửa tức là còn lại một nửa (chia 2), rồi bỏ lại 1 viên (cộng 1). Vậy để tìm số bi trước đó, ta làm ngược lại: trừ 1 trước rồi nhân 2!",
+          "subtitleVi": "Xuôi: (÷ 2) rồi (+ 1)  ⇔  Ngược: (− 1) rồi (× 2).",
+          "durationSec": 9,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Phương pháp tính ngược từ cuối",
+            "lines": [
+              "Bước xuôi: Số bi ÷ 2 + 1",
+              "Bước ngược: (Số bi còn lại − 1) × 2"
+            ],
+            "highlight": "Lặp lại bước ngược đúng 5 lần từ số 5",
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q18-s2",
+          "titleVi": "Tính ngược 5 lần",
+          "narrationVi": "Lần 5 về 4: (5 trừ 1) nhân 2 bằng 8. Về 3: (8 trừ 1) nhân 2 bằng 14. Về 2: (14 trừ 1) nhân 2 bằng 26. Về 1: (26 trừ 1) nhân 2 bằng 50. Về lúc đầu: (50 trừ 1) nhân 2 bằng 98 viên bi!",
+          "subtitleVi": "5 → 8 → 14 → 26 → 50 → 98.",
+          "durationSec": 11,
+          "visual": {
+            "kind": "equation",
+            "title": "5 bước tính ngược",
+            "lines": [
+              "Trước lần 5: (5 − 1) × 2 = 8",
+              "Trước lần 4: (8 − 1) × 2 = 14",
+              "Trước lần 3: (14 − 1) × 2 = 26",
+              "Trước lần 2: (26 − 1) × 2 = 50",
+              "Lúc ban đầu: (50 − 1) × 2 = 98"
+            ],
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q18-s3",
+          "titleVi": "Chốt đáp án",
+          "narrationVi": "Vậy lúc ban đầu trong hộp có 98 viên bi!",
+          "subtitleVi": "Đáp án: 98 viên bi.",
+          "durationSec": 5,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết quả",
+            "lines": ["Lúc đầu hộp có 98 viên bi"],
+            "highlight": "Đáp án đúng: 98",
+            "badge": "98 viên bi",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "section": "part2",
+      "kind": "short-answer",
+      "problemType": "geometry",
+      "promptEn": "Six faces of a cube are colored by using six colors: red, blue, yellow, green, black and white in a certain order. Turn the cube arbitrarily and it shows two possible scenarios below. What is the color on the face opposite to black?",
+      "promptVi": "Sáu mặt của một hình lập phương được tô 6 màu: đỏ (red), xanh dương (blue), vàng (yellow), xanh lá (green), đen (black) và trắng (white). Xoay hình lập phương ta thấy 2 góc nhìn như hình dưới. Hỏi mặt đối diện với màu đen (black) là màu gì?",
+      "hintVi": "Con hãy nhìn xem màu nào xuất hiện ở CẢ HAI góc nhìn! Màu trắng (White) nằm kề với tận 4 màu khác nhau (Green, Yellow, Red, Blue). Vậy mặt đối diện với White chỉ có thể là màu nào?",
+      "paperTipVi": "Liệt kê 4 màu kề với White: Green, Yellow, Red, Blue → màu duy nhất còn lại phải đối diện với White!",
+      "correctAnswer": "White",
+      "acceptedAnswers": ["White", "white", "Trắng", "màu trắng"],
+      "inputType": "text",
+      "answerPlaceholder": "Nhập tên màu tiếng Anh (VD: White)",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/gmaths-de-02-nov-g3/q19-colored-cube.svg",
+        "altEn": "Two views of a colored cube: (Green, White, Yellow) and (White, Red, Blue)",
+        "altVi": "Hai góc nhìn của hình lập phương 6 màu",
+        "width": 460,
+        "height": 190,
+        "captionVi": "Góc nhìn 1: Green, White, Yellow • Góc nhìn 2: White, Red, Blue"
+      },
+      "glossaryTerms": ["shown", "figure"],
+      "lessonSteps": [
+        {
+          "id": "q19-s1",
+          "titleVi": "Tìm các mặt kề với màu Trắng (White)",
+          "narrationVi": "Quan sát cả 2 hình, mặt màu trắng (White) xuất hiện ở cả hai góc nhìn! Ở hình 1, White kề với Green và Yellow. Ở hình 2, White kề với Red và Blue.",
+          "subtitleVi": "White kề với 4 màu: Green, Yellow, Red, Blue.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "4 mặt kề với White",
+            "lines": [
+              "Hình 1: White kề với Green, Yellow",
+              "Hình 2: White kề với Red, Blue",
+              "⇒ White kề với đủ 4 màu: Green, Yellow, Red, Blue"
+            ],
+            "highlight": "Chỉ còn duy nhất màu Black chưa kề với White",
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q19-s2",
+          "titleVi": "Kết luận mặt đối diện với màu Đen",
+          "narrationVi": "Một mặt hình lập phương có 4 mặt kề và 1 mặt đối diện. Vì White đã kề với 4 màu kia rồi, nên mặt đối diện với White chính là Black, nghĩa là đối diện với Black là White!",
+          "subtitleVi": "Black đối diện với White.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết quả",
+            "lines": ["Mặt đối diện với Black là White (màu trắng)"],
+            "highlight": "Đáp án đúng: White",
+            "badge": "White",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "section": "part2",
+      "kind": "short-answer",
+      "problemType": "combinatorics-logic",
+      "promptEn": "Lisa, Rosie, David share 39 strawberries. If Lisa gives 10 to Rosie and then Rosie gives 8 to David, they have the same number of strawberries. How many more strawberries did Lisa have than David initially?",
+      "promptVi": "Lisa, Rosie và David có chung 39 quả dâu tây. Nếu Lisa cho Rosie 10 quả rồi Rosie cho David 8 quả thì số dâu tây của ba bạn bằng nhau. Hỏi lúc đầu Lisa có nhiều hơn David bao nhiêu quả dâu tây?",
+      "hintVi": "Lúc sau cả 3 bạn có số dâu bằng nhau, mỗi bạn có 39 ÷ 3 = 13 quả. Con tính ngược lại: lúc đầu Lisa có 13 + 10 = 23 quả, còn David có 13 − 8 = 5 quả nhé!",
+      "paperTipVi": "Sau khi chia đều: mỗi bạn 13 quả. Tính ngược: Lisa = 13 + 10, David = 13 − 8, rồi lấy Lisa − David!",
+      "correctAnswer": "18",
+      "acceptedAnswers": ["18", "18 strawberries"],
+      "answerUnitVi": "quả dâu",
+      "glossaryTerms": ["same", "more-than", "divided-equally"],
+      "lessonSteps": [
+        {
+          "id": "q20-s1",
+          "titleVi": "Tìm số dâu của mỗi bạn lúc sau",
+          "narrationVi": "Tổng số dâu không đổi là 39 quả. Lúc sau 3 bạn có số dâu bằng nhau, nên mỗi bạn có 39 chia 3 bằng 13 quả dâu tây.",
+          "subtitleVi": "Mỗi bạn lúc sau có 39 ÷ 3 = 13 quả.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "equation",
+            "title": "Số dâu sau khi cho nhận",
+            "lines": ["Mỗi bạn lúc sau = 39 ÷ 3 = 13 (quả)"],
+            "tone": "info"
+          }
+        },
+        {
+          "id": "q20-s2",
+          "titleVi": "Tính số dâu lúc đầu của Lisa và David",
+          "narrationVi": "Lisa đã cho đi 10 quả mới còn 13 quả, nên lúc đầu Lisa có 13 cộng 10 bằng 23 quả. David nhận thêm 8 quả mới được 13 quả, nên lúc đầu David có 13 trừ 8 bằng 5 quả.",
+          "subtitleVi": "Lisa = 23 quả; David = 5 quả.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "equation",
+            "title": "Tính ngược số dâu ban đầu",
+            "lines": [
+              "Lisa lúc đầu = 13 + 10 = 23 (quả)",
+              "David lúc đầu = 13 − 8 = 5 (quả)"
+            ],
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q20-s3",
+          "titleVi": "Tìm hiệu số dâu lúc đầu",
+          "narrationVi": "Vậy lúc đầu Lisa có nhiều hơn David là 23 trừ 5 bằng 18 quả dâu tây!",
+          "subtitleVi": "23 − 5 = 18 (quả).",
+          "durationSec": 6,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết quả",
+            "lines": ["23 − 5 = 18 (quả dâu tây)"],
+            "highlight": "Đáp án đúng: 18",
+            "badge": "18 quả dâu",
+            "tone": "success"
+          }
+        }
+      ]
+    }
+  ]
+}

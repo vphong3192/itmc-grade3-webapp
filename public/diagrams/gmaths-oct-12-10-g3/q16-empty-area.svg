@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" width="600" height="320" role="img" aria-label="Grid with empty area and figures 1, 2, 3, 4">
+  <rect x="0" y="0" width="600" height="320" fill="#ffffff" rx="12" />
+
+  <!-- Left 6x6 Grid with empty area (matching PDF Page 3) -->
+  <g transform="translate(24, 48)" stroke="#1e293b" stroke-width="2" fill="#e2e8f0">
+    <!-- Row 0: cols 0..5 -->
+    <rect x="0" y="0" width="32" height="32" />
+    <rect x="32" y="0" width="32" height="32" />
+    <rect x="64" y="0" width="32" height="32" />
+    <rect x="96" y="0" width="32" height="32" />
+    <rect x="128" y="0" width="32" height="32" />
+    <rect x="160" y="0" width="32" height="32" />
+    <!-- Row 1: cols 0..3 -->
+    <rect x="0" y="32" width="32" height="32" />
+    <rect x="32" y="32" width="32" height="32" />
+    <rect x="64" y="32" width="32" height="32" />
+    <rect x="96" y="32" width="32" height="32" />
+    <!-- Row 2: cols 0..1, 4..5 -->
+    <rect x="0" y="64" width="32" height="32" />
+    <rect x="32" y="64" width="32" height="32" />
+    <rect x="128" y="64" width="32" height="32" />
+    <rect x="160" y="64" width="32" height="32" />
+    <!-- Row 3: cols 0..1, 4..5 -->
+    <rect x="0" y="96" width="32" height="32" />
+    <rect x="32" y="96" width="32" height="32" />
+    <rect x="128" y="96" width="32" height="32" />
+    <rect x="160" y="96" width="32" height="32" />
+    <!-- Row 4: cols 0..2 -->
+    <rect x="0" y="128" width="32" height="32" />
+    <rect x="32" y="128" width="32" height="32" />
+    <rect x="64" y="128" width="32" height="32" />
+    <!-- Row 5: cols 0..5 -->
+    <rect x="0" y="160" width="32" height="32" />
+    <rect x="32" y="160" width="32" height="32" />
+    <rect x="64" y="160" width="32" height="32" />
+    <rect x="96" y="160" width="32" height="32" />
+    <rect x="128" y="160" width="32" height="32" />
+    <rect x="160" y="160" width="32" height="32" />
+  </g>
+
+  <!-- Figure 1 (9 squares) -->
+  <g transform="translate(275, 22)">
+    <text x="52" y="14" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="800" fill="#0f172a">1</text>
+    <g transform="translate(0, 26)" stroke="#1e293b" stroke-width="2" fill="#f8fafc">
+      <rect x="0" y="0" width="26" height="26" />
+      <rect x="0" y="26" width="26" height="26" />
+      <rect x="26" y="26" width="26" height="26" />
+      <rect x="52" y="26" width="26" height="26" />
+      <rect x="78" y="26" width="26" height="26" />
+      <rect x="26" y="52" width="26" height="26" />
+      <rect x="52" y="52" width="26" height="26" />
+      <rect x="78" y="52" width="26" height="26" />
+      <rect x="78" y="78" width="26" height="26" />
+    </g>
+  </g>
+
+  <!-- Figure 2 (10 squares) -->
+  <g transform="translate(450, 22)">
+    <text x="52" y="14" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="800" fill="#0f172a">2</text>
+    <g transform="translate(0, 26)" stroke="#1e293b" stroke-width="2" fill="#f8fafc">
+      <rect x="0" y="0" width="26" height="26" />
+      <rect x="0" y="26" width="26" height="26" />
+      <rect x="26" y="26" width="26" height="26" />
+      <rect x="52" y="26" width="26" height="26" />
+      <rect x="78" y="26" width="26" height="26" />
+      <rect x="26" y="52" width="26" height="26" />
+      <rect x="52" y="52" width="26" height="26" />
+      <rect x="78" y="52" width="26" height="26" />
+      <rect x="52" y="78" width="26" height="26" />
+      <rect x="78" y="78" width="26" height="26" />
+    </g>
+  </g>
+
+  <!-- Figure 4 (8 squares) -->
+  <g transform="translate(275, 174)">
+    <text x="52" y="14" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="800" fill="#0f172a">4</text>
+    <g transform="translate(0, 26)" stroke="#1e293b" stroke-width="2" fill="#f8fafc">
+      <rect x="0" y="0" width="26" height="26" />
+      <rect x="0" y="26" width="26" height="26" />
+      <rect x="52" y="26" width="26" height="26" />
+      <rect x="0" y="52" width="26" height="26" />
+      <rect x="26" y="52" width="26" height="26" />
+      <rect x="52" y="52" width="26" height="26" />
+      <rect x="52" y="78" width="26" height="26" />
+      <rect x="78" y="78" width="26" height="26" />
+    </g>
+  </g>
+
+  <!-- Figure 3 (7 squares) -->
+  <g transform="translate(450, 174)">
+    <text x="52" y="14" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="800" fill="#0f172a">3</text>
+    <g transform="translate(0, 38)" stroke="#1e293b" stroke-width="2" fill="#f8fafc">
+      <rect x="26" y="0" width="26" height="26" />
+      <rect x="52" y="0" width="26" height="26" />
+      <rect x="0" y="26" width="26" height="26" />
+      <rect x="26" y="26" width="26" height="26" />
+      <rect x="52" y="26" width="26" height="26" />
+      <rect x="52" y="52" width="26" height="26" />
+      <rect x="78" y="52" width="26" height="26" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="135" viewBox="0 0 540 135" role="img" aria-label="Three boxes of apples with their weights">
+  <rect width="540" height="135" fill="#ffffff" />
+
+  <!-- Box 1 -->
+  <g transform="translate(18, 18)">
+    <polygon points="0,18 28,0 138,0 110,18" fill="#f8fafc" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round" />
+    <rect x="0" y="18" width="110" height="58" fill="#ffffff" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round" />
+    <polygon points="110,18 138,0 138,58 110,76" fill="#e2e8f0" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round" />
+    <text x="55" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#0f172a">14 kg.</text>
+    <text x="55" y="62" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#0f172a">800 grams</text>
+    <text x="64" y="102" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#0f172a">1st box</text>
+  </g>
+
+  <!-- Box 2 -->
+  <g transform="translate(196, 18)">
+    <polygon points="0,18 28,0 138,0 110,18" fill="#f8fafc" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round" />
+    <rect x="0" y="18" width="110" height="58" fill="#ffffff" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round" />
+    <polygon points="110,18 138,0 138,58 110,76" fill="#e2e8f0" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round" />
+    <text x="55" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#0f172a">13 kg.</text>
+    <text x="55" y="62" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#0f172a">900 grams</text>
+    <text x="64" y="102" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#0f172a">2nd box</text>
+  </g>
+
+  <!-- Box 3 -->
+  <g transform="translate(374, 18)">
+    <polygon points="0,18 28,0 138,0 110,18" fill="#fefce8" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round" />
+    <rect x="0" y="18" width="110" height="58" fill="#fef9c3" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round" />
+    <polygon points="110,18 138,0 138,58 110,76" fill="#fde047" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round" />
+    <text x="55" y="42" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="15" font-weight="700" fill="#0f172a">x kg.</text>
+    <text x="55" y="62" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="15" font-weight="700" fill="#0f172a">y grams</text>
+    <text x="64" y="102" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#0f172a">3rd box</text>
+  </g>
+</svg>

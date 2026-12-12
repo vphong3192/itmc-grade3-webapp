@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Three concentric squares made of 84 circles">
+  <rect width="320" height="320" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <g fill="#ffffff" stroke="#2563eb" stroke-width="2.2">
+    <!-- Row 0 (y=34) -->
+    <circle cx="34" cy="34" r="8"/><circle cx="62" cy="34" r="8"/><circle cx="90" cy="34" r="8"/><circle cx="118" cy="34" r="8"/><circle cx="146" cy="34" r="8"/><circle cx="174" cy="34" r="8"/><circle cx="202" cy="34" r="8"/><circle cx="230" cy="34" r="8"/><circle cx="258" cy="34" r="8"/><circle cx="286" cy="34" r="8"/>
+    <!-- Row 1 (y=62) -->
+    <circle cx="34" cy="62" r="8"/><circle cx="62" cy="62" r="8"/><circle cx="90" cy="62" r="8"/><circle cx="118" cy="62" r="8"/><circle cx="146" cy="62" r="8"/><circle cx="174" cy="62" r="8"/><circle cx="202" cy="62" r="8"/><circle cx="230" cy="62" r="8"/><circle cx="258" cy="62" r="8"/><circle cx="286" cy="62" r="8"/>
+    <!-- Row 2 (y=90) -->
+    <circle cx="34" cy="90" r="8"/><circle cx="62" cy="90" r="8"/><circle cx="90" cy="90" r="8"/><circle cx="118" cy="90" r="8"/><circle cx="146" cy="90" r="8"/><circle cx="174" cy="90" r="8"/><circle cx="202" cy="90" r="8"/><circle cx="230" cy="90" r="8"/><circle cx="258" cy="90" r="8"/><circle cx="286" cy="90" r="8"/>
+    <!-- Row 3 (y=118) -->
+    <circle cx="34" cy="118" r="8"/><circle cx="62" cy="118" r="8"/><circle cx="90" cy="118" r="8"/><circle cx="230" cy="118" r="8"/><circle cx="258" cy="118" r="8"/><circle cx="286" cy="118" r="8"/>
+    <!-- Row 4 (y=146) -->
+    <circle cx="34" cy="146" r="8"/><circle cx="62" cy="146" r="8"/><circle cx="90" cy="146" r="8"/><circle cx="230" cy="146" r="8"/><circle cx="258" cy="146" r="8"/><circle cx="286" cy="146" r="8"/>
+    <!-- Row 5 (y=174) -->
+    <circle cx="34" cy="174" r="8"/><circle cx="62" cy="174" r="8"/><circle cx="90" cy="174" r="8"/><circle cx="230" cy="174" r="8"/><circle cx="258" cy="174" r="8"/><circle cx="286" cy="174" r="8"/>
+    <!-- Row 6 (y=202) -->
+    <circle cx="34" cy="202" r="8"/><circle cx="62" cy="202" r="8"/><circle cx="90" cy="202" r="8"/><circle cx="230" cy="202" r="8"/><circle cx="258" cy="202" r="8"/><circle cx="286" cy="202" r="8"/>
+    <!-- Row 7 (y=230) -->
+    <circle cx="34" cy="230" r="8"/><circle cx="62" cy="230" r="8"/><circle cx="90" cy="230" r="8"/><circle cx="118" cy="230" r="8"/><circle cx="146" cy="230" r="8"/><circle cx="174" cy="230" r="8"/><circle cx="202" cy="230" r="8"/><circle cx="230" cy="230" r="8"/><circle cx="258" cy="230" r="8"/><circle cx="286" cy="230" r="8"/>
+    <!-- Row 8 (y=258) -->
+    <circle cx="34" cy="258" r="8"/><circle cx="62" cy="258" r="8"/><circle cx="90" cy="258" r="8"/><circle cx="118" cy="258" r="8"/><circle cx="146" cy="258" r="8"/><circle cx="174" cy="258" r="8"/><circle cx="202" cy="258" r="8"/><circle cx="230" cy="258" r="8"/><circle cx="258" cy="258" r="8"/><circle cx="286" cy="258" r="8"/>
+    <!-- Row 9 (y=286) -->
+    <circle cx="34" cy="286" r="8"/><circle cx="62" cy="286" r="8"/><circle cx="90" cy="286" r="8"/><circle cx="118" cy="286" r="8"/><circle cx="146" cy="286" r="8"/><circle cx="174" cy="286" r="8"/><circle cx="202" cy="286" r="8"/><circle cx="230" cy="286" r="8"/><circle cx="258" cy="286" r="8"/><circle cx="286" cy="286" r="8"/>
+  </g>
+</svg>

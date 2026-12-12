@@ -1,0 +1,56 @@
+{
+  "generatedAt": "2026-12-05T04:51:03.346Z",
+  "preferredRegion": "Miền Bắc",
+  "modelId": "eleven_turbo_v2_5",
+  "sampleText": "Ban đầu hình vuông 4 nhân 4 có 4 cạnh. Khi ta khoét 1 ô vuông nhỏ nằm ở GIỮA một cạnh ngoài (không phải góc), vết lõm chữ U sẽ biến 1 cạnh thẳng thành 5 đoạn: trái cạnh cũ, đi vào, đáy lõm, đi ra, phải cạnh cũ, tức là tăng thêm 4 cạnh mới!",
+  "voices": [
+    {
+      "index": 1,
+      "voiceId": "2VozU7Otb8AvGqzNAtnE",
+      "name": "Phuong Anh - Turbo v2.5 (Khóa giọng 0.9)",
+      "source": "shared",
+      "modelId": "eleven_turbo_v2_5",
+      "languageCode": "vi",
+      "regionLabel": "Miền Bắc (ElevenLabs)",
+      "accentRaw": "northern",
+      "age": "young",
+      "useCase": "informative_educational",
+      "description": "Giọng cô giáo Phuong Anh chạy eleven_turbo_v2_5 với similarity_boost=0.9 để khóa chặt giọng Hà Nội (tốn 50% quota so với v3).",
+      "audioUrl": "/audio/audition/compare-01-phuong-anh-turbo-v2-5.mp3",
+      "durationSec": 16.5,
+      "fileSizeKb": 258
+    },
+    {
+      "index": 2,
+      "voiceId": "2VozU7Otb8AvGqzNAtnE",
+      "name": "Phuong Anh - Flash v2.5 (Khóa giọng 0.9)",
+      "source": "shared",
+      "modelId": "eleven_flash_v2_5",
+      "languageCode": "vi",
+      "regionLabel": "Miền Bắc (ElevenLabs)",
+      "accentRaw": "northern",
+      "age": "young",
+      "useCase": "informative_educational",
+      "description": "Giọng cô giáo Phuong Anh chạy eleven_flash_v2_5 với similarity_boost=0.9 để khóa chặt giọng Hà Nội (nhanh, tốn 50% quota so với v3).",
+      "audioUrl": "/audio/audition/compare-02-phuong-anh-flash-v2-5.mp3",
+      "durationSec": 18,
+      "fileSizeKb": 282
+    },
+    {
+      "index": 3,
+      "voiceId": "vi-VN-HoaiMyNeural",
+      "name": "Hoài My Hà Nội - Edge Neural TTS",
+      "source": "premade",
+      "modelId": "edge_neural_free",
+      "languageCode": "vi",
+      "regionLabel": "Miền Bắc (Miễn phí 100%)",
+      "accentRaw": "northern",
+      "age": "young",
+      "useCase": "informative_educational",
+      "description": "Giọng nữ Hà Nội chuẩn Microsoft Neural TTS (vi-VN-HoaiMyNeural), miễn phí hoàn toàn, đồng nhất 100% và đọc số tiếng Việt chính xác.",
+      "audioUrl": "/audio/audition/compare-03-hoaimy-neural-free.mp3",
+      "durationSec": 16.5,
+      "fileSizeKb": 96
+    }
+  ]
+}
