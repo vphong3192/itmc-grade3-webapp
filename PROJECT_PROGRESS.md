@@ -1,16 +1,21 @@
 # PROJECT_PROGRESS.md — Ứng dụng Ôn thi Toán ITMC Lớp 3
 
-> **Tài liệu nguồn chân lý duy nhất (Single Source of Truth)** cho toàn bộ dự án. Mọi session AI mới **BẮT BUỘC** đọc file này và [`SESSION_GUIDE.md`](./SESSION_GUIDE.md) trước khi thực hiện bất kỳ thay đổi nào.
+> **Tài liệu nguồn chân lý duy nhất (Single Source of Truth)** cho toàn bộ dự án. Mọi session AI mới (**AGY** hoặc **Claude Code**) **BẮT BUỘC** đọc [`CLAUDE.md`](./CLAUDE.md), file này và [`SESSION_GUIDE.md`](./SESSION_GUIDE.md) trước khi thực hiện bất kỳ thay đổi nào.
 
 ---
 
 ## 1. Tổng quan & Bối cảnh dự án
 
-- **Mục tiêu**: Xây dựng ứng dụng web (webapp) giúp bé lớp 3 ôn thi Toán quốc tế ITMC trên máy tính, kèm bài giảng động chạy trực tiếp trên web có giọng cô giáo thuyết minh tiếng Việt (ElevenLabs).
+- **Mục tiêu**: Xây dựng ứng dụng web (webapp) giúp bé lớp 3 ôn thi Toán quốc tế ITMC trên máy tính, kèm bài giảng động chạy trực tiếp trên web có giọng cô giáo thuyết minh tiếng Việt (`vi-VN-HoaiMyNeural`).
+- **Kênh học chính thức của bé (Web)**: **https://vphong3192.github.io/itmc-grade3-webapp/** *(deploy tự động qua `.github/workflows/deploy.yml` mỗi khi push lên `main` của repo `https://github.com/vphong3192/itmc-grade3-webapp.git`)*.
 - **Đối tượng & Thói quen học tập**:
-  - Bé học **trên máy tính** (không dùng iPad / máy tính bảng).
+  - Bé học **trực tiếp trên bản web** bằng máy tính (không dùng iPad / máy tính bảng).
   - Bé thực hành **vẽ hình và làm nháp bằng giấy bút** bên ngoài — ứng dụng chỉ tập trung hiển thị đề rõ ràng, theo dõi tiến độ tạo hứng thú và giảng bài trực quan.
-- **Đề mẫu gốc**: `C:\Users\Phong\OneDrive\Pho\AI\ITMC\Grade-3_ITMC2019.pdf` (*2018 Preliminary National Examinations (Pre-NE) – Grade 3*, 11 trang, 30 câu bằng tiếng Anh).
+- **Kho đề hiện có (4 bộ đề – 90 câu)**:
+  - `itmc-2019-g3` (*2018 Pre-NE / Bộ đề ITMC 2019*, 30 câu chính thức, đủ 83/83 file `.mp3`).
+  - `gmaths-oct-12-10-g3` (*Đề 1 – Toán nâng cao Lớp 3 GMaths October*, 20 câu, đã có `.mp3`).
+  - `gmaths-de-02-nov-g3` (*Đề 2 – GMaths November*, 20 câu, chạy phụ đề theo nhịp thời gian đến khi sinh `.mp3`).
+  - `gmaths-de-03-sep-g3` (*Đề 3 – GMaths September*, 20 câu, chạy phụ đề theo nhịp thời gian đến khi sinh `.mp3`).
 - **Thang điểm ITMC chuẩn cần mô phỏng chính xác**:
   - **Phần I (Câu 1–12, trắc nghiệm A–E)**: Đúng **+4 điểm** | Bỏ trống **+1 điểm** | Sai **0 điểm** *(tối đa 48 điểm)*.
   - **Phần II (Câu 13–24, trắc nghiệm A–E; Câu 22–24 dùng chung ngữ cảnh World Cup 2018)**: Đúng **+6 điểm** | Bỏ trống **+1.5 điểm** | Sai **0 điểm** *(tối đa 72 điểm)*.
@@ -35,8 +40,9 @@
    - Hỗ trợ **di chuột hoặc bấm trực tiếp vào thuật ngữ Toán tiếng Anh trong đề** để hiện nghĩa tiếng Việt ngay tại chỗ.
    - **Hình vẽ & minh họa khai báo bằng dữ liệu**: Xây sẵn bộ primitive SVG dùng lại được cấu hình từ JSON (`clock`, `table`, `picture-chart`, `grid`, `shape-sequence`, `number-line`, `bar-model`) và hỗ trợ nhúng file `.svg` độc lập trong `public/diagrams/<exam-id>/`. Nhờ đó, đề do AI thêm sau này không cần sửa code React.
 4. **Hệ thống Tiến độ, Kho Đề & Động lực học tập**:
-   - **Kho Đề tự động (`Multi-Exam`)**: Mỗi đề là 1 file JSON độc lập (`src/data/exams/<exam-id>.json`), tự động nạp qua Vite `import.meta.glob`. Mỗi đề có metadata `sourceType` (`"official"` | `"ai-generated"` | `"topic-drill"`), `year`, `difficulty`, `verified: boolean` để hiển thị rõ trên Trang chủ.
-   - **Tiến độ tách theo đề & tổng hợp điểm yếu xuyên suốt**: `localStorage` lưu kết quả riêng từng `examId`, đồng thời **bảng thống kê 8 dạng đề của phụ huynh cộng dồn xuyên suốt mọi đề đã làm** để dễ phát hiện chuyên đề bé cần luyện thêm.
+   - **Kho Đề tự động (`Multi-Exam`)**: Mỗi đề là 1 file JSON độc lập (`src/data/exams/<exam-id>.json`), tự động nạp qua Vite `import.meta.glob`. Mỗi đề có metadata `sourceType` (`"official"` | `"worksheet"` | `"ai-generated"` | `"topic-drill"`), `year`, `difficulty`, `verified: boolean` để hiển thị rõ trên Trang chủ.
+   - **Đường dẫn tài nguyên tĩnh cho Web / GitHub Pages**: Mọi đường dẫn `/diagrams/...`, `/audio/...`, `/videos/...` bắt buộc đi qua `resolveAssetUrl()` (`src/utils/assets.ts`) để chạy đúng cả ở `/` lẫn subpath `/itmc-grade3-webapp/`.
+   - **Tiến độ tách theo đề & tổng hợp điểm yếu xuyên suốt**: `localStorage` lưu kết quả riêng từng `examId`, đồng thời **bảng thống kê 10 dạng đề của phụ huynh cộng dồn xuyên suốt mọi đề đã làm** (tự map `problemType` hiện hành theo `${examId}:${questionId}`) để dễ phát hiện chuyên đề bé cần luyện thêm.
    - Bản đồ chinh phục ITMC 4 chặng (*Khởi động Phần I → Tăng tốc Phần II → Về đích Phần III → Siêu thử thách Bonus*).
    - Sao thưởng, chuỗi ngày học (*streak*), huy hiệu theo chuyên đề, hiệu ứng pháo giấy khi hoàn thành/đạt điểm cao.
    - Hỗ trợ 2 chế độ: **Luyện tập** (từng câu, có gợi ý, xem bài giảng ngay) và **Thi thử** (đồng hồ đếm ngược, chấm đúng thang điểm bỏ trống và điểm trừ câu Bonus của ITMC).
@@ -48,8 +54,8 @@
    - Có lệnh `npm run validate:exams` kiểm tra schema JSON, mã câu không trùng, đáp án khớp phương án A–E, tham chiếu thuật ngữ hợp lệ.
    - Quy tắc bắt buộc khi thêm hoặc tự soạn đề bằng AI: Phải viết/chạy code Python hoặc JS kiểm chứng độc lập 100% đáp án trước khi gắn `verified: true`.
 7. **Hai phân hệ học liệu bắt buộc**:
-   - **Sổ tay tra cứu Thuật ngữ Toán Anh – Việt (ITMC Glossary)**: 50+ từ trích từ đề mẫu và từ vựng cốt lõi ITMC lớp 3, chia 5 nhóm, có hình minh họa (đặc biệt với hình học), ví dụ trích từ đề, nút phát âm tiếng Anh (Web Speech API), ô tìm kiếm nhanh và chế độ **Flashcard**.
-   - **Thư viện giải thích 8 Dạng đề ITMC Lớp 3**: Dấu hiệu nhận biết tiếng Anh, 3 bước nháp trên giấy, bẫy học sinh hay mắc, ví dụ minh họa, kèm nút mở thẳng các câu tương ứng trong đề.
+   - **Sổ tay tra cứu Thuật ngữ Toán Anh – Việt (ITMC Glossary)**: **123 thuật ngữ** chia 5 nhóm, có hình minh họa (đặc biệt với hình học & đo lường), ví dụ trích từ đề, nút phát âm tiếng Anh (Web Speech API), tìm kiếm không dấu và chế độ **Flashcard**.
+   - **Thư viện giải thích 10 Dạng đề ITMC & Nâng cao Lớp 3**: Dấu hiệu nhận biết tiếng Anh, 3 bước nháp trên giấy, bẫy học sinh hay mắc, ví dụ minh họa, kèm nút mở thẳng các câu tương ứng trong đề (sẵn sàng tích hợp video hướng dẫn ở Giai đoạn 5).
 8. **Giọng đọc ElevenLabs & Audio CLI tham số hóa**:
    - Phong cách: **Nữ trẻ, kiểu giáo viên** (ấm áp, rõ ràng, tốc độ vừa phải cho học sinh lớp 3).
    - Model: `eleven_v3` (hoặc `eleven_flash_v2_5`) kèm `language_code: "vi"` *(lưu ý: `eleven_multilingual_v2` không hỗ trợ tiếng Việt nên không dùng)*.
@@ -59,18 +65,22 @@
 
 ---
 
-## 3. Danh mục 8 Dạng đề & Bản đồ 30 câu của đề mẫu
+## 3. Danh mục 10 Dạng đề & Phân bố 90 câu hiện có
 
-| STT | Dạng đề trọng tâm | Các câu tương ứng | Mô tả ngắn nội dung từng câu trong đề mẫu |
-|---|---|---|---|
-| **1** | **Tính nhanh, bù tròn & phân phối** | **1, 2, 3, 13, 15, 27** | **C1**: Tìm phép trừ có hiệu 563; **C2**: Tập hợp các số chẵn có tổng bằng 100; **C3**: `9 × □ = 4608`, tìm tích bằng `□`; **C13**: Tổng `9+99+999+9999+99999` có bao nhiêu chữ số 9; **C15**: `45×19 + 23×19 + 32×19`; **C27**: Số chia hết cho 6 gần 1000 nhất. |
-| **2** | **Tìm chữ số ẩn (Cryptarithm)** | **14, 28** | **C14**: `a23 + 2b9 + 31c = 1000` (tìm phát biểu đúng về `a, b, c`); **C28**: `TMC × T × M = 2560`, tính `TMC + T + M` (`T, M, C` khác nhau). |
-| **3** | **Hình học (Chu vi, Diện tích, Đối xứng, Đa giác)** | **4, 5, 6, 18, 26** | **C4**: Hình chữ nhật `ABCD` cắt hình vuông `AEFD` (`AE=5, EB=4`), tính chu vi `BCFE`; **C5**: Sắp xếp giảm dần số trục đối xứng của *square, rectangle, kite*; **C6**: Đếm đa giác có số cạnh chẵn trong hình; **C18**: Lưới 4×4 bỏ 3 ô vuông nhỏ để tạo đa giác nhiều cạnh nhất có thể; **C26**: Bát giác đều cạnh ghép từ tam giác đều `ABH`, hình vuông `BCGH` (S=196) và ngũ giác đều `CDEFG`, tính chu vi. |
-| **4** | **Thời gian, Đồng hồ & Lịch** | **7, 8, 21** | **C7**: 5/8 là Chủ nhật → 5/9 cùng năm là thứ mấy; **C8**: Tàu khởi hành `11:40`, đi `75` phút → đến lúc mấy giờ; **C21**: Làm pizza 4 bước (`15+30+20+10` phút) bắt đầu theo đồng hồ kim (`11:55`) → xong lúc mấy giờ. |
-| **5** | **Đo lường & Quy đổi đơn vị** | **16, 17** | **C16**: Hộp sữa `2 lít 50 ml` rót đầy các ly `200 ml` được tối đa bao nhiêu ly; **C17**: 3 thùng táo tổng `42 kg 400 g`, biết thùng 1 (`14 kg 800 g`) và thùng 2 (`13 kg 900 g`), tính `x + (y ÷ 100)`. |
-| **6** | **Quy luật hình lặp & Dãy số xen kẽ** | **19, 25** | **C19**: Chuỗi 5 hình lặp lại theo chu kỳ, tìm hình thứ 29; **C25**: Dãy số xen kẽ `125, 362, 127, 364, 129, 366, 131, ...` tìm số tiếp theo. |
-| **7** | **Biểu đồ tranh, Bảng số liệu & Xác suất** | **10, 11, 12, 20** | **C10**: Biểu đồ tranh số bò 3 trang trại (1 hình = 15 con); **C11**: Bảng số học sinh khối 1–6 (tổng 826), tìm khối 3; **C12**: Túi bi nhiều màu, chọn màu có khả năng bốc trúng cao nhất; **C20**: Đếm số kẹo hình chữ L trên lưới chấm và chia đều nhất vào 3 hộp. |
-| **8** | **Đếm trận đấu & Trò chơi chiến thuật logic** | **9, 22, 23, 24, 29, 30** | **C9**: 10 đội đấu vòng tròn 1 lượt, tổng số trận; **C22–24**: World Cup 2018 (8 bảng × 4 đội, thắng 3đ, hòa 1đ, thua 0đ) — tính tổng điểm bảng F, tổng số trận vòng 1, tổng điểm nhỏ nhất có thể của 1 bảng 4 đội; **C29**: Trò chơi đặt 1–5 viên bi trên hàng 30 ô (ai đặt viên cuối thua), lượt 1 đặt mấy viên để chắc thắng; **C30 (Bonus)**: Trò chơi đoán 4 chữ số khác nhau qua 5 lượt phản hồi (đúng chữ số / đúng vị trí). |
+Sau khi bổ sung 3 đề GMaths (60 câu mới), danh mục được mở rộng từ 8 lên **10 dạng đề** (`src/data/examSchema.ts` & `src/data/problemTypes.ts`):
+
+| STT | ID (`ProblemTypeId`) | Dạng đề trọng tâm | Tổng số câu (4 đề) | Phạm vi nội dung chính |
+|---|---|---|---|---|
+| **1** | `fast-calc` | **Tính nhanh, bù tròn & phân phối** | **8** | Ghép cặp tròn chục/trăm, đặt thừa số chung, bù tròn, so sánh biểu thức. |
+| **2** | `number-sense` | **Cấu tạo số, Giá trị hàng & Phép chia có dư** | **17** | Hàng trăm/chục/đơn vị, `place value`, lập số chẵn/lẻ lớn/nhỏ nhất, phép chia có dư (`r_max = d - 1`). |
+| **3** | `cryptarithm` | **Tìm chữ số ẩn (Cryptarithm)** | **2** | Thay chữ cái (`a, b, c` hoặc `T, M, C`) bằng chữ số `0–9` trong phép cộng/nhân có nhớ. |
+| **4** | `word-problems` | **Toán lời văn, Sơ đồ đoạn thẳng & Tính ngược** | **11** | Sơ đồ đoạn thẳng, tính ngược từ cuối, toán tuổi, rút về đơn vị, bài toán vỏ bình nước. |
+| **5** | `geometry` | **Hình học (Chu vi, Diện tích, Đối xứng, 3D & Ghép hình)** | **10** | Đa giác, trục đối xứng, chu vi hình ghép, diện tích/phân số tô đậm, lập phương 6 màu, ghép mảnh. |
+| **6** | `time-calendar` | **Thời gian, Đồng hồ & Lịch** | **6** | Đồng hồ kim, đổi phút qua mốc 60, lịch tháng/tuần, khoảng thời gian qua nửa đêm (`PM → AM`). |
+| **7** | `measurement` | **Đo lường & Quy đổi đơn vị** | **2** | Quy đổi `L ↔ mL` (`1 L = 1000 mL`), `kg ↔ g` (`1 kg = 1000 g`), chia phần dư. |
+| **8** | `patterns` | **Quy luật hình lặp & Dãy số** | **6** | Chu kỳ lặp hình/màu (chia lấy dư), dãy số xen kẽ, quy luật sơ đồ hình (đoàn tàu, hình thoi). |
+| **9** | `charts-probability` | **Biểu đồ (Tranh, Cột, Tròn), Phân số & Xác suất** | **15** | Biểu đồ tranh, biểu đồ cột, biểu đồ tròn & phân số phần, bảng số liệu, xác suất & chia kẹo. |
+| **10** | `combinatorics-logic` | **Đếm tổ hợp, Biểu đồ Venn & Chiến thuật logic** | **13** | Lập số khác nhau, đếm chữ số trang sách, Biểu đồ Venn, đếm trận vòng tròn, trò chơi chiến thuật & đoán số. |
 
 ---
 
@@ -191,14 +201,20 @@ itmc_math_webapp_prep/
 - [x] Viết `README.md` ngắn gọn, dễ hiểu cho phụ huynh (cách mở app hằng ngày trên Windows/shortcut `.bat`, sao lưu/khôi phục JSON, quy trình thêm/soạn đề qua `SESSION_GUIDE.md`, kiểm định `npm run validate:exams` và sinh audio `--exam=<exam-id>`), đồng thời bàn giao toàn bộ dự án sang `C:\Users\Phong\OneDrive\Pho\AI\ITMC`.
 - **Tiêu chí nghiệm thu**: `npm run validate:exams`, `npm run verify:math`, `npx tsc --noEmit`, `npx tsc -p tsconfig.app.json --noEmit` và `npm run build` pass sạch 100%, không còn lỗi console hay audio/SVG thiếu, `README.md` đầy đủ và rõ ràng.
 
+### Giai đoạn 5 — Video hướng dẫn Mẹo làm bài & 10 Dạng đề tích hợp trên Web `[~] Đang triển khai (10 Dạng đề xong)`
+- [x] Chuẩn bị sẵn môi trường phối hợp **AGY ↔ Claude Code**: tạo [`CLAUDE.md`](./CLAUDE.md), [`AGENTS.md`](./AGENTS.md), cập nhật `README.md` & `PROJECT_PROGRESS.md` theo trạng thái Web chính thức (`https://vphong3192.github.io/itmc-grade3-webapp/`).
+- [x] **[Claude]** Dựng trọn bộ **10 video bài giảng (~2 phút/video, ~49 MB tổng)** `dang-01.mp4`..`dang-10.mp4` kèm 10 ảnh poster `.jpg` trong `public/videos/`, tích hợp component `src/components/ProblemTypeVideo.tsx` vào `src/pages/LibraryPage.tsx` (dùng `resolveAssetUrl()`).
+- [x] **[AGY]** Kiểm định `npm run validate:exams`, `npx tsc --noEmit`, `npm run build` và đẩy lên `origin/main` để tự động deploy lên GitHub Pages.
+- [ ] **[Claude / AGY]** Bổ sung video **Mẹo làm bài thi ITMC** (`public/videos/tips/<slug>.mp4`: bỏ trống chiến thuật, bẫy Bonus `-7`, thói quen giấy bút) nếu cần mở rộng thêm.
+
 ---
 
 ## 6. Nhật ký phiên làm việc (Session Log) & Quy tắc bàn giao
 
 ### Quy tắc bắt buộc cho AI Agent ở mỗi phiên mới
-1. **Đầu phiên**: Đọc `PROJECT_PROGRESS.md` và `SESSION_GUIDE.md` trước khi làm việc; kiểm tra tình trạng thư mục hiện tại để không làm lại hoặc phá hỏng phần đã hoàn thành.
-2. **Trong phiên**: Tuân thủ đúng các quyết định đã chốt ở Mục 2; không tự ý thêm bảng nháp điện tử hoặc chuyển sang render `.mp4`.
-3. **Cuối phiên**: Cập nhật dấu `[x]` vào các đầu việc đã xong trong Mục 5, điền thông số (nếu ở Giai đoạn 3A) và ghi thêm 1 dòng vào bảng Nhật ký dưới đây trước khi kết thúc câu trả lời.
+1. **Đầu phiên**: Đọc [`CLAUDE.md`](./CLAUDE.md), `PROJECT_PROGRESS.md` và `SESSION_GUIDE.md` trước khi làm việc; kiểm tra `git status` để không làm lại hoặc phá hỏng phần đã hoàn thành.
+2. **Trong phiên**: Tuân thủ đúng các quyết định đã chốt ở Mục 2 và quy chuẩn trong `CLAUDE.md` (`resolveAssetUrl`, không thêm bảng nháp điện tử).
+3. **Cuối phiên**: Cập nhật dấu `[x]` vào các đầu việc đã xong trong Mục 5 và ghi thêm 1 dòng vào bảng Nhật ký dưới đây (gắn thẻ `[AGY]` hoặc `[Claude]`) trước khi kết thúc câu trả lời.
 
 ### Nhật ký phiên làm việc
 
@@ -211,3 +227,6 @@ itmc_math_webapp_prep/
 | **Session 3B** | 2026-12-05 | Giai đoạn 3B | Viết `scripts/generate-audio.mjs` (hỗ trợ `--exam=<exam-id>`, `--all`, `--force`, `--dry-run`, chuẩn hóa công thức Toán/đơn vị sang tiếng Việt, cache SHA-256 theo nội dung + voice + model, retry & flush manifest từng bước) + thêm `generate:audio` & `generate:audio:all` vào `package.json`; sinh trọn vẹn **83/83 file `.mp3`** cho đủ 30 câu của `itmc-2019-g3` bằng giọng **Phuong Anh** (`2VozU7Otb8AvGqzNAtnE`, `eleven_v3`, `language_code: "vi"`, tổng thời lượng `1330.8s`) và xuất `public/audio/itmc-2019-g3/manifest.json` (kiểm tra lại đạt 83/83 cache hit). Nâng cấp `audioManifest.ts` & `LessonPlayer.tsx` (giữ vị trí Pause/Resume, đổi tốc độ `0.85x/1x/1.15x` mượt, sửa nút "Nghe lại bước này", preload bước kế tiếp). Pass `npx tsc --noEmit`, `npx tsc -p tsconfig.app.json --noEmit`, `npm run validate:exams`, `npm run build`, và kiểm thử phát `.mp3` thực tế trên `http://localhost:5173/`. | Chạy **Phiên 4 (Giai đoạn 4)**: Kiểm thử toàn diện 30 câu + Sổ tay + 8 Dạng đề và viết `README.md` cho phụ huynh. |
 | **Session 4** | 2026-12-05 | Giai đoạn 4 | Hoàn tất kiểm tra chéo 30/30 câu, thang điểm ITMC (`175`/`30`/`-7`), 65 thuật ngữ, 8 dạng đề, 7 primitive SVG + 6 file `.svg` và 83/83 `.mp3` + `manifest.json`. Tinh gọn `HomePage.tsx` & `App.tsx` (ẩn banner Giai đoạn 3A, giữ nút `Giọng cô giáo` trên navbar). Kiểm thử trình duyệt thực tế toàn bộ 5 phân hệ + `LessonPlayer`, sửa 2 lỗi (bổ sung `width`/`height` gốc cho 6 file `.svg` hết co `0×0px`, và tối ưu cột bảng `ParentStatsPanel.tsx` hết tràn ngang ở `1280×800`). Khi phụ huynh phát hiện `eleven_v3` vẫn trôi giọng Nam và `v2.5` bị méo thanh điệu trên Câu 18, đã tạo 3 mẫu so sánh Câu 18 và phụ huynh chốt phương án **#3: `vi-VN-HoaiMyNeural` (Cô Hoài My - Hà Nội, Edge Neural TTS miễn phí 100%)**. Nâng cấp `edge-tts` lên `7.4.2`, cập nhật `scripts/generate-audio.mjs` dùng mặc định `edge` (`--provider=edge|elevenlabs`), bổ sung chuẩn hóa đọc giờ (`11:55` → `11 giờ 55`), sinh lại trọn vẹn **83/83 file `.mp3`** (`1198.3s`, cache hit 83/83) và nghe kiểm chứng chuẩn giọng Hà Nội. Tạo `Mo_App_ITMC.bat` chạy `--host` cho mạng LAN, viết `README.md`, cập nhật `SESSION_GUIDE.md` & `PROJECT_PROGRESS.md`, pass 100% kiểm định và bàn giao tại `C:\Users\Phong\OneDrive\Pho\AI\ITMC`. | Dự án hoàn tất 100%. Mở app hằng ngày bằng `Mo_App_ITMC.bat` tại `C:\Users\Phong\OneDrive\Pho\AI\ITMC` hoặc dùng `SESSION_GUIDE.md` để thêm đề mới. |
 | **Session 5** | 2026-12-05 | Bảo trì Từ điển | Mở rộng `src/data/glossary.ts` từ 65 lên **123 thuật ngữ** (bổ sung 58 từ khó cho học sinh lớp 3 từ đề ITMC 2019 như `weight`, `carton`, `fully poured`, `glass`, `consists of`, `taken out`, `respectively`, `obtain`, `draw`, `marble`, `tournament/league`, `round`, `point/score`, `result`, `highest`, `row`, `most left`, `rule`, `player`, `guess`, `greater/less than`, `equal to`, `none of these`, `following`, `given`, `suppose`, `figure`, `geometric shape`, `reach`, `station`, `during`, `finish`, v.v.); nâng cấp `capacity` với minh họa SVG bình đong & giải thích cụ thể; sửa `glossaryMatcher.ts` (bỏ ghi chú trong ngoặc, sửa bẫy `most left` Câu 29 khỏi nhầm `remainder`, tách alias trùng `total`/`minimum`); bật bấm tra từ trực tiếp trong `sharedContext` World Cup 2018 (`QuestionCard.tsx`); thêm `speakGlossaryTerm` (`speech.ts`) và tìm kiếm không dấu / gợi ý kết quả ở nhóm khác (`GlossaryPage.tsx`). | Kiểm thử và dùng app bình thường. |
+| **Session 6** | 2026-12-12 | Mở rộng Đề & Deploy Web | Tích hợp thêm 3 bộ đề GMaths (`gmaths-oct-12-10-g3`, `gmaths-de-02-nov-g3`, `gmaths-de-03-sep-g3`, tổng 4 đề / 90 câu), trang Luyện đề (`ExamSetsPage.tsx`), `resolveAssetUrl()` cho subpath GitHub Pages và workflow `.github/workflows/deploy.yml` tự động deploy lên `https://vphong3192.github.io/itmc-grade3-webapp/`. | Quét phân loại 10 dạng đề cho toàn bộ 90 câu. |
+| **Session 7** | 2026-12-12 | Nâng cấp 10 Dạng đề & Môi trường AGY+Claude | `[AGY]` Nâng cấp phân loại từ 8 → **10 Dạng đề** (thêm `number-sense`, `word-problems`, mở rộng `geometry`, `time-calendar`, `patterns`, `charts-probability`, `combinatorics-logic`), phân loại lại 90/90 câu, cập nhật `storage.ts` tương thích ngược lịch sử `localStorage`, push deploy `b638d5a` lên GitHub Pages. Tạo `CLAUDE.md`, `AGENTS.md`, cập nhật `README.md` + `PROJECT_PROGRESS.md` chuẩn bị Giai đoạn 5. | Dựng video mẹo & 10 dạng đề bằng Claude. |
+| **Session 8** | 2026-12-12 | Giai đoạn 5 (10 Video Dạng đề) | `[Claude + AGY]` Claude dựng trọn bộ 10 video bài giảng `dang-01.mp4`..`dang-10.mp4` + 10 poster `.jpg` (~2 phút/video, ~49 MB tổng, lưu tại `public/videos/`) và component `ProblemTypeVideo.tsx`; AGY tích hợp vào `LibraryPage.tsx`, đồng bộ tài liệu, kiểm định build sạch và push lên `origin/main` để cập nhật bản web. | Bổ sung thêm video mẹo thi chung (`public/videos/tips/`) khi cần. |

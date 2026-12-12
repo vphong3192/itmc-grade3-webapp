@@ -10,6 +10,7 @@ import {
 } from "lucide-react";
 import type { ExamData, ProblemTypeId } from "../data/examSchema";
 import { PROBLEM_TYPES } from "../data/problemTypes";
+import { ProblemTypeVideo } from "../components/ProblemTypeVideo";
 import { isSpeechSupported, speakEnglish } from "../utils/speech";
 import {
   getAggregatedProblemTypeStats,
@@ -162,6 +163,9 @@ export function LibraryPage({
                 </div>
               )}
             </div>
+
+            {/* Lesson video */}
+            <ProblemTypeVideo order={guide.order} title={guide.titleVi} />
 
             {/* English Signals */}
             <div className="space-y-2.5">
