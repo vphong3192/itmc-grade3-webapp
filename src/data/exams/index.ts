@@ -15,6 +15,9 @@ const SOURCE_ORDER: Record<ExamSourceType, number> = {
 export const EXAMS: ExamData[] = Object.values(examModules).sort((a, b) => {
   const sourceDiff = SOURCE_ORDER[a.sourceType] - SOURCE_ORDER[b.sourceType];
   if (sourceDiff !== 0) return sourceDiff;
+  if (a.sourceType === "worksheet" && b.sourceType === "worksheet") {
+    return a.titleVi.localeCompare(b.titleVi, "vi", { numeric: true });
+  }
   if (b.year !== a.year) return b.year - a.year;
   return a.titleVi.localeCompare(b.titleVi, "vi", { numeric: true });
 });

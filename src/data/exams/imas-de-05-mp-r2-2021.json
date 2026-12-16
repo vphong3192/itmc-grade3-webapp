@@ -1,0 +1,974 @@
+{
+  "id": "imas-de-05-mp-r2-2021",
+  "titleEn": "Set 5 – 2020–2021 Middle Primary Division Round 2 Paper",
+  "titleVi": "Đề 5 – IMAS Middle Primary Vòng 2 (2020–2021)",
+  "subtitleEn": "IMAS Middle Primary Division • Round 2 (15 Questions, 100 Marks)",
+  "subtitleVi": "Đề thi IMAS Vòng 2 nâng cao (5 trắc nghiệm + 8 điền đáp số + 2 bài tự luận chuyên sâu có hướng dẫn giải chi tiết)",
+  "grade": 3,
+  "year": 2021,
+  "sourceType": "worksheet",
+  "difficulty": "challenge",
+  "verified": true,
+  "durationMinutes": 120,
+  "maxScore": 100,
+  "sections": [
+    {
+      "id": "part1",
+      "titleEn": "Part I (Questions 1 – 5)",
+      "titleVi": "Phần I: Khởi động (Câu 1 – 5)",
+      "questionRange": [
+        1,
+        5
+      ],
+      "scoring": {
+        "correct": 4,
+        "blank": 0,
+        "incorrect": 0
+      },
+      "instructionsEn": "Questions 1 – 5: 4 marks each.",
+      "instructionsVi": "Câu 1 – 5: Mỗi câu đúng được +4 điểm, sai hoặc bỏ trống 0 điểm."
+    },
+    {
+      "id": "part2",
+      "titleEn": "Part II (Questions 6 – 13)",
+      "titleVi": "Phần II: Tăng tốc — Điền đáp số (Câu 6 – 13)",
+      "questionRange": [
+        6,
+        13
+      ],
+      "scoring": {
+        "correct": 5,
+        "blank": 0,
+        "incorrect": 0
+      },
+      "instructionsEn": "Questions 6 – 13: 5 marks each.",
+      "instructionsVi": "Câu 6 – 13: Mỗi câu đúng được +5 điểm, sai hoặc bỏ trống 0 điểm."
+    },
+    {
+      "id": "part3",
+      "titleEn": "Part III (Questions 14 – 15, Detailed Solutions)",
+      "titleVi": "Phần III: Tự luận chuyên sâu (Câu 14 – 15)",
+      "questionRange": [
+        14,
+        15
+      ],
+      "scoring": {
+        "correct": 20,
+        "blank": 0,
+        "incorrect": 0
+      },
+      "instructionsEn": "Questions 14 – 15: 20 marks each. Enter the key numerical answer to check, and review the full detailed proof & construction in the Lesson Player.",
+      "instructionsVi": "Câu 14 – 15 (20 điểm/câu): Bé nháp ra giấy để tìm lời giải chi tiết, nhập con số đáp án cốt lõi để kiểm tra, rồi bấm 'Xem bài giảng' để đối chiếu chứng minh và ví dụ minh họa đầy đủ!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "section": "part1",
+      "kind": "multiple-choice",
+      "problemType": "fast-calc",
+      "promptEn": "Which of the following expressions has a value equal to 3?",
+      "promptVi": "Biểu thức nào dưới đây có giá trị bằng 3?",
+      "hintVi": "Nhớ quy tắc nhân chia trước, cộng trừ sau! Biểu thức nào có phép nhân 2 × 0 hoặc 0 × 2 sẽ bị mất số 2 đi đấy nhé.",
+      "paperTipVi": "Tính lần lượt từng phương án A, B, C, D, E ra giấy nháp.",
+      "options": [
+        { "key": "A", "textEn": "2 × 0 + 2 − 1" },
+        { "key": "B", "textEn": "2 − 0 + 2 × 1" },
+        { "key": "C", "textEn": "2 + 0 × 2 + 1" },
+        { "key": "D", "textEn": "2 + 0 + 2 + 1" },
+        { "key": "E", "textEn": "2 × 0 + 2 ÷ 1" }
+      ],
+      "correctAnswer": "C",
+      "glossaryTerms": ["following", "value", "equal-to"],
+      "lessonSteps": [
+        {
+          "id": "q01-s1",
+          "titleVi": "Tính giá trị từng biểu thức",
+          "narrationVi": "Áp dụng quy tắc nhân chia trước, cộng trừ sau: phương án A là 0 + 2 − 1 = 1; phương án B là 2 − 0 + 2 = 4; phương án C là 2 + 0 + 1 = 3; phương án D bằng 5; phương án E là 0 + 2 = 2.",
+          "subtitleVi": "A = 1 • B = 4 • C = 3 • D = 5 • E = 2.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "equation",
+            "title": "Tính 5 biểu thức",
+            "lines": [
+              "(A) 2 × 0 + 2 − 1 = 0 + 2 − 1 = 1",
+              "(B) 2 − 0 + 2 × 1 = 2 − 0 + 2 = 4",
+              "(C) 2 + 0 × 2 + 1 = 2 + 0 + 1 = 3",
+              "(D) 2 + 0 + 2 + 1 = 5",
+              "(E) 2 × 0 + 2 ÷ 1 = 0 + 2 = 2"
+            ],
+            "highlight": "2 + 0 × 2 + 1 = 3"
+          }
+        },
+        {
+          "id": "q01-s2",
+          "titleVi": "Chọn đáp án đúng",
+          "narrationVi": "Chỉ có biểu thức C cho kết quả bằng 3. Chọn đáp án C!",
+          "subtitleVi": "Đáp án đúng: C.",
+          "durationSec": 4,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Biểu thức có giá trị bằng 3",
+            "lines": ["2 + 0 × 2 + 1 = 3"],
+            "highlight": "Đáp án đúng: C",
+            "badge": "C",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "section": "part1",
+      "kind": "multiple-choice",
+      "problemType": "geometry",
+      "promptEn": "Which among the choices has the same pattern as the figure shown below? (Note: figure can be rotated but not flipped)",
+      "promptVi": "Hình nào trong các lựa chọn dưới đây có cùng mẫu hình với hình cho trước? (Lưu ý: chỉ được xoay hình trong mặt phẳng, không được lật ngược hình)",
+      "hintVi": "Hãy đọc kích thước 4 chấm đen theo chiều kim đồng hồ của hình mẫu: Nhỏ → Vừa → Lớn → Nhỏ! Khi xoay hình mà không lật, thứ tự vòng tròn theo chiều kim đồng hồ không bao giờ thay đổi!",
+      "paperTipVi": "Dùng đầu bút xoay theo chiều kim đồng hồ từ chấm Lớn: Lớn → Nhỏ → Nhỏ → Vừa. Kiểm tra xem hình nào có đúng thứ tự này!",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/imas-de-05-mp-r2-2021/q02-rotated-dots.svg",
+        "altEn": "Target circle with 4 black dots and choices A through E",
+        "altVi": "Hình tròn mẫu có 4 chấm đen to nhỏ và 5 phương án A, B, C, D, E",
+        "width": 540,
+        "height": 210
+      },
+      "options": [
+        { "key": "A", "textEn": "A" },
+        { "key": "B", "textEn": "B" },
+        { "key": "C", "textEn": "C" },
+        { "key": "D", "textEn": "D" },
+        { "key": "E", "textEn": "E" }
+      ],
+      "correctAnswer": "E",
+      "glossaryTerms": ["same", "pattern", "figure", "shown"],
+      "lessonSteps": [
+        {
+          "id": "q02-s1",
+          "titleVi": "Tìm thứ tự vòng tròn theo chiều kim đồng hồ",
+          "narrationVi": "Ở hình mẫu, nếu đi theo chiều kim đồng hồ bắt đầu từ chấm Lớn (ở góc dưới bên phải), ta lần lượt gặp: Lớn → Nhỏ → Nhỏ → Vừa. Khi xoay hình mà không lật, thứ tự vòng theo chiều kim đồng hồ giữ nguyên.",
+          "subtitleVi": "Chiều kim đồng hồ: Lớn → Nhỏ → Nhỏ → Vừa.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Quy tắc xoay không lật",
+            "lines": [
+              "• Hình mẫu (theo chiều kim đồng hồ): Lớn → Nhỏ → Nhỏ → Vừa",
+              "• (A), (B), (C), (D) đều đi theo thứ tự ngược lại (Lớn → Vừa → Nhỏ → Nhỏ) do bị lật!"
+            ],
+            "highlight": "Chỉ cần tìm hình có thứ tự Lớn → Nhỏ → Nhỏ → Vừa"
+          }
+        },
+        {
+          "id": "q02-s2",
+          "titleVi": "Kiểm tra đáp án E",
+          "narrationVi": "Ở hình E: chấm Lớn ở góc trên bên trái, đi theo chiều kim đồng hồ gặp Nhỏ (trên phải) → Nhỏ (dưới phải) → Vừa (dưới trái), chính là hình mẫu xoay đúng 180 độ! Chọn đáp án E.",
+          "subtitleVi": "Hình E là hình mẫu xoay 180° → Đáp án E.",
+          "durationSec": 7,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Hình xoay đúng",
+            "lines": ["Hình E = hình mẫu xoay 180° (Lớn → Nhỏ → Nhỏ → Vừa)"],
+            "highlight": "Đáp án đúng: E",
+            "badge": "E",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "section": "part1",
+      "kind": "multiple-choice",
+      "problemType": "word-problems",
+      "promptEn": "Nelson has some number of apples and one pear that he must place in a straight line on the table. If we start counting from left to right, the pear is located on the 12th position, while counting from right to left, the pear is located on the 18th position. How many fruits are there on the table?",
+      "promptVi": "Nelson xếp một số quả táo và 1 quả lê thành một hàng ngang trên bàn. Nếu đếm từ trái sang phải, quả lê đứng ở vị trí thứ 12; còn nếu đếm từ phải sang trái, quả lê đứng ở vị trí thứ 18. Hỏi trên bàn có tất cả bao nhiêu quả?",
+      "hintVi": "Cẩn thận bẫy đếm lặp! Quả lê vừa được đếm ở vị trí 12 từ trái sang, vừa được đếm ở vị trí 18 từ phải sang nên đã bị tính 2 lần rồi nhé.",
+      "paperTipVi": "Số quả táo bên trái lê = 11, bên phải lê = 17. Tổng = 11 + 1 + 17 (hoặc 12 + 18 - 1)!",
+      "options": [
+        { "key": "A", "textEn": "30" },
+        { "key": "B", "textEn": "29" },
+        { "key": "C", "textEn": "28" },
+        { "key": "D", "textEn": "22" },
+        { "key": "E", "textEn": "20" }
+      ],
+      "correctAnswer": "B",
+      "glossaryTerms": ["total", "most-left"],
+      "lessonSteps": [
+        {
+          "id": "q03-s1",
+          "titleVi": "Tách số quả bên trái và bên phải quả lê",
+          "narrationVi": "Đếm từ trái sang phải quả lê đứng thứ 12, nghĩa là bên trái nó có 11 quả táo. Đếm từ phải sang trái quả lê đứng thứ 18, nghĩa là bên phải nó có 17 quả táo.",
+          "subtitleVi": "Bên trái: 11 quả | Quả lê: 1 quả | Bên phải: 17 quả.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "equation",
+            "title": "Phân tích hàng ngang",
+            "lines": [
+              "(11 quả táo) — [Quả lê] — (17 quả táo)",
+              "Hoặc dùng công thức: 12 + 18 − 1"
+            ],
+            "highlight": "Quả lê bị đếm 2 lần nên phải trừ đi 1"
+          }
+        },
+        {
+          "id": "q03-s2",
+          "titleVi": "Tính tổng số quả",
+          "narrationVi": "Tổng số quả trên bàn là 11 + 1 + 17 = 29 quả (hay 12 + 18 − 1 = 29). Chọn đáp án B!",
+          "subtitleVi": "12 + 18 − 1 = 29 quả → Đáp án B.",
+          "durationSec": 5,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Tổng số quả trên bàn",
+            "lines": ["12 + 18 − 1 = 29 (quả)"],
+            "highlight": "Đáp án đúng: B (29)",
+            "badge": "B",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "section": "part1",
+      "kind": "multiple-choice",
+      "problemType": "geometry",
+      "promptEn": "Jack paved the sidewalk in the garden with tiles as shown in the figure below. If the width of the sidewalk is 1 m, what is the total area, in m², of the sidewalk?",
+      "promptVi": "Jack lát gạch cho lối đi trong vườn có dạng chữ I như hình dưới đây. Biết bề rộng của lối đi là 1 m, hỏi tổng diện tích của lối đi bằng bao nhiêu m²?",
+      "hintVi": "Lối đi rộng đều 1 m gồm 3 dải hình chữ nhật ghép lại không chồng lên nhau: thanh ngang trên (23 × 1), thanh đứng giữa (17 × 1), và thanh ngang dưới (13 × 1)!",
+      "paperTipVi": "Chú ý mũi tên 17 m chỉ phần ở giữa, nằm gọn giữa thanh trên và thanh dưới nên 3 hình chữ nhật KHÔNG bị trùng nhau!",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/imas-de-05-mp-r2-2021/q04-sidewalk.svg",
+        "altEn": "I-shaped sidewalk of width 1 m with lengths 23 m, 17 m, 13 m",
+        "altVi": "Lối đi hình chữ I bề rộng 1 m, các kích thước 23 m, 17 m và 13 m",
+        "width": 340,
+        "height": 260
+      },
+      "options": [
+        { "key": "A", "textEn": "53" },
+        { "key": "B", "textEn": "104" },
+        { "key": "C", "textEn": "106" },
+        { "key": "D", "textEn": "221" },
+        { "key": "E", "textEn": "391" }
+      ],
+      "correctAnswer": "A",
+      "glossaryTerms": ["area", "total", "rectangle", "centimeter-meter"],
+      "lessonSteps": [
+        {
+          "id": "q04-s1",
+          "titleVi": "Chia lối đi thành 3 hình chữ nhật tách biệt",
+          "narrationVi": "Quan sát kỹ mũi tên 17 m: nó đo đúng phần thân dọc nằm giữa mép dưới của dải ngang trên và mép trên của dải ngang dưới. Do đó lối đi gồm đúng 3 dải chữ nhật rộng 1 m không chồng chéo: dài 23 m, 17 m và 13 m.",
+          "subtitleVi": "3 phần tách biệt: 23×1, 17×1 và 13×1.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "equation",
+            "title": "Diện tích từng phần (bề rộng 1 m)",
+            "lines": [
+              "• Dải trên: 23 × 1 = 23 m²",
+              "• Dải đứng giữa: 17 × 1 = 17 m²",
+              "• Dải dưới: 13 × 1 = 13 m²"
+            ],
+            "highlight": "Tổng chiều dài = 23 + 17 + 13"
+          }
+        },
+        {
+          "id": "q04-s2",
+          "titleVi": "Cộng tổng diện tích",
+          "narrationVi": "Ta tính nhanh: 23 + 17 = 40, cộng thêm 13 bằng 53 m². Chọn đáp án A!",
+          "subtitleVi": "23 + 17 + 13 = 53 m² → Đáp án A.",
+          "durationSec": 5,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Tổng diện tích lối đi",
+            "lines": ["(23 + 17 + 13) × 1 = 53 m²"],
+            "highlight": "Đáp án đúng: A (53)",
+            "badge": "A",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "section": "part1",
+      "kind": "multiple-choice",
+      "problemType": "fast-calc",
+      "promptEn": "What is the value of the expression 1234 + 2341 + 3412 + 4123?",
+      "promptVi": "Giá trị của biểu thức 1234 + 2341 + 3412 + 4123 là bao nhiêu?",
+      "hintVi": "Nhìn kỹ các chữ số ở từng hàng! Ở hàng đơn vị, chục, trăm, nghìn, mỗi hàng đều có đủ 4 chữ số 1, 2, 3, 4 cộng lại (1 + 2 + 3 + 4 = 10)!",
+      "paperTipVi": "Tính 10 × 1000 + 10 × 100 + 10 × 10 + 10 × 1 = 10 × 1111!",
+      "options": [
+        { "key": "A", "textEn": "5555" },
+        { "key": "B", "textEn": "10000" },
+        { "key": "C", "textEn": "11110" },
+        { "key": "D", "textEn": "11111" },
+        { "key": "E", "textEn": "10101010" }
+      ],
+      "correctAnswer": "C",
+      "glossaryTerms": ["value", "addition", "digit"],
+      "lessonSteps": [
+        {
+          "id": "q05-s1",
+          "titleVi": "Nhận xét quy luật theo từng hàng",
+          "narrationVi": "Đặt bốn số thẳng cột: ở mỗi hàng (hàng nghìn, hàng trăm, hàng chục và hàng đơn vị), bốn chữ số đều là 1, 2, 3 và 4 theo thứ tự xoay vòng. Tổng ở mỗi hàng luôn bằng 1 + 2 + 3 + 4 = 10.",
+          "subtitleVi": "Mỗi hàng đều có tổng chữ số bằng 1 + 2 + 3 + 4 = 10.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "equation",
+            "title": "Cộng theo từng hàng",
+            "lines": [
+              "• Hàng nghìn: 10 × 1000 = 10000",
+              "• Hàng trăm: 10 × 100 = 1000",
+              "• Hàng chục: 10 × 10 = 100",
+              "• Hàng đơn vị: 10 × 1 = 10"
+            ],
+            "highlight": "10 × 1111 = 11110"
+          }
+        },
+        {
+          "id": "q05-s2",
+          "titleVi": "Chốt đáp án",
+          "narrationVi": "Cộng lại: 10000 + 1000 + 100 + 10 = 11110. Chọn đáp án C!",
+          "subtitleVi": "11110 → Đáp án C.",
+          "durationSec": 5,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết quả phép cộng",
+            "lines": ["1234 + 2341 + 3412 + 4123 = 11110"],
+            "highlight": "Đáp án đúng: C (11110)",
+            "badge": "C",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "section": "part2",
+      "kind": "short-answer",
+      "problemType": "number-sense",
+      "promptEn": "Using the dd/mm/yyyy (day/month/year) format, dates such as 01/02/2010 and 02/02/2020 are called \"Palindromic Days\" because the eight-digit numbers formed (e.g. 01022010 and 02022020) are both palindromes. What is the remainder when the “Palindromic Day” in the year 2021 is divided by 11?\n(Note: A palindrome is a number which reads the same backward as forward.)",
+      "promptVi": "Theo định dạng dd/mm/yyyy (ngày/tháng/năm), những ngày như 01/02/2010 và 02/02/2020 được gọi là \"Ngày đối xứng\" vì dãy 8 chữ số viết liền (01022010 và 02022020) đọc xuôi hay ngược đều giống nhau. Hỏi khi lấy số của \"Ngày đối xứng\" trong năm 2021 chia cho 11 thì được số dư là bao nhiêu?",
+      "hintVi": "Năm 2021 viết ngược lại là 1202 → tức là ngày 12 tháng 02 năm 2021 (12022021)! Sau đó lấy 12022021 chia cho 11 hoặc dùng dấu hiệu chia hết cho 11 nhé.",
+      "paperTipVi": "Viết dãy 8 chữ số: _ _ _ _ 2 0 2 1 đọc ngược lại giống hệt nhau ⇒ 1 2 0 2 2 0 2 1 (ngày 12/02/2021). Đặt tính chia 12022021 cho 11!",
+      "correctAnswer": "0",
+      "acceptedAnswers": ["0"],
+      "glossaryTerms": ["digit", "remainder", "same"],
+      "lessonSteps": [
+        {
+          "id": "q06-s1",
+          "titleVi": "Tìm Ngày đối xứng của năm 2021",
+          "narrationVi": "Số có 8 chữ số kết thúc bằng năm 2021. Để đọc xuôi hay ngược đều giống nhau, 4 chữ số đầu (ngày/tháng) phải là dãy viết ngược của 2021, tức là 1202. Đó chính là ngày 12 tháng 02 năm 2021, hợp lệ! Vậy số cần tìm là 12022021.",
+          "subtitleVi": "2021 đọc ngược thành 1202 → ngày 12/02/2021 → số 12022021.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Xác định số 8 chữ số",
+            "lines": [
+              "• 4 chữ số cuối (năm): 2 0 2 1",
+              "• Đọc ngược lại làm 4 chữ số đầu: 1 2 0 2 (ngày 12/02)",
+              "→ Số đối xứng là: 12022021"
+            ],
+            "highlight": "12/02/2021 là ngày hợp lệ!"
+          }
+        },
+        {
+          "id": "q06-s2",
+          "titleVi": "Tìm số dư khi chia 12022021 cho 11",
+          "narrationVi": "Ta kiểm tra xem 12022021 có chia hết cho 11 không: tổng các chữ số ở vị trí lẻ là 1 + 0 + 2 + 2 = 5; tổng các chữ số ở vị trí chẵn là 2 + 2 + 0 + 1 = 5. Hiệu bằng 5 − 5 = 0 chia hết cho 11! Hoặc chia trực tiếp 12022021 : 11 = 1092911 vừa tròn, dư 0!",
+          "subtitleVi": "12022021 = 11 × 1092911 → số dư là 0.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Số dư khi chia cho 11",
+            "lines": [
+              "Vị trí lẻ: 1 + 0 + 2 + 2 = 5",
+              "Vị trí chẵn: 2 + 2 + 0 + 1 = 5",
+              "12022021 ÷ 11 = 1092911 (dư 0)"
+            ],
+            "highlight": "Đáp án đúng: 0",
+            "badge": "0",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "section": "part2",
+      "kind": "short-answer",
+      "problemType": "combinatorics-logic",
+      "promptEn": "In the figure below, we use a thread to string some black and white pearls into a straight line. Starting from the black pearl marked with an arrow, we move the pearls one by one from left to right. How many pearls must be moved so that the number of black pearls on the left is equal to the number of white pearls on the right?",
+      "promptVi": "Trong hình dưới đây, ta xâu các hạt ngọc đen và trắng trên một sợi dây thẳng. Bắt đầu từ hạt đen được đánh dấu mũi tên, ta lần lượt đẩy từng hạt từ bên trái sang bên phải. Hỏi phải đẩy qua bao nhiêu hạt thì số hạt đen ở bên trái bằng số hạt trắng ở bên phải?",
+      "hintVi": "Đếm ban đầu trước khi đẩy: bên trái có 7 đen, 3 trắng; bên phải có 3 đen, 4 trắng! Mỗi lần đẩy 1 hạt từ trái sang phải, hãy xem số hạt đen bên trái và số hạt trắng bên phải thay đổi thế nào nhé.",
+      "paperTipVi": "Liệt kê các hạt ở cuối dãy bên trái (tính từ mũi tên lùi về trái): Đen, Đen, Trắng, Đen, Đen... Đẩy từng hạt sang phải và đếm lại!",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/imas-de-05-mp-r2-2021/q07-pearls.svg",
+        "altEn": "10 pearls on the left ending with a black pearl marked by an arrow, and 7 pearls on the right",
+        "altVi": "Bên trái có 10 hạt ngọc (mũi tên chỉ hạt thứ 10), bên phải có 7 hạt ngọc",
+        "width": 540,
+        "height": 120
+      },
+      "correctAnswer": "3",
+      "acceptedAnswers": ["3"],
+      "answerUnitVi": "hạt ngọc",
+      "glossaryTerms": ["figure", "equal-to"],
+      "lessonSteps": [
+        {
+          "id": "q07-s1",
+          "titleVi": "Đếm số hạt ban đầu ở hai bên",
+          "narrationVi": "Nhìn hình vẽ: cụm bên trái có 10 hạt gồm 7 hạt đen và 3 hạt trắng. Cụm bên phải có 7 hạt gồm 3 hạt đen và 4 hạt trắng. Ban đầu số hạt đen bên trái là 7, còn số hạt trắng bên phải là 4.",
+          "subtitleVi": "Ban đầu: Trái có 7 Đen (3 Trắng) | Phải có 4 Trắng (3 Đen).",
+          "durationSec": 8,
+          "visual": {
+            "kind": "equation",
+            "title": "Trạng thái ban đầu",
+            "lines": [
+              "Cụm trái (10 hạt): B-B-W-B-W-B-B-W-B-B → 7 Đen, 3 Trắng",
+              "Cụm phải (7 hạt): B-W-B-W-W-B-W → 3 Đen, 4 Trắng"
+            ],
+            "highlight": "Cần: (Số Đen bên trái) = (Số Trắng bên phải)"
+          }
+        },
+        {
+          "id": "q07-s2",
+          "titleVi": "Đẩy lần lượt từng hạt từ mũi tên sang phải",
+          "narrationVi": "Ta đẩy từng hạt từ phải của cụm trái sang cụm phải: Đẩy hạt 1 (Đen): Trái còn 6 Đen, Phải vẫn 4 Trắng. Đẩy hạt 2 (Đen): Trái còn 5 Đen, Phải vẫn 4 Trắng. Đẩy hạt 3 (Trắng): Trái vẫn 5 Đen, còn Phải tăng thêm 1 Trắng thành 5 Trắng! Lúc này 5 Đen bên trái bằng đúng 5 Trắng bên phải. Vậy cần đẩy 3 hạt!",
+          "subtitleVi": "Đẩy 3 hạt (Đen, Đen, Trắng) → Trái: 5 Đen, Phải: 5 Trắng!",
+          "durationSec": 10,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Theo dõi từng bước đẩy",
+            "lines": [
+              "• Sau 1 hạt (Đen): Trái 6 Đen | Phải 4 Trắng",
+              "• Sau 2 hạt (Đen): Trái 5 Đen | Phải 4 Trắng",
+              "• Sau 3 hạt (Trắng): Trái 5 Đen = Phải 5 Trắng!"
+            ],
+            "highlight": "Đáp án đúng: 3",
+            "badge": "3",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "section": "part2",
+      "kind": "short-answer",
+      "problemType": "combinatorics-logic",
+      "promptEn": "There are 3 air conditioning units in John's house and one new air conditioning unit was installed over the summer. However, due to power limitations of his electric meter, if all 4 air conditioners are turned on at the same time, the fuse will overload, so only 3 of them can be turned on at the same time. So, in a 24 hour period over the summer, if 3 air-conditioning units are always turned on, then at least how long is the most used air conditioning unit turned on?",
+      "promptVi": "Nhà John có sẵn 3 máy điều hòa và lắp thêm 1 máy mới trong mùa hè (tổng 4 máy). Do giới hạn công suất đồng hồ điện, cùng một lúc chỉ bật được tối đa 3 máy. Trong suốt 24 giờ, lúc nào cũng có đúng 3 máy điều hòa đang bật. Hỏi máy điều hòa được bật nhiều nhất chạy ít nhất bao nhiêu giờ?",
+      "hintVi": "Tính tổng số giờ-máy hoạt động trong 24 giờ: 24 × 3 = 72 giờ-máy! Để máy chạy nhiều nhất có thời gian ÍT NHẤT có thể, ta phải chia đều 72 giờ này cho cả 4 máy!",
+      "paperTipVi": "Tổng thời gian bật của 4 máy = 24 × 3 = 72 giờ. Chia đều cho 4 máy: 72 ÷ 4 = 18 giờ!",
+      "correctAnswer": "18",
+      "acceptedAnswers": ["18"],
+      "answerUnitVi": "giờ",
+      "glossaryTerms": ["total", "hour", "at-least-not-exceed", "same"],
+      "lessonSteps": [
+        {
+          "id": "q08-s1",
+          "titleVi": "Tính tổng thời gian hoạt động của cả 4 máy",
+          "narrationVi": "Trong suốt 24 giờ, mỗi giờ luôn có 3 máy điều hòa đang chạy. Vậy tổng số giờ hoạt động cộng dồn của cả 4 máy là 24 nhân 3 bằng 72 giờ.",
+          "subtitleVi": "Tổng thời gian bật của 4 máy = 24 × 3 = 72 giờ.",
+          "durationSec": 7,
+          "visual": {
+            "kind": "equation",
+            "title": "Tổng số giờ-máy",
+            "lines": ["24 giờ × 3 máy = 72 (giờ-máy)"],
+            "highlight": "Tổng thời gian 4 máy phải gánh là 72 giờ"
+          }
+        },
+        {
+          "id": "q08-s2",
+          "titleVi": "Chia đều để máy nhiều nhất chạy ít nhất",
+          "narrationVi": "Để máy chạy nhiều nhất có thời gian bật ít nhất có thể, ta chia đều tổng 72 giờ cho cả 4 máy: 72 chia 4 bằng 18 giờ. Thực tế có thể chia 24 giờ thành 4 ca mỗi ca 6 giờ, mỗi ca cho 1 máy nghỉ, khi đó mỗi máy đều chạy đúng 18 giờ! Vậy đáp án là 18.",
+          "subtitleVi": "72 ÷ 4 = 18 giờ (chia 4 ca 6 giờ, mỗi máy nghỉ 1 ca).",
+          "durationSec": 9,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Thời gian ít nhất của máy chạy nhiều nhất",
+            "lines": [
+              "72 ÷ 4 = 18 (giờ)",
+              "Ví dụ đều nhau: mỗi máy chạy 18 giờ và nghỉ 6 giờ"
+            ],
+            "highlight": "Đáp án đúng: 18",
+            "badge": "18",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "section": "part2",
+      "kind": "short-answer",
+      "problemType": "geometry",
+      "promptEn": "The following figure shows five circles that intersect each other in pairs. If each circle has an area of 6 m² and each overlapping area of two intersecting circles is 1 m², then what is the total area, in m², covered by the five circles?",
+      "promptVi": "Hình dưới đây gồm 5 hình tròn cắt nhau thành từng cặp nối thành vòng khép kín. Nếu mỗi hình tròn có diện tích 6 m² và mỗi phần giao nhau của hai hình tròn có diện tích 1 m², hỏi tổng diện tích mặt phẳng được che phủ bởi 5 hình tròn là bao nhiêu m²?",
+      "hintVi": "Nếu cộng diện tích cả 5 hình tròn: 5 × 6 = 30 m², thì các phần giao nhau đã bị đếm 2 lần! Hãy đếm xem trên hình có bao nhiêu phần giao nhau rồi trừ bớt đi nhé.",
+      "paperTipVi": "Có 5 hình tròn xếp thành vòng tròn nên có 5 phần giao nhau (mỗi phần 1 m²). Tổng diện tích che phủ = 5 × 6 - 5 × 1!",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/imas-de-05-mp-r2-2021/q09-five-circles.svg",
+        "altEn": "Five circles intersecting in pairs in a ring",
+        "altVi": "Năm hình tròn giao nhau tạo thành vòng khép kín có 5 phần giao",
+        "width": 260,
+        "height": 240
+      },
+      "correctAnswer": "25",
+      "acceptedAnswers": ["25"],
+      "answerUnitVi": "m²",
+      "glossaryTerms": ["circle", "area", "total", "figure"],
+      "lessonSteps": [
+        {
+          "id": "q09-s1",
+          "titleVi": "Tính tổng diện tích khi chưa trừ phần chồng",
+          "narrationVi": "Mỗi hình tròn có diện tích 6 m², nên 5 hình tròn cộng lại là 5 nhân 6 bằng 30 m². Tuy nhiên, những phần hai hình tròn chồng lên nhau đã bị tính hai lần.",
+          "subtitleVi": "5 × 6 = 30 m² (chưa trừ phần chồng lấp).",
+          "durationSec": 7,
+          "visual": {
+            "kind": "equation",
+            "title": "Tổng diện tích 5 hình tròn",
+            "lines": ["5 × 6 m² = 30 m²"],
+            "highlight": "Mỗi phần giao bị đếm 2 lần → cần trừ đi 1 lần"
+          }
+        },
+        {
+          "id": "q09-s2",
+          "titleVi": "Trừ đi 5 phần giao nhau",
+          "narrationVi": "Quan sát hình vẽ: 5 hình tròn xếp thành một vòng có đúng 5 miền giao nhau (mỗi miền diện tích 1 m²). Do đó ta trừ đi 5 nhân 1 bằng 5 m², còn lại 30 − 5 = 25 m²!",
+          "subtitleVi": "30 − 5 × 1 = 25 m².",
+          "durationSec": 7,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Tổng diện tích che phủ",
+            "lines": ["30 − (5 × 1) = 25 (m²)"],
+            "highlight": "Đáp án đúng: 25",
+            "badge": "25",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "section": "part2",
+      "kind": "short-answer",
+      "problemType": "geometry",
+      "promptEn": "The following figure is made up of some number of identical unit squares. Now, Alex wants to form a bigger square by attaching unit squares on the figure (without changing the current figure). At least how many unit squares must he use in order to do so?",
+      "promptVi": "Hình dưới đây được ghép từ một số ô vuông đơn vị giống nhau. Alex muốn gắn thêm các ô vuông đơn vị vào hình (giữ nguyên phần hình hiện có) để tạo thành một hình vuông lớn hơn. Hỏi Alex phải dùng thêm ít nhất bao nhiêu ô vuông đơn vị?",
+      "hintVi": "Bước 1: Đếm chiều rộng (số cột) và chiều cao (số hàng) của hình hiện tại để tìm cạnh hình vuông nhỏ nhất có thể bao trọn hình này! Bước 2: Đếm số ô đã có rồi lấy (cạnh × cạnh) trừ đi số ô đã có nhé.",
+      "paperTipVi": "Hình hiện tại rộng 9 ô (cột 1 đến 9) và cao 6 ô (hàng 1 đến 6) ⇒ hình vuông nhỏ nhất bao trọn được nó là hình vuông 9 × 9 = 81 ô! Đếm cẩn thận số ô có sẵn (32 ô) rồi lấy 81 - 32.",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/imas-de-05-mp-r2-2021/q10-unit-squares.svg",
+        "altEn": "Polyomino of 32 unit squares spanning 9 columns and 6 rows",
+        "altVi": "Hình ghép từ 32 ô vuông đơn vị trải rộng 9 cột và 6 hàng",
+        "width": 320,
+        "height": 220
+      },
+      "correctAnswer": "49",
+      "acceptedAnswers": ["49"],
+      "answerUnitVi": "ô vuông",
+      "glossaryTerms": ["square", "figure", "same", "at-least-not-exceed"],
+      "lessonSteps": [
+        {
+          "id": "q10-s1",
+          "titleVi": "Tìm kích thước hình vuông lớn nhỏ nhất",
+          "narrationVi": "Ta đếm bề ngang từ trái sang phải của hình có 9 cột ô vuông, và bề dọc từ trên xuống dưới có 6 hàng ô vuông. Vì không được xê dịch hay bỏ bớt hình cũ, hình vuông lớn bao trọn được hình này phải có cạnh ít nhất là 9 ô, tức là kích thước 9 × 9 = 81 ô vuông.",
+          "subtitleVi": "Hình rộng 9 cột, cao 6 hàng → hình vuông nhỏ nhất là 9 × 9 = 81 ô.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Xác định cạnh hình vuông",
+            "lines": [
+              "• Chiều rộng hình hiện có: 9 ô",
+              "• Chiều cao hình hiện có: 6 ô",
+              "• Cạnh hình vuông nhỏ nhất ≥ 9 → chọn hình vuông 9 × 9 = 81 ô"
+            ],
+            "highlight": "Tổng số ô của hình vuông lớn = 81 ô"
+          }
+        },
+        {
+          "id": "q10-s2",
+          "titleVi": "Đếm số ô có sẵn và tính số ô cần thêm",
+          "narrationVi": "Ta đếm số ô vuông đã có theo từng hàng từ trên xuống dưới: hàng 1 có 2 ô, hàng 2 có 7 ô, hàng 3 có 7 ô, hàng 4 có 9 ô, hàng 5 có 5 ô, hàng 6 có 2 ô. Tổng cộng đã có 2 + 7 + 7 + 9 + 5 + 2 = 32 ô. Vậy số ô cần gắn thêm ít nhất là 81 − 32 = 49 ô vuông!",
+          "subtitleVi": "Đã có 32 ô → cần thêm 81 − 32 = 49 ô vuông.",
+          "durationSec": 10,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Số ô cần gắn thêm ít nhất",
+            "lines": [
+              "Số ô đã có: 2 + 7 + 7 + 9 + 5 + 2 = 32 ô",
+              "Số ô cần thêm: 81 − 32 = 49 ô"
+            ],
+            "highlight": "Đáp án đúng: 49",
+            "badge": "49",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "section": "part2",
+      "kind": "short-answer",
+      "problemType": "patterns",
+      "promptEn": "Using some number of black and white balls of the same size, we arrange the figures as shown in the diagram below. If Figure 1 uses 8 balls, Figure 2 uses 13 balls, Figure 3 uses 20 balls and so on. How many balls are there in Figure 10?",
+      "promptVi": "Dùng các quả bóng đen và trắng cùng kích thước để xếp thành các hình theo quy luật dưới đây. Biết Hình 1 dùng 8 quả, Hình 2 dùng 13 quả, Hình 3 dùng 20 quả,... Hỏi Hình 10 có tất cả bao nhiêu quả bóng?",
+      "hintVi": "Hãy viết ra hiệu giữa các hình liên tiếp: từ 8 lên 13 (+5), từ 13 lên 20 (+7), từ 20 lên 29 (+9)... Hoặc nhìn xem: 8 = 2² + 4, 13 = 3² + 4, 20 = 4² + 4, 29 = 5² + 4!",
+      "paperTipVi": "Cách 1: Cộng dần +5, +7, +9, +11, +13, +15, +17, +19, +21! Cách 2: Hình n có (n + 1)² + 4 quả bóng!",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/imas-de-05-mp-r2-2021/q11-ball-pattern.svg",
+        "altEn": "Ball patterns Figure 1 (8), Figure 2 (13), Figure 3 (20), Figure 4 (29)",
+        "altVi": "Quy luật xếp bóng: Hình 1 (8 quả), Hình 2 (13 quả), Hình 3 (20 quả), Hình 4 (29 quả)",
+        "width": 580,
+        "height": 220
+      },
+      "correctAnswer": "125",
+      "acceptedAnswers": ["125"],
+      "answerUnitVi": "quả bóng",
+      "glossaryTerms": ["figure", "pattern", "same", "shown"],
+      "lessonSteps": [
+        {
+          "id": "q11-s1",
+          "titleVi": "Tìm quy luật tăng thêm giữa các hình",
+          "narrationVi": "Quan sát số bóng của 4 hình đầu: Hình 1 có 8 quả, Hình 2 có 13 quả (tăng 5), Hình 3 có 20 quả (tăng 7), Hình 4 có 29 quả (tăng 9). Quy luật còn đẹp hơn nữa: 8 = 2×2 + 4, 13 = 3×3 + 4, 20 = 4×4 + 4, 29 = 5×5 + 4!",
+          "subtitleVi": "Hình n có (n + 1) × (n + 1) + 4 quả bóng (hoặc tăng +5, +7, +9, ...).",
+          "durationSec": 9,
+          "visual": {
+            "kind": "equation",
+            "title": "Hai cách nhìn quy luật",
+            "lines": [
+              "Hình 1: 8 = 2² + 4",
+              "Hình 2: 13 = 3² + 4 (+5)",
+              "Hình 3: 20 = 4² + 4 (+7)",
+              "Hình 4: 29 = 5² + 4 (+9)"
+            ],
+            "highlight": "Hình 10 ứng với 11² + 4"
+          }
+        },
+        {
+          "id": "q11-s2",
+          "titleVi": "Tính số bóng ở Hình 10",
+          "narrationVi": "Áp dụng công thức với Hình 10: (10 + 1) nhân (10 + 1) cộng 4 = 11 nhân 11 cộng 4 = 121 + 4 = 125 quả bóng! Kiểm tra bằng cách cộng dồn 8 + 5 + 7 + 9 + 11 + 13 + 15 + 17 + 19 + 21 cũng đúng bằng 125!",
+          "subtitleVi": "11 × 11 + 4 = 125 quả bóng.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Số bóng của Hình 10",
+            "lines": ["11 × 11 + 4 = 121 + 4 = 125"],
+            "highlight": "Đáp án đúng: 125",
+            "badge": "125",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "section": "part2",
+      "kind": "short-answer",
+      "problemType": "combinatorics-logic",
+      "promptEn": "The diagram below shows seven rooms that are numbered from 1 to 7 such that each room has a door connected to any of its adjacent rooms. Starting from room 1, our goal is to reach room 7, by passing through other rooms. If you can only move to a room with the larger number, then how many different routes are there?",
+      "promptVi": "Sơ đồ dưới đây gồm 7 căn phòng đánh số từ 1 đến 7, hai phòng kề nhau bất kỳ đều có cửa thông sang nhau. Xuất phát từ phòng 1, ta cần đi tới phòng 7. Nếu chỉ được phép bước sang phòng có số LỚN HƠN, hỏi có tất cả bao nhiêu đường đi khác nhau?",
+      "hintVi": "Dùng phương pháp đánh số đường đi (cộng số cách) từ phòng 1 lên dần 2, 3, 4, 5, 6, 7! Vì mỗi phòng k chỉ đi tới từ các phòng liền kề nhỏ hơn nó là (k - 1) và (k - 2), số cách tới phòng k chính bằng tổng số cách của 2 phòng trước đó (dãy Fibonacci)!",
+      "paperTipVi": "Ghi ngay số cách vào từng phòng: Phòng 1 = 1; Phòng 2 = 1; Phòng 3 = 1+1 = 2; Phòng 4 = 1+2 = 3; cứ thế cộng tới phòng 7!",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/imas-de-05-mp-r2-2021/q12-seven-rooms.svg",
+        "altEn": "Seven numbered rooms 1 to 7 connected by doors to adjacent rooms",
+        "altVi": "Sơ đồ 7 phòng đánh số từ 1 đến 7 có cửa nối các phòng kề nhau",
+        "width": 380,
+        "height": 170
+      },
+      "correctAnswer": "13",
+      "acceptedAnswers": ["13"],
+      "answerUnitVi": "đường đi",
+      "glossaryTerms": ["reach", "largest", "shown"],
+      "lessonSteps": [
+        {
+          "id": "q12-s1",
+          "titleVi": "Tìm các phòng có thể bước vào mỗi phòng",
+          "narrationVi": "Nhìn sơ đồ: từ phòng 1 có cửa sang 2 và 3. Từ phòng 2 có cửa sang 3 và 4. Nói chung để tới phòng k (từ 3 trở đi), ta chỉ có thể đi từ phòng (k − 1) hoặc phòng (k − 2) vì chỉ được đi sang số lớn hơn.",
+          "subtitleVi": "Mỗi phòng k (k ≥ 3) nhận đường đi từ phòng (k − 1) và (k − 2).",
+          "durationSec": 8,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Quy tắc cộng số đường đi",
+            "lines": [
+              "• Phòng 1 (xuất phát): 1 cách",
+              "• Phòng 2 (chỉ từ 1): 1 cách",
+              "• Phòng 3 (từ 1 hoặc 2): 1 + 1 = 2 cách"
+            ],
+            "highlight": "Số cách(k) = Số cách(k − 1) + Số cách(k − 2)"
+          }
+        },
+        {
+          "id": "q12-s2",
+          "titleVi": "Tính tiếp đến phòng 7",
+          "narrationVi": "Ta tính lần lượt: phòng 4 có 1 + 2 = 3 cách; phòng 5 có 2 + 3 = 5 cách; phòng 6 có 3 + 5 = 8 cách; và phòng 7 có 5 + 8 = 13 đường đi khác nhau!",
+          "subtitleVi": "1, 1, 2, 3, 5, 8, 13 → Phòng 7 có 13 đường đi.",
+          "durationSec": 7,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Số đường đi tới phòng 7",
+            "lines": [
+              "Phòng 4: 1 + 2 = 3 • Phòng 5: 2 + 3 = 5",
+              "Phòng 6: 3 + 5 = 8 • Phòng 7: 5 + 8 = 13"
+            ],
+            "highlight": "Đáp án đúng: 13",
+            "badge": "13",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "section": "part2",
+      "kind": "short-answer",
+      "inputType": "text",
+      "problemType": "combinatorics-logic",
+      "promptEn": "Fill in the letters a, b, c, d and e in each of the cells of the 5×5 table shown below such that each letter appears exactly once in each row and column. What letter should be placed in the cell where the \"☆\" is located?",
+      "promptVi": "Điền các chữ cái a, b, c, d và e vào các ô của bảng 5×5 dưới đây sao cho mỗi chữ cái xuất hiện đúng một lần ở mỗi hàng và mỗi cột. Hỏi chữ cái nào phải điền vào ô có dấu \"☆\"?",
+      "hintVi": "Xét giao điểm Hàng 1 – Cột 3 trước: Hàng 1 đã có a, b; Cột 3 đã có d, e ⇒ ô đó bắt buộc là c! Tiếp tục suy luận cho Hàng 1, Cột 3, Hàng 5 và Cột 2 nhé.",
+      "paperTipVi": "Điền từng ô chắc chắn (chỉ còn 1 khả năng) ra nháp: (Hàng 1, Cột 3) = c → (Hàng 2, Cột 3) = b → (Hàng 5, Cột 3) = a → (Hàng 5, Cột 1) = c → (Hàng 2, Cột 2) = c!",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/imas-de-05-mp-r2-2021/q13-latin-square.svg",
+        "altEn": "5 by 5 Latin square puzzle with a, b, d, e and star",
+        "altVi": "Bảng 5x5 điền 5 chữ cái a, b, c, d, e với ô dấu sao ở hàng 3 cột 2",
+        "width": 240,
+        "height": 240
+      },
+      "correctAnswer": "a",
+      "acceptedAnswers": ["a", "A"],
+      "answerPlaceholder": "Nhập 1 chữ cái (a–e)",
+      "glossaryTerms": ["table", "row", "exactly"],
+      "lessonSteps": [
+        {
+          "id": "q13-s1",
+          "titleVi": "Tìm các ô bắt buộc ở Hàng 1 và Cột 3",
+          "narrationVi": "Xét ô Hàng 1 Cột 3: Hàng 1 đã có a và b; Cột 3 đã có d và e. Vậy ô Hàng 1 Cột 3 bắt buộc là c! Tiếp đó ở Hàng 1, hai ô cuối thiếu d và e, mà Cột 5 đã có d nên Hàng 1 là a, b, c, d, e. Ở Cột 3 đã có c, d, e nên Hàng 2 Cột 3 không thể là a (Hàng 2 đã có a) vậy phải là b, suy ra Hàng 5 Cột 3 là a.",
+          "subtitleVi": "(H1,C3)=c, (H1,C4)=d, (H1,C5)=e, (H2,C3)=b, (H5,C3)=a.",
+          "durationSec": 11,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Suy luận chuỗi ô duy nhất",
+            "lines": [
+              "1) Ô (H1, C3): né a, b (H1) và d, e (C3) → bắt buộc là c",
+              "2) Ô (H1, C5): né d (C5) → (H1, C4) = d, (H1, C5) = e",
+              "3) Cột 3 thiếu a, b: vì H2 đã có a → (H2, C3) = b, (H5, C3) = a"
+            ],
+            "highlight": "Đã giải trọn vẹn Hàng 1 và Cột 3!"
+          }
+        },
+        {
+          "id": "q13-s2",
+          "titleVi": "Suy ra chữ cái tại ô ☆ (Hàng 3, Cột 2)",
+          "narrationVi": "Ở Hàng 5, đã có e, a, d và Cột 1 có a, b nên ô (Hàng 5, Cột 1) bắt buộc là c! Giờ nhìn Cột 2: đã có b (Hàng 1) và e (Hàng 5). Ô (Hàng 2, Cột 2) không thể là a hay b (Hàng 2 đã có a, b), cũng không thể là d? Khoan: ở Cột 1 đã có a, b, c và Hàng 3 có d nên (Hàng 2, Cột 1) = d! Vì Hàng 2 đã có d, a, b nên (Hàng 2, Cột 2) bắt buộc là c! Vậy ở Cột 2 chỉ còn ☆ (Hàng 3) và ô Hàng 4 cho hai chữ a và d. Vì Hàng 3 đã có d nên ☆ = a!",
+          "subtitleVi": "(H2,C1)=d → (H2,C2)=c → tại Cột 2, ☆ né d (H3) nên ☆ = a.",
+          "durationSec": 12,
+          "visual": {
+            "kind": "diagram",
+            "title": "Bảng 5×5 hoàn chỉnh duy nhất",
+            "diagram": {
+              "type": "table",
+              "headers": ["C1", "C2", "C3", "C4", "C5"],
+              "rows": [
+                ["a", "b", "c", "d", "e"],
+                ["d", "c", "b", "e", "a"],
+                ["e", "a (☆)", "d", "c", "b"],
+                ["b", "d", "e", "a", "c"],
+                ["c", "e", "a", "b", "d"]
+              ],
+              "highlightCells": [[2, 1]],
+              "captionVi": "Ô ☆ (Hàng 3, Cột 2) là chữ a"
+            }
+          }
+        },
+        {
+          "id": "q13-s3",
+          "titleVi": "Chốt đáp án",
+          "narrationVi": "Như vậy chữ cái cần điền vào ô có dấu sao là chữ a!",
+          "subtitleVi": "Đáp án đúng: a.",
+          "durationSec": 4,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Chữ cái tại ô ☆",
+            "lines": ["Hàng 3, Cột 2 = a"],
+            "highlight": "Đáp án đúng: a",
+            "badge": "a",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "section": "part3",
+      "kind": "short-answer",
+      "problemType": "number-sense",
+      "promptEn": "If 2021 is expressed as a sum of 100 prime numbers, where the largest prime number used must be as small as possible, then what is the smallest possible value of the largest prime number among these 100 prime numbers? Give an example that satisfies these conditions.",
+      "promptVi": "Nếu viết số 2021 thành tổng của 100 số nguyên tố sao cho số nguyên tố lớn nhất được dùng có giá trị nhỏ nhất có thể, hỏi giá trị nhỏ nhất của số nguyên tố lớn nhất đó là bao nhiêu? Hãy nêu một ví dụ thỏa mãn điều kiện (nhập con số giá trị nhỏ nhất đó vào ô đáp án).",
+      "hintVi": "Bước 1: Trung bình cộng của 100 số là 2021 ÷ 100 = 20,21 ⇒ số lớn nhất chắc chắn phải ≥ 21! Số nguyên tố nhỏ nhất ≥ 21 là số nào? (Số 23!). Bước 2: Kiểm tra tính chẵn lẻ xem có ghép được 100 số nguyên tố ≤ 23 có tổng bằng 2021 không (nhớ có số 2 là số nguyên tố chẵn duy nhất nhé!).",
+      "paperTipVi": "Chứng minh: Số lớn nhất ≥ 21 → nhỏ nhất có thể là 23. Để tổng 100 số bằng 2021 (số lẻ), cần số lượng lẻ các số 2 (chẵn). Thử 1 số 2: còn 99 số lẻ có tổng 2019!",
+      "correctAnswer": "23",
+      "acceptedAnswers": ["23"],
+      "glossaryTerms": ["sum", "largest", "smallest", "value"],
+      "lessonSteps": [
+        {
+          "id": "q14-s1",
+          "titleVi": "Bước 1: Chứng minh số lớn nhất không thể nhỏ hơn 23",
+          "narrationVi": "Tổng của 100 số nguyên tố bằng 2021, suy ra trung bình cộng của chúng là 20,21. Vì vậy trong 100 số đó chắc chắn phải có ít nhất một số lớn hơn hoặc bằng 21. Các số nguyên tố nhỏ hơn 21 chỉ đến 19 (nếu tất cả đều nhỏ hơn hoặc bằng 19 thì tổng tối đa chỉ là 19 × 100 = 1900 < 2021). Số nguyên tố đầu tiên lớn hơn hoặc bằng 21 là 23!",
+          "subtitleVi": "Nếu mọi số ≤ 19 thì tổng ≤ 1900 < 2021 → số lớn nhất ≥ 23.",
+          "durationSec": 10,
+          "visual": {
+            "kind": "equation",
+            "title": "Đánh giá cận dưới",
+            "lines": [
+              "Nếu mọi số ≤ 19: tổng tối đa = 100 × 19 = 1900 < 2021 (Vô lý!)",
+              "Số nguyên tố kế tiếp sau 19 là 23",
+              "→ Số nguyên tố lớn nhất phải ≥ 23"
+            ],
+            "highlight": "Giá trị nhỏ nhất có thể thử là 23"
+          }
+        },
+        {
+          "id": "q14-s2",
+          "titleVi": "Bước 2: Xét tính chẵn lẻ và dựng ví dụ bằng 2021",
+          "narrationVi": "Bây giờ ta chứng minh 23 làm được! Vì 2021 là số lẻ mà ta cộng 100 số (số chẵn các số), nên không thể dùng toàn số nguyên tố lẻ (tổng 100 số lẻ sẽ ra chẵn). Do đó ta phải dùng số nguyên tố chẵn duy nhất là 2 với số lượng lẻ, ví dụ dùng đúng 1 số 2. Còn lại 99 số nguyên tố lẻ có tổng 2021 − 2 = 2019. Ta lấy 56 số 23 và 43 số 17: 56 × 23 + 43 × 17 = 1288 + 731 = 2019!",
+          "subtitleVi": "Ví dụ: 1 × 2 + 43 × 17 + 56 × 23 = 2 + 731 + 1288 = 2021 (đủ 100 số).",
+          "durationSec": 12,
+          "visual": {
+            "kind": "callout",
+            "title": "Cách xây dựng ví dụ đẹp mắt",
+            "lines": [
+              "• Chọn 1 số 2 (để tổng 100 số thành số lẻ)",
+              "• Còn 99 số lẻ có tổng = 2021 − 2 = 2019",
+              "• Thử ghép từ 17 và 23: (2019 − 99×17) ÷ (23 − 17) = 336 ÷ 6 = 56 số 23",
+              "• Còn lại 99 − 56 = 43 số 17",
+              "• Kiểm tra: 1 + 43 + 56 = 100 số | 2 + 43×17 + 56×23 = 2021!"
+            ],
+            "highlight": "Còn nhiều ví dụ khác (như 1×2 + 12×3 + 1×5 + 86×23 = 2021)",
+            "tone": "tip"
+          }
+        },
+        {
+          "id": "q14-s3",
+          "titleVi": "Chốt đáp án",
+          "narrationVi": "Vậy giá trị nhỏ nhất có thể của số nguyên tố lớn nhất là 23!",
+          "subtitleVi": "Đáp án đúng: 23.",
+          "durationSec": 4,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết quả bài toán",
+            "lines": [
+              "Số nguyên tố lớn nhất nhỏ nhất có thể: 23",
+              "Ví dụ: một số 2, 43 số 17 và 56 số 23"
+            ],
+            "highlight": "Đáp án đúng: 23",
+            "badge": "23",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "section": "part3",
+      "kind": "short-answer",
+      "problemType": "geometry",
+      "promptEn": "The two figures below are composed of small equilateral triangles of the same size. We want to put several pieces of the parallelogram cardboard (which can be rotated or flipped that is shown on the left) into the equilateral triangle grid that is shown on the right without overlapping each other. The sides of these parallelogram cardboards are required to be placed along the grid lines of the equilateral triangle grid and cannot exceed the sides of it. What is the maximum number of pieces of parallelogram cardboard that can be placed into the triangular grid? Justify your answer and show one way to place the cardboards.",
+      "promptVi": "Hai hình dưới đây đều được ghép từ các tam giác đều nhỏ bằng nhau. Ta muốn đặt nhiều mảnh bìa hình bình hành (như hình bên trái, có thể xoay hoặc lật) vào trong lưới tam giác đều bên phải sao cho các mảnh không chồng lên nhau, cạnh của mảnh bìa nằm dọc theo đường lưới và không tràn ra ngoài. Hỏi đặt được tối đa bao nhiêu mảnh bìa hình bình hành? Giải thích và chỉ ra một cách xếp.",
+      "hintVi": "Tuyệt chiêu đếm tam giác hướng lên (▲) và tam giác hướng xuống (▼)! Lưới tam giác cạnh 7 có 28 tam giác ▲ và 21 tam giác ▼. Mỗi mảnh hình bình hành luôn phủ ĐÚNG 2 tam giác ▲ và 2 tam giác ▼! Vậy tối đa chỉ đặt được 21 ÷ 2 = 10 mảnh (dư 1 tam giác ▼)!",
+      "paperTipVi": "Đếm theo từng hàng từ đỉnh xuống: tam giác ngược ▼ có 0 + 1 + 2 + 3 + 4 + 5 + 6 = 21 cái. Mỗi mảnh chứa đúng 2 tam giác ▼ ⇒ tối đa 10 mảnh! Sau đó tự vẽ cách xếp 10 mảnh trên lưới nhé.",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/imas-de-05-mp-r2-2021/q15-triangle-grid.svg",
+        "altEn": "4-triangle parallelogram cardboard and side-7 equilateral triangle grid",
+        "altVi": "Mảnh bìa hình bình hành 4 tam giác nhỏ và lưới tam giác đều cạnh 7",
+        "width": 420,
+        "height": 260
+      },
+      "correctAnswer": "10",
+      "acceptedAnswers": ["10"],
+      "answerUnitVi": "mảnh hình bình hành",
+      "glossaryTerms": ["equilateral", "triangle", "parallelogram", "figure", "same", "at-least-not-exceed"],
+      "lessonSteps": [
+        {
+          "id": "q15-s1",
+          "titleVi": "Bước 1: Tô màu xen kẽ (▲ hướng lên và ▼ hướng xuống)",
+          "narrationVi": "Nếu chỉ đếm tổng số tam giác nhỏ là 49 chia 4 thì ta dễ bị lừa là đặt được 12 mảnh! Bí quyết là hãy phân biệt tam giác đỉnh hướng LÊN (▲) và tam giác đỉnh hướng XUỐNG (▼). Mỗi mảnh hình bình hành dù xoay kiểu nào cũng phủ đúng 2 tam giác ▲ và 2 tam giác ▼. Trong lưới cạnh 7, số tam giác hướng xuống ▼ từ hàng 1 đến hàng 7 là 0 + 1 + 2 + 3 + 4 + 5 + 6 = 21 tam giác ▼.",
+          "subtitleVi": "Có 21 tam giác ▼; mỗi mảnh cần 2 tam giác ▼ → tối đa 21 ÷ 2 = 10 mảnh!",
+          "durationSec": 12,
+          "visual": {
+            "kind": "equation",
+            "title": "Chứng minh không thể quá 10 mảnh",
+            "lines": [
+              "• Số tam giác ▲ = 1 + 2 + 3 + 4 + 5 + 6 + 7 = 28",
+              "• Số tam giác ▼ = 0 + 1 + 2 + 3 + 4 + 5 + 6 = 21",
+              "• Mỗi mảnh bình hành luôn phủ: 2 ▲ + 2 ▼",
+              "→ Số mảnh tối đa ≤ 21 ÷ 2 = 10 (dư 1 tam giác ▼)"
+            ],
+            "highlight": "Không thể đặt quá 10 mảnh (chứng minh chặt chẽ!)"
+          }
+        },
+        {
+          "id": "q15-s2",
+          "titleVi": "Bước 2: Chỉ ra một cách xếp đủ 10 mảnh",
+          "narrationVi": "Bây giờ ta chỉ ra một cách đặt cụ thể đủ 10 mảnh không chồng lấn như hình minh họa: đặt 8 mảnh nghiêng song song cạnh trái phủ từ đỉnh xuống, thêm 1 mảnh nghiêng bên phải và 1 mảnh nằm ngang ở đáy cuối cùng. Cả 10 mảnh đều nằm trọn bên trong lưới và không đè lên nhau!",
+          "subtitleVi": "Hình vẽ minh họa cách đặt hợp lệ đúng 10 mảnh hình bình hành.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "diagram",
+            "title": "Một cách xếp đạt tối đa 10 mảnh",
+            "diagram": {
+              "type": "svg",
+              "src": "/diagrams/imas-de-05-mp-r2-2021/q15-triangle-solution.svg",
+              "altEn": "Packing of 10 parallelogram pieces into the side-7 triangle grid",
+              "altVi": "Cách xếp 10 mảnh hình bình hành không chồng lấn vào lưới tam giác cạnh 7",
+              "width": 320,
+              "height": 260
+            }
+          }
+        },
+        {
+          "id": "q15-s3",
+          "titleVi": "Chốt đáp án",
+          "narrationVi": "Vì vừa chứng minh được không thể vượt quá 10 mảnh, lại vừa xếp được đúng 10 mảnh, nên đáp án tối đa là 10 mảnh!",
+          "subtitleVi": "Đáp án đúng: 10.",
+          "durationSec": 5,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Số mảnh tối đa đặt được",
+            "lines": ["Tối đa 10 mảnh (chứng minh qua 21 tam giác ▼ + hình xếp cụ thể)"],
+            "highlight": "Đáp án đúng: 10",
+            "badge": "10",
+            "tone": "success"
+          }
+        }
+      ]
+    }
+  ]
+}

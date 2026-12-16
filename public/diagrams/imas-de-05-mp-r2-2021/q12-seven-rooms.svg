@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 170" width="380" height="170" role="img" aria-label="Seven rooms numbered 1 to 7 connected by doors">
+  <rect width="380" height="170" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <!-- Top row: rooms 2, 4, 6 (y: 25..85; x: 75..155, 155..235, 235..315) -->
+  <!-- Bottom row: rooms 1, 3, 5, 7 (y: 85..145; x: 35..115, 115..195, 195..275, 275..355) -->
+  <g fill="#f8fafc" stroke="#0f172a" stroke-width="2">
+    <rect x="75" y="25" width="80" height="60"/>
+    <rect x="155" y="25" width="80" height="60"/>
+    <rect x="235" y="25" width="80" height="60"/>
+    <rect x="35" y="85" width="80" height="60"/>
+    <rect x="115" y="85" width="80" height="60"/>
+    <rect x="195" y="85" width="80" height="60"/>
+    <rect x="275" y="85" width="80" height="60"/>
+  </g>
+  <!-- Doors (white gap + angled door leaf) -->
+  <!-- Horizontal doors: 2-4 (x=155,y=55), 4-6 (x=235,y=55), 1-3 (x=115,y=115), 3-5 (x=195,y=115), 5-7 (x=275,y=115) -->
+  <g stroke="#ffffff" stroke-width="4">
+    <line x1="155" y1="45" x2="155" y2="65"/>
+    <line x1="235" y1="45" x2="235" y2="65"/>
+    <line x1="115" y1="105" x2="115" y2="125"/>
+    <line x1="195" y1="105" x2="195" y2="125"/>
+    <line x1="275" y1="105" x2="275" y2="125"/>
+    <!-- Vertical doors between rows (y=85): 1-2 (x=95), 2-3 (x=135), 3-4 (x=175), 4-5 (x=215), 5-6 (x=255), 6-7 (x=295) -->
+    <line x1="85" y1="85" x2="105" y2="85"/>
+    <line x1="125" y1="85" x2="145" y2="85"/>
+    <line x1="165" y1="85" x2="185" y2="85"/>
+    <line x1="205" y1="85" x2="225" y2="85"/>
+    <line x1="245" y1="85" x2="265" y2="85"/>
+    <line x1="285" y1="85" x2="305" y2="85"/>
+  </g>
+  <g stroke="#0284c7" stroke-width="2" stroke-linecap="round">
+    <line x1="155" y1="45" x2="165" y2="33"/>
+    <line x1="235" y1="45" x2="245" y2="33"/>
+    <line x1="115" y1="125" x2="105" y2="137"/>
+    <line x1="195" y1="125" x2="185" y2="137"/>
+    <line x1="275" y1="125" x2="265" y2="137"/>
+    <line x1="85" y1="85" x2="97" y2="73"/>
+    <line x1="125" y1="85" x2="137" y2="97"/>
+    <line x1="165" y1="85" x2="177" y2="73"/>
+    <line x1="205" y1="85" x2="217" y2="97"/>
+    <line x1="245" y1="85" x2="257" y2="73"/>
+    <line x1="285" y1="85" x2="297" y2="97"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="18" font-weight="800" font-style="italic" fill="#0f172a" text-anchor="middle" dominant-baseline="central">
+    <text x="115" y="55">2</text>
+    <text x="195" y="55">4</text>
+    <text x="275" y="55">6</text>
+    <text x="75" y="115">1</text>
+    <text x="155" y="115">3</text>
+    <text x="235" y="115">5</text>
+    <text x="315" y="115">7</text>
+  </g>
+</svg>

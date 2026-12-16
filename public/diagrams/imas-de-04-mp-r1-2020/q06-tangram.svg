@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" width="360" height="240" role="img" aria-label="Tangram rabbit figure made of 5 triangles and 2 quadrilaterals">
+  <rect width="360" height="240" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <g stroke="#1e293b" stroke-width="2" stroke-linejoin="round" fill="#f8fafc">
+    <!-- Tail: Parallelogram on far left (quadrilateral 1) -->
+    <polygon points="56,174 56,204 86,174 86,144" fill="#e0f2fe"/>
+    <!-- Body Left: Large triangle 1 (vertical left leg, horizontal top, diagonal) -->
+    <polygon points="86,144 170,144 86,228" fill="#fef3c7"/>
+    <!-- Body Right: Large triangle 2 (attached along diagonal, horizontal bottom? wait: right-angle at top-right) -->
+    <polygon points="170,144 86,228 170,228" fill="#fde68a"/>
+    <!-- Chest: Medium triangle (pointing right/down, attached on right of body) -->
+    <polygon points="170,144 212,186 170,186" fill="#dcfce7"/>
+    <!-- Head: Square (quadrilateral 2) -->
+    <polygon points="170,102 212,102 212,144 170,144" fill="#e0e7ff"/>
+    <!-- Left Ear: Small triangle 1 -->
+    <polygon points="170,60 212,60 212,102" fill="#fce7f3"/>
+    <!-- Right Ear: Small triangle 2 -->
+    <polygon points="212,102 233,72 254,102" fill="#fce7f3"/>
+  </g>
+</svg>

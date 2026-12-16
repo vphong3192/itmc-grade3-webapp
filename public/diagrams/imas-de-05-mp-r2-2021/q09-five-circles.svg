@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 240" width="260" height="240" role="img" aria-label="Five circles intersecting pairwise in a ring">
+  <rect width="260" height="240" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <!-- 5 circles arranged on a pentagon of radius 46 around (130, 122), each circle r=46?
+       Wait: if ring radius R_ring = 48 and circle radius r = 46:
+       Adjacent circle distance = 2 * 48 * sin(36) = 56.4 < 2*46 = 92 (overlaps adjacent!)
+       Non-adjacent distance = 2 * 48 * sin(72) = 91.3 < 92 (just touches!). Make R_ring=52, r=44 -> adj dist = 61.1 < 88, non-adj dist = 98.9 > 88 (only pairwise adjacent overlaps, zero triple overlaps!).
+       5 vertices starting at -90 deg:
+       0: (130, 70)
+       1: (130 + 52*0.951, 122 - 52*0.309) = (179.5, 105.9)
+       2: (130 + 52*0.588, 122 + 52*0.809) = (160.6, 164.1)
+       3: (130 - 52*0.588, 122 + 52*0.809) = (99.4, 164.1)
+       4: (130 - 52*0.951, 122 - 52*0.309) = (80.5, 105.9)
+  -->
+  <g fill="#bae6fd" fill-opacity="0.22" stroke="#0f172a" stroke-width="1.8">
+    <circle cx="130" cy="70" r="44"/>
+    <circle cx="179.5" cy="105.9" r="44"/>
+    <circle cx="160.6" cy="164.1" r="44"/>
+    <circle cx="99.4" cy="164.1" r="44"/>
+    <circle cx="80.5" cy="105.9" r="44"/>
+  </g>
+</svg>

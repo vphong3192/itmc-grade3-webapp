@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 220" width="580" height="220" role="img" aria-label="Ball patterns Figure 1 (8 balls), Figure 2 (13 balls), Figure 3 (20 balls), Figure 4 (29 balls)">
+  <rect width="580" height="220" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <!-- r=7, dx=14, dy=12.2 -->
+  <!-- Figure 1 (center x=62, Row A at y=74: 3W, Row B y=86.2: 2W, Row C y=98.4: B W B) -->
+  <g stroke="#0f172a" stroke-width="1.4">
+    <circle cx="48" cy="74" r="6.8" fill="#ffffff"/>
+    <circle cx="62" cy="74" r="6.8" fill="#ffffff"/>
+    <circle cx="76" cy="74" r="6.8" fill="#ffffff"/>
+    <circle cx="55" cy="86.2" r="6.8" fill="#ffffff"/>
+    <circle cx="69" cy="86.2" r="6.8" fill="#ffffff"/>
+    <circle cx="48" cy="98.4" r="6.8" fill="#0f172a"/>
+    <circle cx="62" cy="98.4" r="6.8" fill="#ffffff"/>
+    <circle cx="76" cy="98.4" r="6.8" fill="#0f172a"/>
+  </g>
+  <text x="62" y="198" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#334155">Figure 1</text>
+
+  <!-- Figure 2 (center x=162: 1B at y=61.8; Row A y=74: 4W; Row B y=86.2: 3W; Row C y=98.4: B W W B; 1W at y=110.6) -->
+  <g stroke="#0f172a" stroke-width="1.4">
+    <circle cx="162" cy="61.8" r="6.8" fill="#0f172a"/>
+    <circle cx="141" cy="74" r="6.8" fill="#ffffff"/>
+    <circle cx="155" cy="74" r="6.8" fill="#ffffff"/>
+    <circle cx="169" cy="74" r="6.8" fill="#ffffff"/>
+    <circle cx="183" cy="74" r="6.8" fill="#ffffff"/>
+    <circle cx="148" cy="86.2" r="6.8" fill="#ffffff"/>
+    <circle cx="162" cy="86.2" r="6.8" fill="#ffffff"/>
+    <circle cx="176" cy="86.2" r="6.8" fill="#ffffff"/>
+    <circle cx="141" cy="98.4" r="6.8" fill="#0f172a"/>
+    <circle cx="155" cy="98.4" r="6.8" fill="#ffffff"/>
+    <circle cx="169" cy="98.4" r="6.8" fill="#ffffff"/>
+    <circle cx="183" cy="98.4" r="6.8" fill="#0f172a"/>
+    <circle cx="162" cy="110.6" r="6.8" fill="#ffffff"/>
+  </g>
+  <text x="162" y="198" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#334155">Figure 2</text>
+
+  <!-- Figure 3 (center x=284: 1B at 49.6; 2B at 61.8; 5W at 74; 4W at 86.2; B 3W B at 98.4; 2W at 110.6; 1W at 122.8) -->
+  <g stroke="#0f172a" stroke-width="1.4">
+    <circle cx="284" cy="49.6" r="6.8" fill="#0f172a"/>
+    <circle cx="277" cy="61.8" r="6.8" fill="#0f172a"/>
+    <circle cx="291" cy="61.8" r="6.8" fill="#0f172a"/>
+    <circle cx="256" cy="74" r="6.8" fill="#ffffff"/>
+    <circle cx="270" cy="74" r="6.8" fill="#ffffff"/>
+    <circle cx="284" cy="74" r="6.8" fill="#ffffff"/>
+    <circle cx="298" cy="74" r="6.8" fill="#ffffff"/>
+    <circle cx="312" cy="74" r="6.8" fill="#ffffff"/>
+    <circle cx="263" cy="86.2" r="6.8" fill="#ffffff"/>
+    <circle cx="277" cy="86.2" r="6.8" fill="#ffffff"/>
+    <circle cx="291" cy="86.2" r="6.8" fill="#ffffff"/>
+    <circle cx="305" cy="86.2" r="6.8" fill="#ffffff"/>
+    <circle cx="256" cy="98.4" r="6.8" fill="#0f172a"/>
+    <circle cx="270" cy="98.4" r="6.8" fill="#ffffff"/>
+    <circle cx="284" cy="98.4" r="6.8" fill="#ffffff"/>
+    <circle cx="298" cy="98.4" r="6.8" fill="#ffffff"/>
+    <circle cx="312" cy="98.4" r="6.8" fill="#0f172a"/>
+    <circle cx="277" cy="110.6" r="6.8" fill="#ffffff"/>
+    <circle cx="291" cy="110.6" r="6.8" fill="#ffffff"/>
+    <circle cx="284" cy="122.8" r="6.8" fill="#ffffff"/>
+  </g>
+  <text x="284" y="198" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#334155">Figure 3</text>
+
+  <!-- Figure 4 (center x=428: 1B@37.4, 2B@49.6, 3B@61.8; 6W@74; 5W@86.2; B 4W B@98.4; 3W@110.6, 2W@122.8, 1W@135) -->
+  <g stroke="#0f172a" stroke-width="1.4">
+    <circle cx="428" cy="37.4" r="6.8" fill="#0f172a"/>
+    <circle cx="421" cy="49.6" r="6.8" fill="#0f172a"/>
+    <circle cx="435" cy="49.6" r="6.8" fill="#0f172a"/>
+    <circle cx="414" cy="61.8" r="6.8" fill="#0f172a"/>
+    <circle cx="428" cy="61.8" r="6.8" fill="#0f172a"/>
+    <circle cx="442" cy="61.8" r="6.8" fill="#0f172a"/>
+    <circle cx="393" cy="74" r="6.8" fill="#ffffff"/>
+    <circle cx="407" cy="74" r="6.8" fill="#ffffff"/>
+    <circle cx="421" cy="74" r="6.8" fill="#ffffff"/>
+    <circle cx="435" cy="74" r="6.8" fill="#ffffff"/>
+    <circle cx="449" cy="74" r="6.8" fill="#ffffff"/>
+    <circle cx="463" cy="74" r="6.8" fill="#ffffff"/>
+    <circle cx="400" cy="86.2" r="6.8" fill="#ffffff"/>
+    <circle cx="414" cy="86.2" r="6.8" fill="#ffffff"/>
+    <circle cx="428" cy="86.2" r="6.8" fill="#ffffff"/>
+    <circle cx="442" cy="86.2" r="6.8" fill="#ffffff"/>
+    <circle cx="456" cy="86.2" r="6.8" fill="#ffffff"/>
+    <circle cx="393" cy="98.4" r="6.8" fill="#0f172a"/>
+    <circle cx="407" cy="98.4" r="6.8" fill="#ffffff"/>
+    <circle cx="421" cy="98.4" r="6.8" fill="#ffffff"/>
+    <circle cx="435" cy="98.4" r="6.8" fill="#ffffff"/>
+    <circle cx="449" cy="98.4" r="6.8" fill="#ffffff"/>
+    <circle cx="463" cy="98.4" r="6.8" fill="#0f172a"/>
+    <circle cx="414" cy="110.6" r="6.8" fill="#ffffff"/>
+    <circle cx="428" cy="110.6" r="6.8" fill="#ffffff"/>
+    <circle cx="442" cy="110.6" r="6.8" fill="#ffffff"/>
+    <circle cx="421" cy="122.8" r="6.8" fill="#ffffff"/>
+    <circle cx="435" cy="122.8" r="6.8" fill="#ffffff"/>
+    <circle cx="428" cy="135" r="6.8" fill="#ffffff"/>
+  </g>
+  <text x="428" y="198" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#334155">Figure 4</text>
+
+  <text x="530" y="92" text-anchor="middle" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#475569">…</text>
+</svg>

@@ -92,6 +92,9 @@ export function ExamSelector({
     return [...list].sort((a, b) => {
       const diff = displayOrder[a.sourceType] - displayOrder[b.sourceType];
       if (diff !== 0) return diff;
+      if (a.sourceType === "worksheet" && b.sourceType === "worksheet") {
+        return a.titleVi.localeCompare(b.titleVi, "vi", { numeric: true });
+      }
       if (b.year !== a.year) return b.year - a.year;
       return a.titleVi.localeCompare(b.titleVi, "vi", { numeric: true });
     });

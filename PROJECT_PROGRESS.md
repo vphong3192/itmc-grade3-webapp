@@ -11,11 +11,13 @@
 - **Đối tượng & Thói quen học tập**:
   - Bé học **trực tiếp trên bản web** bằng máy tính (không dùng iPad / máy tính bảng).
   - Bé thực hành **vẽ hình và làm nháp bằng giấy bút** bên ngoài — ứng dụng chỉ tập trung hiển thị đề rõ ràng, theo dõi tiến độ tạo hứng thú và giảng bài trực quan.
-- **Kho đề hiện có (4 bộ đề – 90 câu)**:
+- **Kho đề hiện có (6 bộ đề – 130 câu)**:
   - `itmc-2019-g3` (*2018 Pre-NE / Bộ đề ITMC 2019*, 30 câu chính thức, đủ 83/83 file `.mp3`).
   - `gmaths-oct-12-10-g3` (*Đề 1 – Toán nâng cao Lớp 3 GMaths October*, 20 câu, đã có `.mp3`).
   - `gmaths-de-02-nov-g3` (*Đề 2 – GMaths November*, 20 câu, chạy phụ đề theo nhịp thời gian đến khi sinh `.mp3`).
   - `gmaths-de-03-sep-g3` (*Đề 3 – GMaths September*, 20 câu, chạy phụ đề theo nhịp thời gian đến khi sinh `.mp3`).
+  - `imas-de-04-mp-r1-2020` (*Đề 4 – IMAS Middle Primary Vòng 1 2019–2020*, 25 câu + 12 hình SVG, chạy phụ đề theo nhịp thời gian đến khi sinh `.mp3`).
+  - `imas-de-05-mp-r2-2021` (*Đề 5 – IMAS Middle Primary Vòng 2 2020–2021*, 15 câu + 10 hình SVG, chạy phụ đề theo nhịp thời gian đến khi sinh `.mp3`).
 - **Thang điểm ITMC chuẩn cần mô phỏng chính xác**:
   - **Phần I (Câu 1–12, trắc nghiệm A–E)**: Đúng **+4 điểm** | Bỏ trống **+1 điểm** | Sai **0 điểm** *(tối đa 48 điểm)*.
   - **Phần II (Câu 13–24, trắc nghiệm A–E; Câu 22–24 dùng chung ngữ cảnh World Cup 2018)**: Đúng **+6 điểm** | Bỏ trống **+1.5 điểm** | Sai **0 điểm** *(tối đa 72 điểm)*.
@@ -230,3 +232,4 @@ itmc_math_webapp_prep/
 | **Session 6** | 2026-12-12 | Mở rộng Đề & Deploy Web | Tích hợp thêm 3 bộ đề GMaths (`gmaths-oct-12-10-g3`, `gmaths-de-02-nov-g3`, `gmaths-de-03-sep-g3`, tổng 4 đề / 90 câu), trang Luyện đề (`ExamSetsPage.tsx`), `resolveAssetUrl()` cho subpath GitHub Pages và workflow `.github/workflows/deploy.yml` tự động deploy lên `https://vphong3192.github.io/itmc-grade3-webapp/`. | Quét phân loại 10 dạng đề cho toàn bộ 90 câu. |
 | **Session 7** | 2026-12-12 | Nâng cấp 10 Dạng đề & Môi trường AGY+Claude | `[AGY]` Nâng cấp phân loại từ 8 → **10 Dạng đề** (thêm `number-sense`, `word-problems`, mở rộng `geometry`, `time-calendar`, `patterns`, `charts-probability`, `combinatorics-logic`), phân loại lại 90/90 câu, cập nhật `storage.ts` tương thích ngược lịch sử `localStorage`, push deploy `b638d5a` lên GitHub Pages. Tạo `CLAUDE.md`, `AGENTS.md`, cập nhật `README.md` + `PROJECT_PROGRESS.md` chuẩn bị Giai đoạn 5. | Dựng video mẹo & 10 dạng đề bằng Claude. |
 | **Session 8** | 2026-12-12 | Giai đoạn 5 (10 Video Dạng đề) | `[Claude + AGY]` Claude dựng trọn bộ 10 video bài giảng `dang-01.mp4`..`dang-10.mp4` + 10 poster `.jpg` (~2 phút/video, ~49 MB tổng, lưu tại `public/videos/`) và component `ProblemTypeVideo.tsx`; AGY tích hợp vào `LibraryPage.tsx`, đồng bộ tài liệu, kiểm định build sạch và push lên `origin/main` để cập nhật bản web. | Bổ sung thêm video mẹo thi chung (`public/videos/tips/`) khi cần. |
+| **Session 9** | 2026-12-16 | Mở rộng Đề (Đề 4 & Đề 5 IMAS) | `[AGY]` Số hóa thêm 2 bộ đề IMAS Middle Primary thành **Đề 4** (`imas-de-04-mp-r1-2020`, 25 câu, 12 SVG) và **Đề 5** (`imas-de-05-mp-r2-2021`, 15 câu, 10 SVG, nâng tổng lên 6 đề / 130 câu); sửa sắp xếp `worksheet` theo thứ tự số học `Đề 1 → Đề 5` trong `src/data/exams/index.ts` và `ExamSelector.tsx`; viết `scripts/verify-imas-de-04-05.mjs` kiểm chứng độc lập 40/40 đáp án, chạy pass toàn bộ `validate:exams`, `tsc` và `vite build`, push lên `origin/main` deploy GitHub Pages. | Sinh `.mp3` cho Đề 2–5 nếu muốn nghe giọng cô giáo thay cho phụ đề theo nhịp thời gian. |

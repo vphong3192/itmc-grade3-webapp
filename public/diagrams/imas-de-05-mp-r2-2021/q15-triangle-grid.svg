@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" width="420" height="260" role="img" aria-label="4-triangle parallelogram cardboard on the left and side-7 equilateral triangle grid on the right">
+  <rect width="420" height="260" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <!-- Left: Parallelogram cardboard (base 2*30 = 60, height 26) -->
+  <g transform="translate(28, 108)">
+    <polygon points="15,0 75,0 60,26 0,26" fill="#e0f2fe" stroke="#0f172a" stroke-width="2" stroke-linejoin="round"/>
+    <g stroke="#0369a1" stroke-width="1.3" stroke-dasharray="3,3">
+      <line x1="15" y1="0" x2="30" y2="26"/>
+      <line x1="30" y1="26" x2="45" y2="0"/>
+      <line x1="45" y1="0" x2="60" y2="26"/>
+    </g>
+    <text x="38" y="48" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#475569">Mảnh ghép (4 tam giác)</text>
+  </g>
+  <!-- Right: Side-7 equilateral triangle grid (s = 32, h = 27.71, total width = 224, height = 194) -->
+  <!-- Top vertex at (276, 30) -->
+  <g transform="translate(276, 30)" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round">
+    <!-- Outer triangle -->
+    <polygon points="0,0 -112,193.99 112,193.99" fill="#f8fafc" stroke-width="2.2"/>
+    <!-- Horizontal lines (r=1..6) -->
+    <line x1="-16" y1="27.71" x2="16" y2="27.71"/>
+    <line x1="-32" y1="55.43" x2="32" y2="55.43"/>
+    <line x1="-48" y1="83.14" x2="48" y2="83.14"/>
+    <line x1="-64" y1="110.85" x2="64" y2="110.85"/>
+    <line x1="-80" y1="138.56" x2="80" y2="138.56"/>
+    <line x1="-96" y1="166.28" x2="96" y2="166.28"/>
+    <!-- Left-slanted lines (parallel to left edge) -->
+    <line x1="16" y1="27.71" x2="-80" y2="193.99"/>
+    <line x1="32" y1="55.43" x2="-48" y2="193.99"/>
+    <line x1="48" y1="83.14" x2="-16" y2="193.99"/>
+    <line x1="64" y1="110.85" x2="16" y2="193.99"/>
+    <line x1="80" y1="138.56" x2="48" y2="193.99"/>
+    <line x1="96" y1="166.28" x2="80" y2="193.99"/>
+    <!-- Right-slanted lines (parallel to right edge) -->
+    <line x1="-16" y1="27.71" x2="80" y2="193.99"/>
+    <line x1="-32" y1="55.43" x2="48" y2="193.99"/>
+    <line x1="-48" y1="83.14" x2="16" y2="193.99"/>
+    <line x1="-64" y1="110.85" x2="-16" y2="193.99"/>
+    <line x1="-80" y1="138.56" x2="-48" y2="193.99"/>
+    <line x1="-96" y1="166.28" x2="-80" y2="193.99"/>
+  </g>
+</svg>

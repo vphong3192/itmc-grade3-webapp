@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 120" width="540" height="120" role="img" aria-label="Black and white pearls on a thread with arrow pointing to the 10th pearl">
+  <rect width="540" height="120" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <!-- Thread line -->
+  <line x1="20" y1="46" x2="520" y2="46" stroke="#1e293b" stroke-width="2"/>
+  <!-- Left group: 10 pearls (B, B, W, B, W, B, B, W, B, B) at x = 44 + i*23 -->
+  <circle cx="44" cy="46" r="10.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="67" cy="46" r="10.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="90" cy="46" r="10.5" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="113" cy="46" r="10.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="136" cy="46" r="10.5" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="159" cy="46" r="10.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="182" cy="46" r="10.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="205" cy="46" r="10.5" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="228" cy="46" r="10.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="251" cy="46" r="10.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.5"/>
+  <!-- Arrow pointing to the 10th pearl (x=251) -->
+  <polygon points="251,63 243,75 248,75 248,104 254,104 254,75 259,75" fill="#94a3b8" stroke="#0f172a" stroke-width="1.4"/>
+  <!-- Right group: 7 pearls (B, W, B, W, W, B, W) starting x = 358 -->
+  <circle cx="358" cy="46" r="10.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="381" cy="46" r="10.5" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="404" cy="46" r="10.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="427" cy="46" r="10.5" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="450" cy="46" r="10.5" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="473" cy="46" r="10.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="496" cy="46" r="10.5" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+</svg>

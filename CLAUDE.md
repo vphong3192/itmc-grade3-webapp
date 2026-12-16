@@ -17,11 +17,13 @@
 
 ## 2. Current Content & Data Snapshot
 
-- **4 Exams (90 questions total)** auto-loaded from `src/data/exams/*.json` via `import.meta.glob`:
+- **6 Exams (130 questions total)** auto-loaded from `src/data/exams/*.json` via `import.meta.glob`:
   - `itmc-2019-g3` — 30 questions (`official`, ITMC scoring: Part I +4/+1/0, Part II +6/+1.5/0, Part III +7/0, Bonus +20/-7/0, max 175). Audio `.mp3` generated (`83/83` steps).
-  - `gmaths-oct-12-10-g3` — 20 questions (`worksheet`, GMaths October). Audio `.mp3` generated.
-  - `gmaths-de-02-nov-g3` — 20 questions (`worksheet`, GMaths November). Runs on timer fallback until audio is generated.
-  - `gmaths-de-03-sep-g3` — 20 questions (`worksheet`, GMaths September). Runs on timer fallback until audio is generated.
+  - `gmaths-oct-12-10-g3` — 20 questions (`worksheet`, Đề 1 – GMaths October). Audio `.mp3` generated.
+  - `gmaths-de-02-nov-g3` — 20 questions (`worksheet`, Đề 2 – GMaths November). Runs on timer fallback until audio is generated.
+  - `gmaths-de-03-sep-g3` — 20 questions (`worksheet`, Đề 3 – GMaths September). Runs on timer fallback until audio is generated.
+  - `imas-de-04-mp-r1-2020` — 25 questions (`worksheet`, Đề 4 – IMAS Middle Primary Round 1 2019–2020, 12 custom SVGs). Runs on timer fallback until audio is generated.
+  - `imas-de-05-mp-r2-2021` — 15 questions (`worksheet`, Đề 5 – IMAS Middle Primary Round 2 2020–2021, 10 custom SVGs). Runs on timer fallback until audio is generated.
 - **10 Problem Types** (`PROBLEM_TYPE_IDS` in `src/data/examSchema.ts` & `src/data/problemTypes.ts`):
   1. `fast-calc` — Tính nhanh, bù tròn & phân phối
   2. `number-sense` — Cấu tạo số, Giá trị hàng & Phép chia có dư

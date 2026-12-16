@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260" role="img" aria-label="Nested squares ABCD, EFGH, and MNPQ with four shaded triangles">
+  <rect width="260" height="260" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <!-- Outer square ABCD: (50,50) to (210,210), size 160 -->
+  <rect x="50" y="50" width="160" height="160" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+  <!-- Midpoint square EFGH: E(130,50), F(210,130), G(130,210), H(50,130) -->
+  <!-- Shaded region is EFGH minus MNPQ -->
+  <polygon points="130,50 210,130 130,210 50,130" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.8"/>
+  <!-- Inner square MNPQ: M(170,90), N(170,170), P(90,170), Q(90,90) -->
+  <rect x="90" y="90" width="80" height="80" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+  <!-- Labels -->
+  <g font-family="system-ui, sans-serif" font-size="14" font-weight="700" font-style="italic" fill="#0f172a">
+    <text x="38" y="45">A</text>
+    <text x="216" y="45">B</text>
+    <text x="216" y="222">C</text>
+    <text x="36" y="222">D</text>
+    <text x="130" y="40" text-anchor="middle">E</text>
+    <text x="223" y="135">F</text>
+    <text x="130" y="228" text-anchor="middle">G</text>
+    <text x="33" y="135">H</text>
+    <text x="156" y="106">M</text>
+    <text x="156" y="164">N</text>
+    <text x="95" y="164">P</text>
+    <text x="95" y="106">Q</text>
+  </g>
+</svg>

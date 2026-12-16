@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220" role="img" aria-label="Polyomino made of 32 unit squares within a 9 by 6 bounding grid">
+  <rect width="320" height="220" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <!-- 9 cols x 6 rows, cell = 28px -> 252 x 168, offset (34, 26) -->
+  <g transform="translate(34, 26)" fill="#f8fafc" stroke="#0f172a" stroke-width="1.6">
+    <!-- Row 1 (y=0): c5, c9 -->
+    <rect x="112" y="0" width="28" height="28"/>
+    <rect x="224" y="0" width="28" height="28"/>
+    <!-- Row 2 (y=28): c2..c7, c9 -->
+    <rect x="28" y="28" width="28" height="28"/>
+    <rect x="56" y="28" width="28" height="28"/>
+    <rect x="84" y="28" width="28" height="28"/>
+    <rect x="112" y="28" width="28" height="28"/>
+    <rect x="140" y="28" width="28" height="28"/>
+    <rect x="168" y="28" width="28" height="28"/>
+    <rect x="224" y="28" width="28" height="28"/>
+    <!-- Row 3 (y=56): c2..c7, c9 -->
+    <rect x="28" y="56" width="28" height="28"/>
+    <rect x="56" y="56" width="28" height="28"/>
+    <rect x="84" y="56" width="28" height="28"/>
+    <rect x="112" y="56" width="28" height="28"/>
+    <rect x="140" y="56" width="28" height="28"/>
+    <rect x="168" y="56" width="28" height="28"/>
+    <rect x="224" y="56" width="28" height="28"/>
+    <!-- Row 4 (y=84): c1..c9 -->
+    <rect x="0" y="84" width="28" height="28"/>
+    <rect x="28" y="84" width="28" height="28"/>
+    <rect x="56" y="84" width="28" height="28"/>
+    <rect x="84" y="84" width="28" height="28"/>
+    <rect x="112" y="84" width="28" height="28"/>
+    <rect x="140" y="84" width="28" height="28"/>
+    <rect x="168" y="84" width="28" height="28"/>
+    <rect x="196" y="84" width="28" height="28"/>
+    <rect x="224" y="84" width="28" height="28"/>
+    <!-- Row 5 (y=112): c1, c2, c7, c8, c9 -->
+    <rect x="0" y="112" width="28" height="28"/>
+    <rect x="28" y="112" width="28" height="28"/>
+    <rect x="168" y="112" width="28" height="28"/>
+    <rect x="196" y="112" width="28" height="28"/>
+    <rect x="224" y="112" width="28" height="28"/>
+    <!-- Row 6 (y=140): c1, c2 -->
+    <rect x="0" y="140" width="28" height="28"/>
+    <rect x="28" y="140" width="28" height="28"/>
+  </g>
+</svg>

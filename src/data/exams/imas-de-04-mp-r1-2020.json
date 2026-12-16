@@ -1,0 +1,1473 @@
+{
+  "id": "imas-de-04-mp-r1-2020",
+  "titleEn": "Set 4 – 2019–2020 Middle Primary Division First Round Paper",
+  "titleVi": "Đề 4 – IMAS Middle Primary Vòng 1 (2019–2020)",
+  "subtitleEn": "IMAS Middle Primary Division • First Round (25 Questions, 100 Marks)",
+  "subtitleVi": "Đề thi IMAS Vòng 1 (25 câu: 20 trắc nghiệm + 5 điền đáp số) gồm Tính nhanh, Hình học, Đồng hồ, Cryptarithm và Tư duy tổ hợp",
+  "grade": 3,
+  "year": 2020,
+  "sourceType": "worksheet",
+  "difficulty": "standard",
+  "verified": true,
+  "durationMinutes": 75,
+  "maxScore": 100,
+  "sections": [
+    {
+      "id": "part1",
+      "titleEn": "Part I (Questions 1 – 10)",
+      "titleVi": "Phần I: Khởi động (Câu 1 – 10)",
+      "questionRange": [
+        1,
+        10
+      ],
+      "scoring": {
+        "correct": 3,
+        "blank": 0,
+        "incorrect": 0
+      },
+      "instructionsEn": "Questions 1 – 10: 3 marks each.",
+      "instructionsVi": "Câu 1 – 10: Mỗi câu đúng được +3 điểm, sai hoặc bỏ trống 0 điểm."
+    },
+    {
+      "id": "part2",
+      "titleEn": "Part II (Questions 11 – 20)",
+      "titleVi": "Phần II: Tăng tốc (Câu 11 – 20)",
+      "questionRange": [
+        11,
+        20
+      ],
+      "scoring": {
+        "correct": 4,
+        "blank": 0,
+        "incorrect": 0
+      },
+      "instructionsEn": "Questions 11 – 20: 4 marks each.",
+      "instructionsVi": "Câu 11 – 20: Mỗi câu đúng được +4 điểm, sai hoặc bỏ trống 0 điểm."
+    },
+    {
+      "id": "part3",
+      "titleEn": "Part III (Questions 21 – 25)",
+      "titleVi": "Phần III: Về đích — Điền đáp số (Câu 21 – 25)",
+      "questionRange": [
+        21,
+        25
+      ],
+      "scoring": {
+        "correct": 6,
+        "blank": 0,
+        "incorrect": 0
+      },
+      "instructionsEn": "Questions 21 – 25: 6 marks each.",
+      "instructionsVi": "Câu 21 – 25: Mỗi câu đúng được +6 điểm, sai hoặc bỏ trống 0 điểm."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "section": "part1",
+      "kind": "multiple-choice",
+      "problemType": "number-sense",
+      "promptEn": "Which of the following numbers has the largest value?",
+      "promptVi": "Số nào dưới đây có giá trị lớn nhất?",
+      "hintVi": "Tất cả đều là số có 5 chữ số bắt đầu bằng chữ số 2. Con hãy so sánh lần lượt từ hàng nghìn rồi đến hàng trăm nhé!",
+      "paperTipVi": "Viết 5 số thẳng cột theo hàng rồi so sánh từng chữ số từ trái sang phải.",
+      "options": [
+        { "key": "A", "textEn": "20201" },
+        { "key": "B", "textEn": "20210" },
+        { "key": "C", "textEn": "22100" },
+        { "key": "D", "textEn": "22010" },
+        { "key": "E", "textEn": "22001" }
+      ],
+      "correctAnswer": "C",
+      "glossaryTerms": ["following", "largest", "value"],
+      "lessonSteps": [
+        {
+          "id": "q01-s1",
+          "titleVi": "So sánh từ hàng lớn nhất",
+          "narrationVi": "Cả 5 số đều có 5 chữ số và chữ số hàng chục nghìn đều là 2. Ta xét hàng nghìn: hai số A và B có hàng nghìn là 0, còn C, D, E có hàng nghìn là 2 nên C, D, E lớn hơn.",
+          "subtitleVi": "22100, 22010, 22001 lớn hơn 20201 và 20210.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Bước 1: So sánh hàng nghìn",
+            "lines": [
+              "Nhóm hàng nghìn = 0: 20201, 20210",
+              "Nhóm hàng nghìn = 2: 22100, 22010, 22001"
+            ],
+            "highlight": "Chọn nhóm bắt đầu bằng 22..."
+          }
+        },
+        {
+          "id": "q01-s2",
+          "titleVi": "So sánh hàng trăm để chốt đáp án",
+          "narrationVi": "Trong ba số 22100, 22010 và 22001, chữ số hàng trăm của 22100 là 1, lớn hơn 0 ở hai số còn lại. Vậy 22100 lớn nhất, chọn đáp án C!",
+          "subtitleVi": "22100 > 22010 > 22001 → Đáp án C.",
+          "durationSec": 7,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Số lớn nhất là 22100",
+            "lines": ["22100 có hàng trăm là 1 > 0"],
+            "highlight": "Đáp án đúng: C (22100)",
+            "badge": "C",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "section": "part1",
+      "kind": "multiple-choice",
+      "problemType": "word-problems",
+      "promptEn": "If Mike has $45 and Scott has $54, how much more money does Scott have compared to Mike?",
+      "promptVi": "Nếu Mike có 45 đô la và Scott có 54 đô la, hỏi Scott có nhiều hơn Mike bao nhiêu đô la?",
+      "hintVi": "Muốn biết Scott nhiều hơn Mike bao nhiêu, ta làm phép trừ lấy số tiền của Scott trừ đi số tiền của Mike nhé!",
+      "paperTipVi": "Đặt tính trừ 54 - 45 cẩn thận (nhớ mượn 1 chục khi lấy 14 - 5).",
+      "options": [
+        { "key": "A", "textEn": "1" },
+        { "key": "B", "textEn": "4" },
+        { "key": "C", "textEn": "5" },
+        { "key": "D", "textEn": "9" },
+        { "key": "E", "textEn": "11" }
+      ],
+      "correctAnswer": "D",
+      "glossaryTerms": ["more-than", "subtraction", "difference"],
+      "lessonSteps": [
+        {
+          "id": "q02-s1",
+          "titleVi": "Tìm phần hơn bằng phép trừ",
+          "narrationVi": "Scott có 54 đô la, Mike có 45 đô la. Để biết Scott nhiều hơn Mike bao nhiêu, ta tính 54 trừ 45 bằng 9.",
+          "subtitleVi": "54 − 45 = 9.",
+          "durationSec": 6,
+          "visual": {
+            "kind": "equation",
+            "title": "Tính hiệu số tiền",
+            "lines": ["54 − 45 = 9"],
+            "highlight": "Scott nhiều hơn Mike $9"
+          }
+        },
+        {
+          "id": "q02-s2",
+          "titleVi": "Chọn đáp án đúng",
+          "narrationVi": "Kết quả là 9, tương ứng với phương án D.",
+          "subtitleVi": "Đáp án đúng là D (9).",
+          "durationSec": 4,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết quả",
+            "lines": ["54 − 45 = 9"],
+            "highlight": "Đáp án đúng: D (9)",
+            "badge": "D",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "section": "part1",
+      "kind": "multiple-choice",
+      "problemType": "fast-calc",
+      "promptEn": "What is the numerical value of 20 − 19 + 2 × 0 × 2 × 0 − 20 + 21?",
+      "promptVi": "Giá trị của biểu thức 20 − 19 + 2 × 0 × 2 × 0 − 20 + 21 là bao nhiêu?",
+      "hintVi": "Chú ý quy tắc nhân chia trước, cộng trừ sau! Cả cụm 2 × 0 × 2 × 0 có thừa số 0 nên bằng 0 ngay nhé.",
+      "paperTipVi": "Gạch chân cụm phép nhân 2 × 0 × 2 × 0 = 0 trước, rồi tính phần còn lại từ trái sang phải.",
+      "options": [
+        { "key": "A", "textEn": "0" },
+        { "key": "B", "textEn": "1" },
+        { "key": "C", "textEn": "2" },
+        { "key": "D", "textEn": "5" },
+        { "key": "E", "textEn": "6" }
+      ],
+      "correctAnswer": "C",
+      "glossaryTerms": ["value", "multiplication", "addition", "subtraction"],
+      "lessonSteps": [
+        {
+          "id": "q03-s1",
+          "titleVi": "Tính phép nhân trước",
+          "narrationVi": "Trong biểu thức có cụm 2 nhân 0 nhân 2 nhân 0. Số nào nhân với 0 cũng bằng 0, nên cả cụm này bằng 0.",
+          "subtitleVi": "2 × 0 × 2 × 0 = 0.",
+          "durationSec": 7,
+          "visual": {
+            "kind": "equation",
+            "title": "Rút gọn phép nhân",
+            "lines": ["20 − 19 + (2 × 0 × 2 × 0) − 20 + 21", "= 20 − 19 + 0 − 20 + 21"],
+            "highlight": "Cụm nhân có số 0 → bằng 0"
+          }
+        },
+        {
+          "id": "q03-s2",
+          "titleVi": "Nhóm cặp bù trừ nhanh",
+          "narrationVi": "Ta thấy 20 trừ 20 bằng 0, còn lại 21 trừ 19 bằng 2. Vậy giá trị biểu thức là 2, chọn đáp án C!",
+          "subtitleVi": "(20 − 20) + (21 − 19) = 0 + 2 = 2.",
+          "durationSec": 6,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Tính kết quả",
+            "lines": ["20 − 19 + 0 − 20 + 21", "= (20 − 20) + (21 − 19) = 2"],
+            "highlight": "Đáp án đúng: C (2)",
+            "badge": "C",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "section": "part1",
+      "kind": "multiple-choice",
+      "problemType": "number-sense",
+      "promptEn": "Which of the following numbers is a multiple of 3?",
+      "promptVi": "Số nào dưới đây là bội của 3 (tức là chia hết cho 3)?",
+      "hintVi": "Mẹo lớp 3: Một số chia hết cho 3 khi tổng các chữ số của nó chia hết cho 3!",
+      "paperTipVi": "Cộng tổng các chữ số của từng đáp án A, B, C, D, E ra giấy nháp.",
+      "options": [
+        { "key": "A", "textEn": "134" },
+        { "key": "B", "textEn": "178" },
+        { "key": "C", "textEn": "251" },
+        { "key": "D", "textEn": "577" },
+        { "key": "E", "textEn": "672" }
+      ],
+      "correctAnswer": "E",
+      "glossaryTerms": ["following", "digit", "divided-exactly"],
+      "lessonSteps": [
+        {
+          "id": "q04-s1",
+          "titleVi": "Dùng dấu hiệu chia hết cho 3",
+          "narrationVi": "Một số là bội của 3 (multiple of 3) khi nó chia hết cho 3, nghĩa là tổng các chữ số chia hết cho 3. Ta tính tổng các chữ số của từng số.",
+          "subtitleVi": "Kiểm tra tổng chữ số của 5 phương án.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "equation",
+            "title": "Tổng các chữ số",
+            "lines": [
+              "A. 1 + 3 + 4 = 8 (không chia hết cho 3)",
+              "B. 1 + 7 + 8 = 16 (không chia hết cho 3)",
+              "C. 2 + 5 + 1 = 8 (không chia hết cho 3)",
+              "D. 5 + 7 + 7 = 19 (không chia hết cho 3)",
+              "E. 6 + 7 + 2 = 15 (15 : 3 = 5, chia hết!)"
+            ],
+            "highlight": "6 + 7 + 2 = 15 chia hết cho 3"
+          }
+        },
+        {
+          "id": "q04-s2",
+          "titleVi": "Kiểm tra lại bằng phép chia",
+          "narrationVi": "Thử lại: 672 chia 3 được 224 vừa tròn. Vậy 672 là bội của 3, chọn đáp án E!",
+          "subtitleVi": "672 : 3 = 224 → Đáp án E.",
+          "durationSec": 5,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Chốt đáp án",
+            "lines": ["672 = 3 × 224"],
+            "highlight": "Đáp án đúng: E (672)",
+            "badge": "E",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "section": "part1",
+      "kind": "multiple-choice",
+      "problemType": "time-calendar",
+      "promptEn": "Harry arrived at school at 07:26 in the morning, which is 19 minutes before the start of the first class. What time does the first class start in the morning?",
+      "promptVi": "Harry đến trường lúc 07:26 sáng, tức là sớm hơn 19 phút so với giờ bắt đầu tiết học đầu tiên. Hỏi tiết học đầu tiên bắt đầu lúc mấy giờ sáng?",
+      "hintVi": "Harry đến trước giờ vào lớp 19 phút, nên muốn tìm giờ bắt đầu tiết học ta cộng thêm 19 phút vào 07:26 nhé!",
+      "paperTipVi": "Cộng phần phút: 26 + 19 = 45 phút (chưa vượt quá 60 phút nên giữ nguyên 07 giờ).",
+      "options": [
+        { "key": "A", "textEn": "07:35" },
+        { "key": "B", "textEn": "07:45" },
+        { "key": "C", "textEn": "07:50" },
+        { "key": "D", "textEn": "07:55" },
+        { "key": "E", "textEn": "08:05" }
+      ],
+      "correctAnswer": "B",
+      "glossaryTerms": ["minute", "clock"],
+      "lessonSteps": [
+        {
+          "id": "q05-s1",
+          "titleVi": "Xác định phép tính thời gian",
+          "narrationVi": "07:26 là trước giờ vào học 19 phút. Vậy giờ bắt đầu tiết đầu tiên muộn hơn 07:26 đúng 19 phút.",
+          "subtitleVi": "07:26 + 19 phút = ?",
+          "durationSec": 6,
+          "visual": {
+            "kind": "equation",
+            "title": "Cộng thêm 19 phút",
+            "lines": ["07 giờ 26 phút + 19 phút", "= 07 giờ 45 phút"],
+            "highlight": "26 + 19 = 45 phút"
+          }
+        },
+        {
+          "id": "q05-s2",
+          "titleVi": "Chọn đáp án đúng",
+          "narrationVi": "Tiết học đầu tiên bắt đầu lúc 07:45 sáng, chọn đáp án B!",
+          "subtitleVi": "Đáp án đúng: B (07:45).",
+          "durationSec": 4,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Giờ vào học",
+            "lines": ["07:26 + 19 phút = 07:45"],
+            "highlight": "Đáp án đúng: B (07:45)",
+            "badge": "B",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "section": "part1",
+      "kind": "multiple-choice",
+      "problemType": "geometry",
+      "promptEn": "The diagram below shows a pattern that is made up using tangram puzzle pieces. How many more triangles than quadrilaterals are there in the diagram?",
+      "promptVi": "Hình dưới đây là một mẫu ghép bằng bộ xếp hình tangram. Hỏi trong hình có số hình tam giác nhiều hơn số hình tứ giác là bao nhiêu hình?",
+      "hintVi": "Bộ tangram gồm 7 mảnh: hãy đếm xem có mấy hình tam giác (3 cạnh) và mấy hình tứ giác (4 cạnh, gồm hình vuông và hình bình hành) nhé!",
+      "paperTipVi": "Đánh dấu chữ T lên các hình tam giác, chữ Q lên các hình tứ giác rồi lấy T - Q.",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/imas-de-04-mp-r1-2020/q06-tangram.svg",
+        "altEn": "Tangram rabbit puzzle made of 5 triangles and 2 quadrilaterals",
+        "altVi": "Hình chú thỏ ghép từ bộ tangram 7 mảnh",
+        "width": 360,
+        "height": 240
+      },
+      "options": [
+        { "key": "A", "textEn": "2" },
+        { "key": "B", "textEn": "3" },
+        { "key": "C", "textEn": "4" },
+        { "key": "D", "textEn": "5" },
+        { "key": "E", "textEn": "7" }
+      ],
+      "correctAnswer": "B",
+      "glossaryTerms": ["triangle", "quadrilateral", "more-than", "shown"],
+      "lessonSteps": [
+        {
+          "id": "q06-s1",
+          "titleVi": "Đếm số hình tam giác",
+          "narrationVi": "Trong bộ tangram 7 mảnh trên hình: có 2 tam giác nhỏ ở phần tai, 1 tam giác vừa ở phần ngực và 2 tam giác lớn ở phần thân. Tổng cộng có 5 hình tam giác.",
+          "subtitleVi": "2 (tai) + 1 (ngực) + 2 (thân) = 5 tam giác.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Đếm số hình tam giác (3 cạnh)",
+            "lines": [
+              "• Tai thỏ: 2 tam giác nhỏ",
+              "• Ngực: 1 tam giác vừa",
+              "• Thân: 2 tam giác lớn",
+              "→ Tổng cộng: 5 hình tam giác"
+            ],
+            "highlight": "5 hình tam giác"
+          }
+        },
+        {
+          "id": "q06-s2",
+          "titleVi": "Đếm hình tứ giác và tìm hiệu",
+          "narrationVi": "Các mảnh 4 cạnh (tứ giác) gồm: 1 hình vuông ở phần đầu và 1 hình bình hành làm đuôi bên trái, tổng cộng 2 tứ giác. Lấy 5 trừ 2 bằng 3. Chọn đáp án B!",
+          "subtitleVi": "5 tam giác − 2 tứ giác = 3 hình → Đáp án B.",
+          "durationSec": 7,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "So sánh số lượng",
+            "lines": ["Tam giác: 5 hình", "Tứ giác: 2 hình (1 hình vuông + 1 hình bình hành)", "Hiệu: 5 − 2 = 3"],
+            "highlight": "Đáp án đúng: B (3)",
+            "badge": "B",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "section": "part1",
+      "kind": "multiple-choice",
+      "problemType": "fast-calc",
+      "promptEn": "Jack miscalculated 25 × 48 as 25 × 4 × 8. Which of the following operations must he select in order to arrive at the correct answer?",
+      "promptVi": "Jack tính nhầm phép nhân 25 × 48 thành 25 × 4 × 8. Để ra được kết quả đúng, Jack cần thực hiện thêm phép tính nào sau đây?",
+      "hintVi": "Tách 4 × 8 = 32, còn đề bài cần 48! So sánh 32 với 48 xem phải nhân hay chia cho mấy nhé.",
+      "paperTipVi": "Tính 25 × 48 = 1200 và 25 × 4 × 8 = 800, rồi thử xem 800 nhân với số nào để được 1200.",
+      "options": [
+        { "key": "A", "textEn": "Divide by 4", "textVi": "Chia cho 4" },
+        { "key": "B", "textEn": "Divide by 8", "textVi": "Chia cho 8" },
+        { "key": "C", "textEn": "Multiply by 2", "textVi": "Nhân với 2" },
+        { "key": "D", "textEn": "Add 100", "textVi": "Cộng thêm 100" },
+        { "key": "E", "textEn": "Multiply by 3/2", "textVi": "Nhân với 3/2" }
+      ],
+      "correctAnswer": "E",
+      "glossaryTerms": ["multiplication", "division", "in-order-to"],
+      "lessonSteps": [
+        {
+          "id": "q07-s1",
+          "titleVi": "So sánh tích đúng và tích nhầm",
+          "narrationVi": "Phép tính đúng là 25 nhân 48. Jack lại tính thành 25 nhân 4 nhân 8, tức là 25 nhân 32.",
+          "subtitleVi": "Đúng: 25 × 48 = 1200 | Nhầm: 25 × 32 = 800.",
+          "durationSec": 7,
+          "visual": {
+            "kind": "equation",
+            "title": "So sánh hai tích",
+            "lines": ["Đúng: 25 × 48 = 1200", "Nhầm: 25 × 4 × 8 = 25 × 32 = 800"],
+            "highlight": "Từ 32 cần nhân thêm bao nhiêu để thành 48?"
+          }
+        },
+        {
+          "id": "q07-s2",
+          "titleVi": "Tìm phép tính bù lại",
+          "narrationVi": "Ta có 48 chia 32 rút gọn thành phân số 3 phần 2 (hay 800 nhân 3 chia 2 bằng 1200). Do đó Jack phải nhân với 3/2, chọn đáp án E!",
+          "subtitleVi": "32 × (3/2) = 48 (hay 800 × 3/2 = 1200) → Đáp án E.",
+          "durationSec": 7,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Phép tính cần chọn",
+            "lines": ["48 / 32 = 3 / 2", "800 × (3/2) = 1200"],
+            "highlight": "Đáp án đúng: E (Multiply by 3/2)",
+            "badge": "E",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "section": "part1",
+      "kind": "multiple-choice",
+      "problemType": "geometry",
+      "promptEn": "In the figure below, the area of each small square is 1 cm². What is the total area, in cm², of the shaded region?",
+      "promptVi": "Trong hình dưới đây, diện tích mỗi ô vuông nhỏ là 1 cm². Hỏi tổng diện tích phần tô đậm là bao nhiêu cm²?",
+      "hintVi": "Hình vuông lớn 8 × 8 được chia đối xứng làm 4 góc phần tư 4 × 4 giống hệt nhau! Con chỉ cần đếm số ô tô màu ở 1 góc rồi nhân 4 nhé.",
+      "paperTipVi": "Đếm kỹ số ô tô màu ở góc trên bên trái (hoặc đếm từng hàng từ trên xuống dưới rồi cộng lại).",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/imas-de-04-mp-r1-2020/q08-shaded-grid.svg",
+        "altEn": "8 by 8 unit square grid with 32 shaded squares",
+        "altVi": "Bảng 8x8 ô vuông với các ô tô màu xám đối xứng",
+        "width": 280,
+        "height": 280
+      },
+      "options": [
+        { "key": "A", "textEn": "24" },
+        { "key": "B", "textEn": "28" },
+        { "key": "C", "textEn": "32" },
+        { "key": "D", "textEn": "36" },
+        { "key": "E", "textEn": "40" }
+      ],
+      "correctAnswer": "C",
+      "glossaryTerms": ["area", "square", "figure", "total"],
+      "lessonSteps": [
+        {
+          "id": "q08-s1",
+          "titleVi": "Dùng tính đối xứng đếm 1 góc",
+          "narrationVi": "Bảng 8 nhân 8 gồm 4 góc 4 nhân 4 đối xứng hệt nhau. Ở góc trên bên trái: hàng 1 có 2 ô, hàng 2 có 3 ô, hàng 3 có 2 ô, hàng 4 có 1 ô. Tổng 1 góc có 2 cộng 3 cộng 2 cộng 1 bằng 8 ô.",
+          "subtitleVi": "Mỗi góc 4×4 có 2 + 3 + 2 + 1 = 8 ô tô đậm.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "equation",
+            "title": "Đếm 1 góc phần tư 4 × 4",
+            "lines": [
+              "Hàng 1: 2 ô • Hàng 2: 3 ô",
+              "Hàng 3: 2 ô • Hàng 4: 1 ô",
+              "Tổng 1 góc = 2 + 3 + 2 + 1 = 8 ô"
+            ],
+            "highlight": "Mỗi góc có 8 ô tô đậm"
+          }
+        },
+        {
+          "id": "q08-s2",
+          "titleVi": "Nhân 4 góc để ra diện tích",
+          "narrationVi": "Cả hình có 4 góc như vậy nên tổng số ô tô đậm là 8 nhân 4 bằng 32 ô, ứng với diện tích 32 cm². Chọn đáp án C!",
+          "subtitleVi": "8 × 4 = 32 cm² → Đáp án C.",
+          "durationSec": 6,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Tổng diện tích phần tô đậm",
+            "lines": ["4 góc × 8 ô = 32 ô = 32 cm²"],
+            "highlight": "Đáp án đúng: C (32)",
+            "badge": "C",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "section": "part1",
+      "kind": "multiple-choice",
+      "problemType": "geometry",
+      "promptEn": "Fold a square piece of paper diagonally twice and then cut a small corner as shown in the diagram below. After performing the task, completely unfold the paper. How many sides does our newly obtained figure have?",
+      "promptVi": "Gấp đôi tờ giấy hình vuông theo đường chéo hai lần rồi cắt bỏ một góc nhỏ như hình vẽ. Sau khi mở bung hoàn toàn tờ giấy ra, hình mới nhận được có bao nhiêu cạnh?",
+      "hintVi": "Quan sát xem mũi nhọn bị cắt bỏ là 4 đỉnh ngoài của hình vuông ban đầu! Mỗi đỉnh bị cắt vát sẽ biến 1 góc vuông thành 1 cạnh nhỏ mới.",
+      "paperTipVi": "Con có thể thử gấp một mảnh giấy vuông nhỏ ngay trên bàn để kiểm chứng trực quan nhé!",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/imas-de-04-mp-r1-2020/q09-paper-fold.svg",
+        "altEn": "Folding a square piece of paper diagonally twice and cutting a small corner",
+        "altVi": "Sơ đồ gấp chéo 2 lần tờ giấy vuông và cắt góc",
+        "width": 540,
+        "height": 160
+      },
+      "options": [
+        { "key": "A", "textEn": "6" },
+        { "key": "B", "textEn": "8" },
+        { "key": "C", "textEn": "10" },
+        { "key": "D", "textEn": "12" },
+        { "key": "E", "textEn": "16" }
+      ],
+      "correctAnswer": "B",
+      "glossaryTerms": ["square", "figure", "obtain", "shown"],
+      "lessonSteps": [
+        {
+          "id": "q09-s1",
+          "titleVi": "Xác định vị trí vết cắt khi mở giấy",
+          "narrationVi": "Khi gấp chéo tờ giấy vuông 2 lần, tâm của hình vuông nằm ở góc vuông bên trái, còn 4 góc của hình vuông ban đầu chụm lại ở đỉnh nhọn phía trên và dưới. Nhát cắt ngang qua đỉnh trên chính là cắt vát cả 4 góc của hình vuông.",
+          "subtitleVi": "Mỗi góc trong 4 góc của hình vuông bị cắt vát tạo thêm 1 cạnh.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Khi mở tờ giấy ra",
+            "lines": [
+              "• Hình vuông ban đầu có 4 cạnh",
+              "• Cắt ở đỉnh nhọn tức là cắt vát cả 4 góc ngoài",
+              "• Mỗi góc bị cắt tạo thêm 1 cạnh mới"
+            ],
+            "highlight": "4 cạnh cũ + 4 cạnh mới = 8 cạnh (hình bát giác)"
+          }
+        },
+        {
+          "id": "q09-s2",
+          "titleVi": "Chốt số cạnh của hình mới",
+          "narrationVi": "Vậy hình thu được là một hình bát giác có 4 cộng 4 bằng 8 cạnh. Chọn đáp án B!",
+          "subtitleVi": "Tổng cộng có 8 cạnh → Đáp án B.",
+          "durationSec": 5,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Số cạnh của hình sau khi mở",
+            "lines": ["4 cạnh ban đầu + 4 cạnh cắt góc = 8 cạnh"],
+            "highlight": "Đáp án đúng: B (8)",
+            "badge": "B",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "section": "part1",
+      "kind": "multiple-choice",
+      "problemType": "number-sense",
+      "promptEn": "What is the units digit of 1 + 11 + 111 + ... + 111...111 (where the last number has 2020 1's)?",
+      "promptVi": "Chữ số hàng đơn vị của tổng 1 + 11 + 111 + ... + 111...111 (số cuối cùng có 2020 chữ số 1) là bao nhiêu?",
+      "hintVi": "Muốn tìm chữ số hàng đơn vị của tổng, ta chỉ cần cộng chữ số hàng đơn vị của từng số hạng thôi! Có tất cả bao nhiêu số hạng nhỉ?",
+      "paperTipVi": "Mỗi số hạng đều tận cùng là chữ số 1. Đếm số lượng số hạng là 2020 rồi lấy 2020 × 1 xem tận cùng là mấy!",
+      "options": [
+        { "key": "A", "textEn": "0" },
+        { "key": "B", "textEn": "1" },
+        { "key": "C", "textEn": "2" },
+        { "key": "D", "textEn": "5" },
+        { "key": "E", "textEn": "6" }
+      ],
+      "correctAnswer": "A",
+      "glossaryTerms": ["digit", "sum"],
+      "lessonSteps": [
+        {
+          "id": "q10-s1",
+          "titleVi": "Đếm số lượng số hạng",
+          "narrationVi": "Số thứ nhất có 1 chữ số 1, số thứ hai có 2 chữ số 1, cho đến số cuối cùng có 2020 chữ số 1. Vậy tổng này có đúng 2020 số hạng.",
+          "subtitleVi": "Từ 1 chữ số 1 đến 2020 chữ số 1 → có 2020 số hạng.",
+          "durationSec": 7,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Xét hàng đơn vị",
+            "lines": [
+              "• Có 2020 số hạng trong tổng",
+              "• Mỗi số hạng đều có chữ số hàng đơn vị là 1"
+            ],
+            "highlight": "Tổng hàng đơn vị = 1 × 2020 = 2020"
+          }
+        },
+        {
+          "id": "q10-s2",
+          "titleVi": "Tìm chữ số tận cùng",
+          "narrationVi": "Cộng 2020 số 1 ở hàng đơn vị được 2020, chữ số hàng đơn vị là 0. Vậy đáp án đúng là A!",
+          "subtitleVi": "2020 tận cùng là 0 → Đáp án A.",
+          "durationSec": 5,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Chữ số hàng đơn vị",
+            "lines": ["1 × 2020 = 2020 → hàng đơn vị là 0"],
+            "highlight": "Đáp án đúng: A (0)",
+            "badge": "A",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "section": "part2",
+      "kind": "multiple-choice",
+      "problemType": "geometry",
+      "promptEn": "Among the figures below, which has the most number of lines of symmetry?",
+      "promptVi": "Trong các hình dưới đây, hình nào có nhiều trục đối xứng nhất?",
+      "hintVi": "Đếm số trục đối xứng của từng hình: tam giác đều (3), hình vuông (4), hình thang cân (1), lục giác đều (6), còn hình tròn thì sao nhỉ?",
+      "paperTipVi": "Mỗi đường kính đi qua tâm hình tròn đều chia hình tròn làm hai nửa đối xứng y hệt nhau!",
+      "options": [
+        { "key": "A", "textEn": "Circle", "textVi": "Hình tròn", "shape": "circle" },
+        { "key": "B", "textEn": "Equilateral triangle", "textVi": "Tam giác đều", "shape": "triangle" },
+        { "key": "C", "textEn": "Square", "textVi": "Hình vuông", "shape": "square" },
+        { "key": "D", "textEn": "Isosceles trapezoid", "textVi": "Hình thang cân", "shape": "trapezoid" },
+        { "key": "E", "textEn": "Regular hexagon", "textVi": "Lục giác đều", "shape": "hexagon" }
+      ],
+      "correctAnswer": "A",
+      "glossaryTerms": ["line-of-symmetry", "circle", "triangle", "square", "trapezoid", "hexagon"],
+      "lessonSteps": [
+        {
+          "id": "q11-s1",
+          "titleVi": "Đếm trục đối xứng từng hình",
+          "narrationVi": "Ta kiểm tra số trục đối xứng của từng hình: hình tam giác đều có 3 trục, hình vuông có 4 trục, hình thang cân có 1 trục, hình lục giác đều có 6 trục.",
+          "subtitleVi": "B: 3 trục • C: 4 trục • D: 1 trục • E: 6 trục.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "So sánh số trục đối xứng",
+            "lines": [
+              "(B) Tam giác đều: 3 trục",
+              "(C) Hình vuông: 4 trục",
+              "(D) Hình thang cân: 1 trục",
+              "(E) Lục giác đều: 6 trục",
+              "(A) Hình tròn: VÔ SỐ trục đối xứng!"
+            ],
+            "highlight": "Mọi đường thẳng qua tâm đều là trục đối xứng của hình tròn"
+          }
+        },
+        {
+          "id": "q11-s2",
+          "titleVi": "Chốt đáp án",
+          "narrationVi": "Hình tròn có vô số trục đối xứng nên nhiều hơn tất cả các đa giác còn lại. Chọn đáp án A!",
+          "subtitleVi": "Hình tròn có vô số trục đối xứng → Đáp án A.",
+          "durationSec": 5,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Nhiều trục đối xứng nhất",
+            "lines": ["Hình tròn có vô số trục đối xứng"],
+            "highlight": "Đáp án đúng: A (Circle)",
+            "badge": "A",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "section": "part2",
+      "kind": "multiple-choice",
+      "problemType": "word-problems",
+      "promptEn": "Albert drove from Town A to Town B at a constant speed of 80 km per hour. If the street sign shown below was seen during the trip, how many hours does it take Albert to drive from Town A to Town B?",
+      "promptVi": "Albert lái xe từ Thị trấn A đến Thị trấn B với vận tốc không đổi 80 km/giờ. Nếu trên đường đi thấy biển chỉ dẫn như hình dưới, hỏi Albert đi từ Thị trấn A đến Thị trấn B hết bao nhiêu giờ?",
+      "hintVi": "Biển chỉ dẫn ở giữa đường ghi cách Town A 90 km và cách Town B 70 km về hai phía ngược nhau. Vậy tổng quãng đường AB dài bao nhiêu km?",
+      "paperTipVi": "Tính quãng đường AB = 90 + 70 = 160 km, rồi chia cho vận tốc 80 km/giờ.",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/imas-de-04-mp-r1-2020/q12-street-sign.svg",
+        "altEn": "Street sign pointing left to Town A 90 km and right to Town B 70 km",
+        "altVi": "Biển chỉ đường: bên trái Town A 90 km, bên phải Town B 70 km",
+        "width": 360,
+        "height": 140
+      },
+      "options": [
+        { "key": "A", "textEn": "2" },
+        { "key": "B", "textEn": "2.5" },
+        { "key": "C", "textEn": "3" },
+        { "key": "D", "textEn": "1.125" },
+        { "key": "E", "textEn": "0.875" }
+      ],
+      "correctAnswer": "A",
+      "glossaryTerms": ["hour", "during", "shown"],
+      "lessonSteps": [
+        {
+          "id": "q12-s1",
+          "titleVi": "Tìm độ dài quãng đường AB",
+          "narrationVi": "Nhìn biển chỉ dẫn: một mũi tên chỉ về Town A còn 90 km, mũi tên ngược lại chỉ về Town B còn 70 km. Do đó vị trí cắm biển nằm giữa Town A và Town B, nên tổng quãng đường AB là 90 cộng 70 bằng 160 km.",
+          "subtitleVi": "Quãng đường AB = 90 + 70 = 160 km.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "equation",
+            "title": "Tính tổng quãng đường",
+            "lines": ["Town A ← (90 km) — Biển báo — (70 km) → Town B", "Quãng đường AB = 90 + 70 = 160 km"],
+            "highlight": "Tổng quãng đường = 160 km"
+          }
+        },
+        {
+          "id": "q12-s2",
+          "titleVi": "Tính thời gian đi hết quãng đường",
+          "narrationVi": "Xe đi đều mỗi giờ 80 km. Để đi 160 km, thời gian cần là 160 chia 80 bằng 2 giờ. Chọn đáp án A!",
+          "subtitleVi": "160 ÷ 80 = 2 giờ → Đáp án A.",
+          "durationSec": 6,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Thời gian di chuyển",
+            "lines": ["160 km ÷ 80 km/giờ = 2 giờ"],
+            "highlight": "Đáp án đúng: A (2)",
+            "badge": "A",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "section": "part2",
+      "kind": "multiple-choice",
+      "problemType": "geometry",
+      "promptEn": "Among the shapes listed below, which cannot always be formed by using two identical triangles?",
+      "promptVi": "Trong các hình dưới đây, hình nào KHÔNG phải lúc nào cũng ghép được từ hai hình tam giác giống hệt nhau (hai tam giác bằng nhau)?",
+      "hintVi": "Khi ghép hai tam giác giống hệt nhau dọc theo một cạnh bằng nhau (xoay ngược một hình), ta luôn được một hình bình hành (hình thoi, chữ nhật, hình vuông là các trường hợp đặc biệt). Còn hình nào thì KHÔNG luôn ghép được nhỉ?",
+      "paperTipVi": "Thử gấp đôi một hình vuông, chữ nhật, hình thoi theo đường chéo — chúng đều tách thành 2 tam giác bằng nhau. Còn hình thang thì hai đáy không bằng nhau!",
+      "options": [
+        { "key": "A", "textEn": "Rhombus", "textVi": "Hình thoi", "shape": "rhombus" },
+        { "key": "B", "textEn": "Trapezoid", "textVi": "Hình thang", "shape": "trapezoid" },
+        { "key": "C", "textEn": "Square", "textVi": "Hình vuông", "shape": "square" },
+        { "key": "D", "textEn": "Rectangle", "textVi": "Hình chữ nhật", "shape": "rectangle" },
+        { "key": "E", "textEn": "Parallelogram", "textVi": "Hình bình hành", "shape": "parallelogram" }
+      ],
+      "correctAnswer": "B",
+      "glossaryTerms": ["triangle", "rhombus", "trapezoid", "square", "rectangle", "parallelogram"],
+      "lessonSteps": [
+        {
+          "id": "q13-s1",
+          "titleVi": "Kiểm tra cách cắt theo đường chéo",
+          "narrationVi": "Nếu ta cắt một hình bình hành, hình chữ nhật, hình vuông hay hình thoi theo một đường chéo, hai nửa thu được luôn là hai tam giác giống hệt nhau.",
+          "subtitleVi": "Hình bình hành, chữ nhật, vuông, thoi đều ghép được từ 2 tam giác bằng nhau.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Cắt đôi theo đường chéo",
+            "lines": [
+              "• Hình vuông → 2 tam giác vuông cân bằng nhau",
+              "• Hình chữ nhật → 2 tam giác vuông bằng nhau",
+              "• Hình thoi & Hình bình hành → 2 tam giác bằng nhau"
+            ],
+            "highlight": "Các hình có 2 cặp cạnh đối song song luôn chia đôi được!"
+          }
+        },
+        {
+          "id": "q13-s2",
+          "titleVi": "Tại sao hình thang không được?",
+          "narrationVi": "Trong hình thang, hai cạnh đáy có độ dài khác nhau nên đường chéo chia hình thang thành hai tam giác không bằng nhau. Vậy hình thang là đáp án B!",
+          "subtitleVi": "Hình thang không luôn ghép được từ 2 tam giác bằng nhau → Đáp án B.",
+          "durationSec": 6,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Hình không luôn ghép được",
+            "lines": ["Hình thang có 2 đáy khác độ dài nên không tách thành 2 tam giác bằng nhau"],
+            "highlight": "Đáp án đúng: B (Trapezoid)",
+            "badge": "B",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "section": "part2",
+      "kind": "multiple-choice",
+      "problemType": "patterns",
+      "promptEn": "In the figure below, it is known that the side length of both squares is 2 cm. An ant, whose initial position is at point O starts crawling continuously for 2020 cm along the following path: “O-A-B-C-O-D-E-F-O-A-B-C-O-D-E-F-O-A…”. After completing the task, where will the ant arrive?",
+      "promptVi": "Trong hình dưới đây, biết độ dài cạnh của cả hai hình vuông đều là 2 cm. Một chú kiến xuất phát từ điểm O bò liên tục quãng đường dài 2020 cm theo đường đi: “O-A-B-C-O-D-E-F-O-A-B-C-O-D-E-F-O-A…”. Sau khi bò xong 2020 cm, chú kiến dừng lại ở điểm nào?",
+      "hintVi": "Một vòng lặp đầy đủ O-A-B-C-O-D-E-F-O gồm mấy đoạn cạnh hình vuông? Đếm số đoạn, nhân với 2 cm để ra chu kỳ, rồi lấy 2020 chia cho chu kỳ tìm số dư!",
+      "paperTipVi": "Một chu kỳ O→A→B→C→O→D→E→F→O có 8 cạnh × 2 cm = 16 cm. Lấy 2020 chia 16 xem dư bao nhiêu cm!",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/imas-de-04-mp-r1-2020/q14-ant-squares.svg",
+        "altEn": "Two congruent squares OABC and ODEF touching at vertex O",
+        "altVi": "Hai hình vuông cạnh 2 cm chạm nhau tại đỉnh O",
+        "width": 320,
+        "height": 180
+      },
+      "options": [
+        { "key": "A", "textEn": "Point B", "textVi": "Điểm B" },
+        { "key": "B", "textEn": "Point E", "textVi": "Điểm E" },
+        { "key": "C", "textEn": "Point D", "textVi": "Điểm D" },
+        { "key": "D", "textEn": "Point C", "textVi": "Điểm C" },
+        { "key": "E", "textEn": "Point F", "textVi": "Điểm F" }
+      ],
+      "correctAnswer": "A",
+      "glossaryTerms": ["square", "length-of-side", "continuously", "point-geo", "centimeter-meter"],
+      "lessonSteps": [
+        {
+          "id": "q14-s1",
+          "titleVi": "Tìm độ dài 1 chu kỳ lặp",
+          "narrationVi": "Mỗi cạnh hình vuông dài 2 cm. Một vòng hoàn chỉnh từ O qua A, B, C, O, D, E, F rồi quay về O gồm 8 cạnh, tức là 8 nhân 2 bằng 16 cm.",
+          "subtitleVi": "1 chu kỳ = 8 đoạn × 2 cm = 16 cm.",
+          "durationSec": 7,
+          "visual": {
+            "kind": "equation",
+            "title": "Độ dài 1 chu kỳ",
+            "lines": ["O→A→B→C→O→D→E→F→O gồm 8 cạnh", "8 × 2 cm = 16 cm"],
+            "highlight": "Cứ 16 cm kiến lại quay về điểm O"
+          }
+        },
+        {
+          "id": "q14-s2",
+          "titleVi": "Chia lấy dư và xác định vị trí",
+          "narrationVi": "Lấy 2020 chia 16 được 126 dư 4. Vậy sau 126 vòng về O, kiến bò thêm 4 cm nữa, tức là thêm 2 cạnh: từ O đến A (2 cm) rồi đến B (4 cm). Kiến dừng ở điểm B, chọn đáp án A!",
+          "subtitleVi": "2020 = 16 × 126 + 4 → bò thêm 2 cạnh: O → A → B (Đáp án A).",
+          "durationSec": 8,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Vị trí dừng của chú kiến",
+            "lines": [
+              "2020 ÷ 16 = 126 dư 4 (cm)",
+              "4 cm = 2 cạnh → O → A (2 cm) → B (4 cm)"
+            ],
+            "highlight": "Đáp án đúng: A (Point B)",
+            "badge": "A",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "section": "part2",
+      "kind": "multiple-choice",
+      "problemType": "time-calendar",
+      "promptEn": "The diagram below shows a clock displaying the time 10:10, where the hour hand points between the numbers 10 and 11, the minute hand points exactly to the number 2 and the second hand points exactly to number 12. After exactly 50 minutes, what is the sum of the numbers pointed by the hour, minute, and second hands?",
+      "promptVi": "Hình dưới đây là đồng hồ chỉ 10 giờ 10 phút, khi đó kim giờ chỉ giữa số 10 và 11, kim phút chỉ đúng số 2 và kim giây chỉ đúng số 12. Hỏi sau đúng 50 phút nữa, tổng các số mà kim giờ, kim phút và kim giây chỉ vào là bao nhiêu?",
+      "hintVi": "10 giờ 10 phút cộng thêm đúng 50 phút sẽ tròn mấy giờ nhỉ? Khi đồng hồ chỉ giờ chẵn (11:00:00), cả 3 kim đều chỉ đúng vào các số trên mặt đồng hồ đấy!",
+      "paperTipVi": "Tính 10:10 + 50 phút = 11:00. Lúc 11:00, kim giờ chỉ số 11, kim phút chỉ số 12, kim giây quay đủ 50 vòng vẫn chỉ số 12!",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/imas-de-04-mp-r1-2020/q15-clock-1010.svg",
+        "altEn": "Clock showing 10:10:00",
+        "altVi": "Đồng hồ kim chỉ 10 giờ 10 phút 00 giây",
+        "width": 220,
+        "height": 220
+      },
+      "options": [
+        { "key": "A", "textEn": "24" },
+        { "key": "B", "textEn": "28" },
+        { "key": "C", "textEn": "29" },
+        { "key": "D", "textEn": "35" },
+        { "key": "E", "textEn": "None of the above", "textVi": "Không có đáp án nào đúng" }
+      ],
+      "correctAnswer": "D",
+      "glossaryTerms": ["clock", "hour", "minute", "exactly", "sum"],
+      "lessonSteps": [
+        {
+          "id": "q15-s1",
+          "titleVi": "Tìm thời điểm sau 50 phút",
+          "narrationVi": "Ban đầu đồng hồ chỉ 10 giờ 10 phút 00 giây. Sau đúng 50 phút nữa, đồng hồ chỉ 11 giờ 00 phút 00 giây.",
+          "subtitleVi": "10:10:00 + 50 phút = 11:00:00.",
+          "durationSec": 6,
+          "visual": {
+            "kind": "equation",
+            "title": "Thời gian mới",
+            "lines": ["10:10:00 + 50 phút = 11:00:00"],
+            "highlight": "Đúng 11 giờ tròn"
+          }
+        },
+        {
+          "id": "q15-s2",
+          "titleVi": "Xác định vị trí 3 kim và cộng tổng",
+          "narrationVi": "Lúc 11 giờ đúng: kim giờ chỉ số 11, kim phút chỉ số 12, và kim giây sau đúng 50 phút tròn lại quay về chỉ số 12. Tổng là 11 cộng 12 cộng 12 bằng 35. Chọn đáp án D!",
+          "subtitleVi": "11 + 12 + 12 = 35 → Đáp án D.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Tổng 3 số được chỉ",
+            "lines": [
+              "• Kim giờ chỉ: 11",
+              "• Kim phút chỉ: 12",
+              "• Kim giây chỉ: 12",
+              "→ Tổng = 11 + 12 + 12 = 35"
+            ],
+            "highlight": "Đáp án đúng: D (35)",
+            "badge": "D",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "section": "part2",
+      "kind": "multiple-choice",
+      "problemType": "number-sense",
+      "promptEn": "Given that the sum of the three smallest numbers among 11 consecutive positive integers is 63, what is the largest number among these 11 numbers?",
+      "promptVi": "Biết rằng tổng của ba số nhỏ nhất trong 11 số nguyên dương liên tiếp bằng 63. Hỏi số lớn nhất trong 11 số đó là bao nhiêu?",
+      "hintVi": "Tổng 3 số liên tiếp bằng 63 thì số ở giữa chính là trung bình cộng 63 ÷ 3 = 21! Từ đó tìm ra số nhỏ nhất rồi cộng thêm 10 để tới số thứ 11 nhé.",
+      "paperTipVi": "Số thứ hai = 63 ÷ 3 = 21 → ba số đầu là 20, 21, 22. Số thứ 11 lớn hơn số thứ 1 là 10 đơn vị!",
+      "options": [
+        { "key": "A", "textEn": "11" },
+        { "key": "B", "textEn": "21" },
+        { "key": "C", "textEn": "22" },
+        { "key": "D", "textEn": "30" },
+        { "key": "E", "textEn": "31" }
+      ],
+      "correctAnswer": "D",
+      "glossaryTerms": ["sum", "smallest", "consecutive", "largest"],
+      "lessonSteps": [
+        {
+          "id": "q16-s1",
+          "titleVi": "Tìm 3 số nhỏ nhất",
+          "narrationVi": "Ba số tự nhiên liên tiếp có tổng là 63 thì số đứng giữa bằng 63 chia 3 bằng 21. Vậy ba số nhỏ nhất là 20, 21 và 22.",
+          "subtitleVi": "63 ÷ 3 = 21 → 3 số đầu: 20, 21, 22.",
+          "durationSec": 7,
+          "visual": {
+            "kind": "equation",
+            "title": "Tìm số đầu tiên",
+            "lines": ["Số thứ 2 = 63 ÷ 3 = 21", "→ Ba số đầu: 20, 21, 22"],
+            "highlight": "Số nhỏ nhất (thứ 1) là 20"
+          }
+        },
+        {
+          "id": "q16-s2",
+          "titleVi": "Tìm số lớn nhất trong 11 số",
+          "narrationVi": "Trong dãy 11 số liên tiếp bắt đầu từ 20, số thứ 11 lớn hơn số đầu tiên 10 đơn vị: 20 cộng 10 bằng 30. Chọn đáp án D!",
+          "subtitleVi": "20 + (11 − 1) = 30 → Đáp án D.",
+          "durationSec": 6,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Số lớn nhất (số thứ 11)",
+            "lines": ["20 + 10 = 30", "(Dãy: 20, 21, 22, ..., 30)"],
+            "highlight": "Đáp án đúng: D (30)",
+            "badge": "D",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "section": "part2",
+      "kind": "multiple-choice",
+      "problemType": "geometry",
+      "promptEn": "The figure on the lower left shows a cube, where the numbers from 1 to 6 are written on each face such that the sum of the numbers in any two opposite faces are all equal. If the figure on the lower right shows the diagram of the flattened view of the same cube, what is the number that is represented by ☆?",
+      "promptVi": "Hình bên trái là một khối lập phương được viết các số từ 1 đến 6 lên 6 mặt sao cho tổng hai số ở hai mặt đối diện luôn bằng nhau. Hình bên phải là hình khai triển (trải phẳng) của chính khối lập phương đó. Hỏi dấu ☆ biểu diễn số nào?",
+      "hintVi": "Tổng các số từ 1 đến 6 là 21, chia đều cho 3 cặp mặt đối diện nên mỗi cặp có tổng bằng 7! Hãy gấp hình bên phải lại xem ☆ đối diện với mặt nào nhé.",
+      "paperTipVi": "Chọn ô ở giữa hàng ngang làm mặt đáy, gấp 4 mặt xung quanh lên sẽ thấy ☆ nằm đối diện thẳng với mặt số 6!",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/imas-de-04-mp-r1-2020/q17-cube-net.svg",
+        "altEn": "Cube showing 5, 6, 3 and flattened net with star and 6",
+        "altVi": "Khối lập phương ghi số 5, 6, 3 và bản trải phẳng có dấu sao và số 6",
+        "width": 420,
+        "height": 170
+      },
+      "options": [
+        { "key": "A", "textEn": "1" },
+        { "key": "B", "textEn": "2" },
+        { "key": "C", "textEn": "3" },
+        { "key": "D", "textEn": "4" },
+        { "key": "E", "textEn": "5" }
+      ],
+      "correctAnswer": "A",
+      "glossaryTerms": ["figure", "sum", "equal-to", "shown"],
+      "lessonSteps": [
+        {
+          "id": "q17-s1",
+          "titleVi": "Tìm tổng hai mặt đối diện",
+          "narrationVi": "Các số từ 1 đến 6 có tổng là 1 + 2 + 3 + 4 + 5 + 6 = 21. Vì có 3 cặp mặt đối diện có tổng bằng nhau nên mỗi cặp có tổng là 21 chia 3 bằng 7.",
+          "subtitleVi": "Tổng hai mặt đối diện = 7 (1↔6, 2↔5, 3↔4).",
+          "durationSec": 7,
+          "visual": {
+            "kind": "equation",
+            "title": "Tính tổng hai mặt đối diện",
+            "lines": ["1 + 2 + 3 + 4 + 5 + 6 = 21", "21 ÷ 3 cặp = 7"],
+            "highlight": "Hai mặt đối diện luôn có tổng bằng 7"
+          }
+        },
+        {
+          "id": "q17-s2",
+          "titleVi": "Gấp hình trải phẳng tìm mặt đối diện với ☆",
+          "narrationVi": "Nếu đặt ô giữa hàng ngang làm đáy, ô bên phải gấp lên làm mặt phải, ô số 6 ở dưới gấp thành mặt trước; còn ô bên trái gấp làm mặt trái, ô ☆ ở trên gấp thành mặt sau. Như vậy ☆ đối diện với số 6, nên ☆ = 7 − 6 = 1. Chọn đáp án A!",
+          "subtitleVi": "☆ đối diện mặt 6 → ☆ = 7 − 6 = 1 (Đáp án A).",
+          "durationSec": 9,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Tìm giá trị ☆",
+            "lines": ["Mặt ☆ đối diện với mặt số 6", "☆ = 7 − 6 = 1"],
+            "highlight": "Đáp án đúng: A (1)",
+            "badge": "A",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "section": "part2",
+      "kind": "multiple-choice",
+      "problemType": "cryptarithm",
+      "promptEn": "In the expression below, letters A, B, C, D and E represent five different digits from 0 to 9. Which of the following letters has the largest value?",
+      "promptVi": "Trong phép trừ dưới đây, các chữ cái A, B, C, D và E đại diện cho năm chữ số khác nhau từ 0 đến 9. Hỏi chữ cái nào có giá trị lớn nhất?",
+      "hintVi": "Tính lần lượt từng cột từ phải sang trái (hàng đơn vị trước): C − 2 = 9 (nhớ mượn 1 chục!), rồi sang cột hàng chục, trăm, nghìn, chục nghìn nhé!",
+      "paperTipVi": "Chú ý: C − 2 = 9 ⇒ C = 1 (mượn 1 ở hàng chục). Khi đó cột hàng chục còn 3 − E = 7 (lại mượn 1) ⇒ E = 6!",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/imas-de-04-mp-r1-2020/q18-subtraction.svg",
+        "altEn": "Vertical subtraction A8B4C minus 4D6E2 equals 13579",
+        "altVi": "Phép trừ cột dọc A8B4C - 4D6E2 = 13579",
+        "width": 280,
+        "height": 140
+      },
+      "options": [
+        { "key": "A", "textEn": "A" },
+        { "key": "B", "textEn": "B" },
+        { "key": "C", "textEn": "C" },
+        { "key": "D", "textEn": "D" },
+        { "key": "E", "textEn": "E" }
+      ],
+      "correctAnswer": "E",
+      "glossaryTerms": ["different-letters", "digit", "subtraction", "largest", "value"],
+      "lessonSteps": [
+        {
+          "id": "q18-s1",
+          "titleVi": "Giải cột đơn vị, chục và trăm",
+          "narrationVi": "Từ phải sang trái: ở hàng đơn vị, C trừ 2 bằng 9 (có mượn) nên C = 1. Hàng chục còn 4 trừ 1 bằng 3; 3 trừ E bằng 7 (mượn 1) nên 13 trừ 7 được E = 6. Hàng trăm: B trừ 1 rồi trừ 6 bằng 5, suy ra B = 2 (mượn 1 từ hàng nghìn).",
+          "subtitleVi": "C = 1, E = 6, B = 2.",
+          "durationSec": 10,
+          "visual": {
+            "kind": "equation",
+            "title": "Tìm C, E, B",
+            "lines": [
+              "Hàng đơn vị: 11 − 2 = 9 → C = 1 (mượn 1)",
+              "Hàng chục: 13 − E = 7 → E = 6 (mượn 1)",
+              "Hàng trăm: (B − 1) − 6 = 5 → B = 2 (mượn 1)"
+            ],
+            "highlight": "C = 1, E = 6, B = 2"
+          }
+        },
+        {
+          "id": "q18-s2",
+          "titleVi": "Giải tiếp D, A và so sánh",
+          "narrationVi": "Ở hàng nghìn, 8 bị mượn 1 còn 7; 7 trừ D bằng 3 nên D = 4. Hàng chục nghìn: A trừ 4 bằng 1 nên A = 5. Thử lại 58241 trừ 44662 bằng 13579, chuẩn xác! Trong năm số 5, 2, 1, 4, 6 thì E = 6 lớn nhất. Chọn đáp án E!",
+          "subtitleVi": "A = 5, B = 2, C = 1, D = 4, E = 6 → lớn nhất là E.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Kết quả giải mã",
+            "lines": [
+              "A = 5, B = 2, C = 1, D = 4, E = 6",
+              "Kiểm tra: 58241 − 44662 = 13579"
+            ],
+            "highlight": "Đáp án đúng: E (E = 6)",
+            "badge": "E",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "section": "part2",
+      "kind": "multiple-choice",
+      "problemType": "combinatorics-logic",
+      "promptEn": "There are 23 identical beads in a drawer, of which 8 are white and 15 are black. If you blindly take out the beads one at a time from the drawer, at least how many must be taken out to ensure that there are more black beads than white beads?",
+      "promptVi": "Trong ngăn kéo có 23 hạt giống nhau gồm 8 hạt trắng và 15 hạt đen. Nếu nhắm mắt lấy từng hạt ra một cách ngẫu nhiên, phải lấy ít nhất bao nhiêu hạt để chắc chắn số hạt đen lấy ra nhiều hơn số hạt trắng?",
+      "hintVi": "Hãy nghĩ đến trường hợp XUI XẺO NHẤT (Nguyên lý Dirichlet): giả sử ban đầu con bốc ra toàn hạt trắng trước (tối đa 8 hạt trắng), sau đó phải bốc thêm ít nhất mấy hạt đen để số đen > 8 nhỉ?",
+      "paperTipVi": "Xui nhất: lấy hết 8 hạt trắng trước, rồi thêm 9 hạt đen (vì 9 > 8) ⇒ 8 + 9 = 17 hạt!",
+      "options": [
+        { "key": "A", "textEn": "1" },
+        { "key": "B", "textEn": "8" },
+        { "key": "C", "textEn": "15" },
+        { "key": "D", "textEn": "17" },
+        { "key": "E", "textEn": "23" }
+      ],
+      "correctAnswer": "D",
+      "glossaryTerms": ["same", "taken-out", "at-least-not-exceed", "more-than"],
+      "lessonSteps": [
+        {
+          "id": "q19-s1",
+          "titleVi": "Xét trường hợp xui xẻo nhất",
+          "narrationVi": "Để CHẮC CHẮN số hạt đen nhiều hơn số hạt trắng dù có bốc xui thế nào đi nữa, ta xét tình huống xấu nhất: 8 hạt đầu tiên bốc ra đều là hạt trắng.",
+          "subtitleVi": "Tệ nhất: bốc hết cả 8 hạt trắng trước.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "highlight-text",
+            "title": "Tình huống xấu nhất",
+            "lines": [
+              "• Nếu bốc được 8 hạt trắng rồi...",
+              "• Số hạt đen còn lại trong hộp là 15 hạt",
+              "• Để số hạt đen > 8, cần bốc ít nhất 9 hạt đen"
+            ],
+            "highlight": "8 trắng + 9 đen = 17 hạt"
+          }
+        },
+        {
+          "id": "q19-s2",
+          "titleVi": "Kiểm tra số hạt tối thiểu",
+          "narrationVi": "Nếu chỉ lấy 16 hạt, có thể rơi vào đúng 8 trắng và 8 đen (bằng nhau, chưa nhiều hơn!). Khi lấy đến hạt thứ 17, dù thế nào số hạt đen cũng ít nhất là 9, chắc chắn nhiều hơn số hạt trắng. Chọn đáp án D!",
+          "subtitleVi": "16 hạt có thể 8 trắng – 8 đen → phải lấy 17 hạt (Đáp án D).",
+          "durationSec": 8,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Số hạt ít nhất cần lấy",
+            "lines": ["8 (hạt trắng) + 9 (hạt đen) = 17 hạt"],
+            "highlight": "Đáp án đúng: D (17)",
+            "badge": "D",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "section": "part2",
+      "kind": "multiple-choice",
+      "problemType": "geometry",
+      "promptEn": "In the figure below, ABCD is a square with an area of 2020 cm². Connect the midpoints of each side to get square EFGH and then connect the midpoints of each side of square EFGH to get square MNPQ. What is the area, in cm², of the shaded region?",
+      "promptVi": "Trong hình dưới đây, ABCD là hình vuông có diện tích 2020 cm². Nối trung điểm các cạnh của hình vuông ABCD được hình vuông EFGH, rồi nối trung điểm các cạnh của EFGH được hình vuông MNPQ. Hỏi diện tích phần tô đậm là bao nhiêu cm²?",
+      "hintVi": "Mỗi lần nối trung điểm các cạnh một hình vuông, diện tích hình vuông mới luôn bằng đúng một nửa (1/2) diện tích hình vuông bên ngoài!",
+      "paperTipVi": "Diện tích EFGH = 2020 ÷ 2 = 1010 cm². Diện tích MNPQ = 1010 ÷ 2 = 505 cm². Phần tô đậm chính là EFGH trừ đi MNPQ!",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/imas-de-04-mp-r1-2020/q20-nested-squares.svg",
+        "altEn": "Nested squares ABCD, EFGH, and MNPQ with shaded region between EFGH and MNPQ",
+        "altVi": "Ba hình vuông lồng nhau ABCD, EFGH và MNPQ",
+        "width": 260,
+        "height": 260
+      },
+      "options": [
+        { "key": "A", "textEn": "400" },
+        { "key": "B", "textEn": "404" },
+        { "key": "C", "textEn": "450" },
+        { "key": "D", "textEn": "500" },
+        { "key": "E", "textEn": "505" }
+      ],
+      "correctAnswer": "E",
+      "glossaryTerms": ["square", "area", "figure"],
+      "lessonSteps": [
+        {
+          "id": "q20-s1",
+          "titleVi": "Tính diện tích hình vuông EFGH",
+          "narrationVi": "Khi nối 4 trung điểm của hình vuông ABCD, 4 tam giác góc ngoài có diện tích gộp lại đúng bằng hình vuông EFGH bên trong. Do đó diện tích EFGH bằng một nửa ABCD, tức là 2020 chia 2 bằng 1010 cm².",
+          "subtitleVi": "Diện tích EFGH = 2020 ÷ 2 = 1010 cm².",
+          "durationSec": 8,
+          "visual": {
+            "kind": "equation",
+            "title": "Diện tích hình vuông giữa EFGH",
+            "lines": ["S(EFGH) = 2020 ÷ 2 = 1010 cm²"],
+            "highlight": "Nối trung điểm → diện tích giảm một nửa"
+          }
+        },
+        {
+          "id": "q20-s2",
+          "titleVi": "Tìm diện tích phần tô đậm",
+          "narrationVi": "Tương tự, hình vuông trong cùng MNPQ có diện tích bằng một nửa EFGH, tức là 1010 chia 2 bằng 505 cm². Phần tô đậm nằm giữa EFGH và MNPQ nên diện tích cũng chính bằng 1010 trừ 505 bằng 505 cm². Chọn đáp án E!",
+          "subtitleVi": "S(MNPQ) = 505 cm² → Phần tô đậm = 1010 − 505 = 505 cm² (Đáp án E).",
+          "durationSec": 8,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Diện tích phần tô đậm",
+            "lines": [
+              "S(MNPQ) = 1010 ÷ 2 = 505 cm²",
+              "Phần tô đậm = 1010 − 505 = 505 cm²"
+            ],
+            "highlight": "Đáp án đúng: E (505)",
+            "badge": "E",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "section": "part3",
+      "kind": "short-answer",
+      "problemType": "patterns",
+      "promptEn": "In a park, there is a viewing trail that was paved with identical regular pentagonal stone bricks such that one side of a brick is connected to one side of another brick, as shown in the diagram. The gardener plans to make fences to each side of these stone bricks that are not in contact with the other stone bricks with a wooden board. If a total of 2021 wooden boards are needed to pave this trail, how many stone bricks are used?",
+      "promptVi": "Trong công viên có một lối đi lát bằng các viên gạch đá hình ngũ giác đều giống nhau sao cho cạnh của viên này ghép khít với một cạnh của viên kia như hình vẽ. Người làm vườn đặt 1 tấm ván gỗ dọc theo mỗi cạnh gạch không tiếp xúc với viên gạch khác. Biết cần tổng cộng 2021 tấm ván gỗ, hỏi đã dùng bao nhiêu viên gạch đá?",
+      "hintVi": "Xét quy luật với 1, 2, 3 viên gạch: 1 viên có 5 cạnh trống; thêm 1 viên mới sẽ che mất 2 cạnh ghép nhau nhưng thêm 5 cạnh mới ⇒ mỗi viên thêm vào tăng thêm 5 - 2 = 3 tấm ván!",
+      "paperTipVi": "Số tấm ván = 3 × (số viên gạch) + 2. Suy ra 3 × n + 2 = 2021 ⇒ n = (2021 - 2) ÷ 3!",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/imas-de-04-mp-r1-2020/q21-pentagon-trail.svg",
+        "altEn": "Trail paved with regular pentagonal stone bricks",
+        "altVi": "Lối đi lát các viên gạch hình ngũ giác đều nối tiếp nhau",
+        "width": 420,
+        "height": 130
+      },
+      "correctAnswer": "673",
+      "acceptedAnswers": ["673"],
+      "answerUnitVi": "viên gạch",
+      "glossaryTerms": ["pentagon", "same", "total", "shown"],
+      "lessonSteps": [
+        {
+          "id": "q21-s1",
+          "titleVi": "Tìm quy luật số tấm ván theo số viên gạch",
+          "narrationVi": "Với 1 viên gạch ngũ giác: có 5 cạnh trống nên cần 5 tấm ván. Ghép thêm viên thứ 2: mất 2 cạnh tiếp xúc ở giữa nhưng tăng thêm 5 cạnh mới, nên cộng thêm 3 tấm ván thành 8 tấm. Với 3 viên cần 11 tấm.",
+          "subtitleVi": "1 viên → 5 tấm; 2 viên → 8 tấm; 3 viên → 11 tấm.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "equation",
+            "title": "Công thức theo số viên gạch (n)",
+            "lines": [
+              "n = 1: 5 = 3 × 1 + 2",
+              "n = 2: 8 = 3 × 2 + 2",
+              "n = 3: 11 = 3 × 3 + 2",
+              "→ Tổng số tấm ván = 3 × n + 2"
+            ],
+            "highlight": "Mỗi viên ở giữa đóng góp 3 cạnh trống + 2 cạnh đầu cuối"
+          }
+        },
+        {
+          "id": "q21-s2",
+          "titleVi": "Tìm số viên gạch khi có 2021 tấm ván",
+          "narrationVi": "Ta có 3 nhân số viên gạch cộng 2 bằng 2021. Lấy 2021 trừ 2 được 2019, rồi chia cho 3 được 673 viên gạch!",
+          "subtitleVi": "(2021 − 2) ÷ 3 = 2019 ÷ 3 = 673 viên gạch.",
+          "durationSec": 7,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Số viên gạch đã dùng",
+            "lines": ["3 × n + 2 = 2021", "n = (2021 − 2) ÷ 3 = 673"],
+            "highlight": "Đáp án đúng: 673",
+            "badge": "673",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "section": "part3",
+      "kind": "short-answer",
+      "problemType": "combinatorics-logic",
+      "promptEn": "A school conducted a survey to all of its 216 students in the fifth grade. The results were as follows: 100 does not like to read comic books, 85 does not like to read novels and 33 does not like to read both comic books and novels. How many students like to read both comic books and novels?",
+      "promptVi": "Một trường khảo sát toàn bộ 216 học sinh khối lớp 5. Kết quả cho thấy: 100 bạn không thích đọc truyện tranh, 85 bạn không thích đọc tiểu thuyết và 33 bạn không thích đọc cả hai loại. Hỏi có bao nhiêu học sinh thích đọc CẢ HAI loại (truyện tranh và tiểu thuyết)?",
+      "hintVi": "Dùng sơ đồ Venn cho nhóm KHÔNG thích! Số bạn không thích ít nhất 1 trong 2 loại = 100 + 85 - 33 = 152 bạn. Phần còn lại chính là các bạn thích cả hai!",
+      "paperTipVi": "Vẽ 2 vòng tròn giao nhau biểu diễn 'Không thích truyện tranh' (100) và 'Không thích tiểu thuyết' (85) với phần chung là 33.",
+      "correctAnswer": "64",
+      "acceptedAnswers": ["64"],
+      "answerUnitVi": "học sinh",
+      "glossaryTerms": ["total", "following", "result"],
+      "lessonSteps": [
+        {
+          "id": "q22-s1",
+          "titleVi": "Đếm số bạn không thích ít nhất một loại",
+          "narrationVi": "Số bạn không thích truyện tranh là 100, không thích tiểu thuyết là 85, nhưng trong đó có 33 bạn bị đếm lặp hai lần vì không thích cả hai. Vậy số bạn không thích ít nhất một loại là 100 cộng 85 trừ 33 bằng 152 bạn.",
+          "subtitleVi": "Không thích ít nhất 1 loại = 100 + 85 − 33 = 152 bạn.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "equation",
+            "title": "Áp dụng công thức biểu đồ Venn",
+            "lines": [
+              "Không thích ít nhất 1 loại:",
+              "100 + 85 − 33 = 152 (học sinh)"
+            ],
+            "highlight": "152 bạn có ít nhất 1 loại không thích"
+          }
+        },
+        {
+          "id": "q22-s2",
+          "titleVi": "Tìm số bạn thích cả hai loại",
+          "narrationVi": "Những bạn thích cả hai loại chính là phần còn lại ngoài 152 bạn trên. Lấy tổng 216 trừ 152 bằng 64 học sinh!",
+          "subtitleVi": "216 − 152 = 64 học sinh.",
+          "durationSec": 6,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Số học sinh thích cả hai loại",
+            "lines": ["216 − 152 = 64 (học sinh)"],
+            "highlight": "Đáp án đúng: 64",
+            "badge": "64",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "section": "part3",
+      "kind": "short-answer",
+      "problemType": "word-problems",
+      "promptEn": "Some overlapping circles divide the plane into several regions. Numbers are filled in these areas such that for any pair of overlapping circles, say A and B, the number in the intersection area of circle A and B is the average of the two numbers in the areas solely in A or B. For example, the figure shows 3 = (1 + 5)/2, 8 = (5 + 11)/2 and 12 = (11 + 13)/2. In the figure below, there are five overlapping circles and ten numbers are filled according to the conditions above. What is the sum of the numbers a and b?",
+      "promptVi": "Các hình tròn giao nhau chia mặt phẳng thành các miền. Số điền trong phần giao của hai hình tròn A và B luôn bằng trung bình cộng của hai số ở hai phần riêng của A và B (như ví dụ: 3 = (1+5)/2, 8 = (5+11)/2, 12 = (11+13)/2). Ở hình bên dưới có 5 hình tròn giao nhau và 10 số theo đúng quy luật đó. Hỏi tổng a + b bằng bao nhiêu?",
+      "hintVi": "Tuyệt chiêu cực nhanh: (c + a) = 15 × 2 = 30; (b + e) = 20 × 2 = 40; (c + e) = 17 × 2 = 34! Cộng (c + a) + (b + e) rồi trừ đi (c + e) là ra ngay a + b mà chẳng cần tìm từng số!",
+      "paperTipVi": "Viết 3 tổng: a + c = 30, b + e = 40, c + e = 34. Suy ra a + b = 30 + 40 - 34!",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/imas-de-04-mp-r1-2020/q23-overlapping-circles.svg",
+        "altEn": "Five overlapping circles in a ring with overlap values 15, 30, 28, 20, 17",
+        "altVi": "Ví dụ 4 vòng tròn và bài toán 5 vòng tròn giao nhau với các chữ a, b, c, d, e",
+        "width": 420,
+        "height": 350
+      },
+      "correctAnswer": "36",
+      "acceptedAnswers": ["36"],
+      "glossaryTerms": ["circle", "sum", "shown", "rule"],
+      "lessonSteps": [
+        {
+          "id": "q23-s1",
+          "titleVi": "Chuyển trung bình cộng thành tổng hai số",
+          "narrationVi": "Vì số ở phần giao bằng trung bình cộng nên tổng hai số ở hai bên luôn bằng 2 lần số ở phần giao. Ta nhìn các phần giao chứa a, b, c, e: a + c = 15 × 2 = 30; b + e = 20 × 2 = 40; và c + e = 17 × 2 = 34.",
+          "subtitleVi": "a + c = 30, b + e = 40, c + e = 34.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "equation",
+            "title": "Các cặp tổng từ hình vẽ",
+            "lines": [
+              "a + c = 15 × 2 = 30",
+              "b + e = 20 × 2 = 40",
+              "c + e = 17 × 2 = 34"
+            ],
+            "highlight": "Cộng 2 dòng đầu: a + b + c + e = 70"
+          }
+        },
+        {
+          "id": "q23-s2",
+          "titleVi": "Tính nhanh a + b và kiểm chứng",
+          "narrationVi": "Cộng hai phương trình đầu được a + b + c + e = 30 + 40 = 70. Trừ đi c + e = 34, ta có ngay a + b = 70 − 34 = 36! Nếu giải đầy đủ cả vòng còn tìm được a = 20, b = 16, c = 10, d = 40, e = 24.",
+          "subtitleVi": "a + b = (30 + 40) − 34 = 36.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Tổng a + b",
+            "lines": [
+              "a + b = (a + c) + (b + e) − (c + e)",
+              "= 30 + 40 − 34 = 36",
+              "(Nghiệm đầy đủ: a=20, b=16, c=10, d=40, e=24)"
+            ],
+            "highlight": "Đáp án đúng: 36",
+            "badge": "36",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "section": "part3",
+      "kind": "short-answer",
+      "problemType": "geometry",
+      "promptEn": "The figure below shows one H-shaped paper, where each corner is a right angle. What is the perimeter, in cm, of the shaded region?",
+      "promptVi": "Hình dưới đây là một tờ giấy hình chữ H có các góc đều là góc vuông. Hỏi chu vi của phần tô đậm bằng bao nhiêu cm?",
+      "hintVi": "Hãy chia các cạnh thành nhóm cạnh NGANG và nhóm cạnh ĐỨNG! Các nét ngang bên trên và bên dưới cộng lại đều bằng 16 cm; còn các nét đứng thì sao nhỉ?",
+      "paperTipVi": "Tổng các đoạn ngang = 16 + 16 = 32 cm. Tổng các đoạn đứng = 20 + 20 + (20 - 4) + (20 - 4) = 72 cm!",
+      "diagram": {
+        "type": "svg",
+        "src": "/diagrams/imas-de-04-mp-r1-2020/q24-h-shape.svg",
+        "altEn": "Shaded H-shape with width 16 cm, height 20 cm, crossbar height 4 cm",
+        "altVi": "Hình chữ H rộng 16 cm, cao 20 cm, thanh ngang cao 4 cm",
+        "width": 280,
+        "height": 230
+      },
+      "correctAnswer": "104",
+      "acceptedAnswers": ["104"],
+      "answerUnitVi": "cm",
+      "glossaryTerms": ["perimeter", "figure", "centimeter-meter"],
+      "lessonSteps": [
+        {
+          "id": "q24-s1",
+          "titleVi": "Cộng tất cả các cạnh nằm ngang",
+          "narrationVi": "Tất cả các cạnh nằm ngang phía trên gồm hai đầu cột và cạnh ngang giữa khi đẩy thẳng hàng có tổng đúng bằng chiều rộng 16 cm. Tương tự phía dưới cũng có tổng là 16 cm. Vậy tổng các cạnh ngang là 16 cộng 16 bằng 32 cm.",
+          "subtitleVi": "Tổng cạnh ngang = 16 × 2 = 32 cm.",
+          "durationSec": 8,
+          "visual": {
+            "kind": "equation",
+            "title": "Bước 1: Tổng các cạnh ngang",
+            "lines": ["Phía trên: 16 cm • Phía dưới: 16 cm", "Tổng cạnh ngang = 16 + 16 = 32 cm"],
+            "highlight": "Các cạnh ngang = 32 cm"
+          }
+        },
+        {
+          "id": "q24-s2",
+          "titleVi": "Cộng các cạnh đứng và tính chu vi",
+          "narrationVi": "Hai cạnh đứng ngoài cùng mỗi cạnh dài 20 cm. Hai hốc ở giữa (trên và dưới thanh ngang dày 4 cm) mỗi bên có hai cạnh đứng, cộng lại dài 20 trừ 4 bằng 16 cm mỗi bên! Vậy tổng cạnh đứng là 20 + 20 + 16 + 16 = 72 cm. Cộng cả ngang và đứng: 32 + 72 = 104 cm!",
+          "subtitleVi": "Cạnh đứng: 20 + 20 + 16 + 16 = 72 cm → Chu vi = 32 + 72 = 104 cm.",
+          "durationSec": 9,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Chu vi hình chữ H",
+            "lines": [
+              "Cạnh ngang: 16 × 2 = 32 cm",
+              "Cạnh đứng: 20 × 2 + (20 − 4) × 2 = 72 cm",
+              "Chu vi = 32 + 72 = 104 cm"
+            ],
+            "highlight": "Đáp án đúng: 104",
+            "badge": "104",
+            "tone": "success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "section": "part3",
+      "kind": "short-answer",
+      "problemType": "combinatorics-logic",
+      "promptEn": "Grace wants to buy a total of 10 puppets, which have four kinds namely: Octopus, Mouse, Rhino and Dog puppet using the $700 that she has. The unit prices of these four puppets are $30, $50, $70 and $110, respectively. If she must buy at least one type of each puppet, how many different purchase combinations are there in total?",
+      "promptVi": "Grace muốn dùng đúng 700 đô la để mua tổng cộng 10 con rối gồm 4 loại: Bạch tuộc, Chuột, Tê giác và Chó. Giá mỗi con lần lượt là 30, 50, 70 và 110 đô la. Biết Grace phải mua ít nhất 1 con mỗi loại, hỏi có tất cả bao nhiêu cách mua khác nhau?",
+      "hintVi": "Mua trước mỗi loại 1 con tốn 30 + 50 + 70 + 110 = 260 đô la! Số tiền còn lại 700 - 260 = 440 đô la để mua thêm 6 con nữa. Chia cả hai cho 10 và trừ đi 3×6 = 18 cho gọn phép tính nhé!",
+      "paperTipVi": "Sau khi mua mỗi loại 1 con, cần mua thêm 6 con với 440 đô. Chuyển thành (2×b + 4×c + 8×d) = 44 - 18 = 26, suy ra b + 2c + 4d = 13 với b+c+d ≤ 6!",
+      "correctAnswer": "4",
+      "acceptedAnswers": ["4"],
+      "answerUnitVi": "cách mua",
+      "glossaryTerms": ["total", "respectively", "at-least-not-exceed"],
+      "lessonSteps": [
+        {
+          "id": "q25-s1",
+          "titleVi": "Rút gọn bài toán sau khi mua mỗi loại 1 con",
+          "narrationVi": "Grace phải mua ít nhất 1 con mỗi loại, tốn 30 + 50 + 70 + 110 = 260 đô la cho 4 con đầu tiên. Vậy còn 6 con nữa mua bằng 700 − 260 = 440 đô la. Nếu tất cả 6 con thêm là Bạch tuộc (30 đô) thì mới tốn 180 đô, dư 440 − 180 = 260 đô la. Chia cho 10, độ chênh là 2b + 4c + 8d = 26, hay b + 2c + 4d = 13!",
+          "subtitleVi": "Mua thêm (a, b, c, d) con: a + b + c + d = 6 và b + 2c + 4d = 13.",
+          "durationSec": 11,
+          "visual": {
+            "kind": "equation",
+            "title": "Đưa về phương trình nhỏ gọn",
+            "lines": [
+              "Mua trước 1 con mỗi loại: 4 con = $260",
+              "Còn 6 con = $440 → chia 10: 3a + 5b + 7c + 11d = 44",
+              "Trừ 3×(a+b+c+d=6): 2b + 4c + 8d = 26",
+              "→ b + 2c + 4d = 13 (với b + c + d ≤ 6)"
+            ],
+            "highlight": "Thử theo số con Chó mua thêm (d = 0, 1, 2, 3)"
+          }
+        },
+        {
+          "id": "q25-s2",
+          "titleVi": "Liệt kê theo số con Chó (d)",
+          "narrationVi": "Ta thử d từ 0 đến 3 để b + 2c + 4d = 13 và b + c + d không vượt quá 6. Với d = 0: b + 2c = 13 nên b + c ít nhất là 7 (loại). Với d = 1: b + 2c = 9, chỉ có (b, c) = (1, 4) thỏa b + c + d = 6. Với d = 2: b + 2c = 5, có hai cặp (1, 2) và (3, 1) thỏa mãn. Với d = 3: b + 2c = 1, chỉ có cặp (1, 0) thỏa mãn. Vậy có đúng 4 cách mua!",
+          "subtitleVi": "4 bộ (Bạch tuộc, Chuột, Tê giác, Chó): (1,2,5,2), (2,2,3,3), (1,4,2,3), (3,2,1,4).",
+          "durationSec": 12,
+          "visual": {
+            "kind": "answer-reveal",
+            "title": "Liệt kê đủ 4 cách mua hợp lệ",
+            "lines": [
+              "1) d=1 thêm: (Bạch tuộc, Chuột, Tê giác, Chó) = (1, 2, 5, 2) → $700",
+              "2) d=2 thêm: (2, 2, 3, 3) → $700",
+              "3) d=2 thêm: (1, 4, 2, 3) → $700",
+              "4) d=3 thêm: (3, 2, 1, 4) → $700"
+            ],
+            "highlight": "Đáp án đúng: 4",
+            "badge": "4",
+            "tone": "success"
+          }
+        }
+      ]
+    }
+  ]
+}

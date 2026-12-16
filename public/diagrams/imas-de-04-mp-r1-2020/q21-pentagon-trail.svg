@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 130" width="420" height="130" role="img" aria-label="Trail paved with regular pentagonal stone bricks">
+  <rect width="420" height="130" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <!-- Regular pentagons alternating orientation along x -->
+  <!-- Wait: let's compute exact vertices of alternating regular pentagons sharing edges!
+       Side s = 34. Circumradius R = s/(2*sin(36)) = 28.92, apothem a = 23.4.
+       Pentagon 1 (pointing up-left? Let's use upright & inverted alternating shifted by dx = s*cos(36)+...):
+       Actually, two regular pentagons share an edge at angle +/-18 deg from vertical!
+       Let edge length s = 34.
+       Pentagon P0 centered at (110, 56), pointing down-right? Even simpler:
+       Standard regular pentagon with a horizontal top/bottom edge:
+       Let's place P1 with flat top edge? No, flat bottom edge: angles of vertices from center:
+       90-36=54, 54+72=126, 198, 270, 342 (in screen coords y down: -90 is up).
+       If P1 has vertex pointing UP (-90 deg) and bottom edge horizontal (54 & 126 deg -> wait: sin(54)=0.809 -> y=+0.809R):
+       Then P1's right-lower edge goes from angle 342 deg (-18 deg) to 54 deg! Angle of that edge is 18 deg from vertical.
+       Wait: a mirror-flipped pentagon (inverted, pointing DOWN, flat top edge) shares that exact edge!
+       Let's compute exact coordinates with R = 28:
+       cos(18)=0.951, sin(18)=0.309; cos(54)=0.588, sin(54)=0.809.
+       Shared edge between P1 (up) and P2 (down):
+       If P1 center is (cx, cy):
+         top = (cx, cy - R)
+         right-top = (cx + R*0.951, cy - R*0.309)
+         right-bot = (cx + R*0.588, cy + R*0.809)
+         left-bot = (cx - R*0.588, cy + R*0.809)
+         left-top = (cx - R*0.951, cy - R*0.309)
+       Midpoint of right-top to right-bot is at angle +18 deg from center:
+         M = (cx + apothem*cos(18), cy + apothem*sin(18)) where apothem = R*cos(36) = 28*0.809 = 22.65
+       So P2 (inverted) center is at C2 = C1 + (2*apothem*cos(18), 2*apothem*sin(18)) = C1 + (43.09, 14.00)!
+       Wait: P3 (upright) shares right-top edge of P2 (at angle -18 deg from C2):
+       So C3 = C2 + (2*apothem*cos(18), -2*apothem*sin(18)) = C2 + (43.09, -14.00) = C1 + (86.18, 0)!
+       Exact edge-to-edge tiling with zero gaps! Let's check for 5 pentagons:
+       C1 = (94, 58)
+       C2 = (137.1, 72.0) (inverted)
+       C3 = (180.2, 58.0) (upright)
+       C4 = (223.3, 72.0) (inverted)
+       C5 = (266.4, 58.0) (upright)
+       C6 = (309.5, 72.0) (inverted)
+  -->
+  <text x="48" y="54" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#475569">…</text>
+  <g fill="#cbd5e1" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round">
+    <!-- P1 upright at (94, 58) -->
+    <polygon points="94,30 120.6,49.3 110.5,80.7 77.5,80.7 67.4,49.3"/>
+    <!-- P2 inverted at (137.1, 72.0) -->
+    <polygon points="137.1,100 110.5,80.7 120.6,49.3 153.6,49.3 163.7,80.7"/>
+    <!-- P3 upright at (180.2, 58.0) -->
+    <polygon points="180.2,30 206.8,49.3 196.7,80.7 163.7,80.7 153.6,49.3"/>
+    <!-- P4 inverted at (223.3, 72.0) -->
+    <polygon points="223.3,100 196.7,80.7 206.8,49.3 239.8,49.3 249.9,80.7"/>
+    <!-- P5 upright at (266.4, 58.0) -->
+    <polygon points="266.4,30 293.0,49.3 282.9,80.7 249.9,80.7 239.8,49.3"/>
+    <!-- P6 inverted at (309.5, 72.0) -->
+    <polygon points="309.5,100 282.9,80.7 293.0,49.3 326.0,49.3 336.1,80.7"/>
+  </g>
+  <text x="364" y="84" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#475569">…</text>
+</svg>

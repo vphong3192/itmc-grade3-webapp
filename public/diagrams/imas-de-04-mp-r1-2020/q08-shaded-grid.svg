@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280" role="img" aria-label="8 by 8 unit square grid with 32 shaded squares">
+  <rect width="280" height="280" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <g transform="translate(20, 20)" stroke="#1e293b" stroke-width="1.5">
+    <!-- 8x8 grid, cell size = 30px (total 240x240) -->
+    <!-- Row 0: 0,1,0,1, 1,0,1,0 (4 shaded) -->
+    <rect x="0" y="0" width="30" height="30" fill="#ffffff"/>
+    <rect x="30" y="0" width="30" height="30" fill="#94a3b8"/>
+    <rect x="60" y="0" width="30" height="30" fill="#ffffff"/>
+    <rect x="90" y="0" width="30" height="30" fill="#94a3b8"/>
+    <rect x="120" y="0" width="30" height="30" fill="#94a3b8"/>
+    <rect x="150" y="0" width="30" height="30" fill="#ffffff"/>
+    <rect x="180" y="0" width="30" height="30" fill="#94a3b8"/>
+    <rect x="210" y="0" width="30" height="30" fill="#ffffff"/>
+    <!-- Row 1: 1,1,1,0, 0,1,1,1 (6 shaded) -->
+    <rect x="0" y="30" width="30" height="30" fill="#94a3b8"/>
+    <rect x="30" y="30" width="30" height="30" fill="#94a3b8"/>
+    <rect x="60" y="30" width="30" height="30" fill="#94a3b8"/>
+    <rect x="90" y="30" width="30" height="30" fill="#ffffff"/>
+    <rect x="120" y="30" width="30" height="30" fill="#ffffff"/>
+    <rect x="150" y="30" width="30" height="30" fill="#94a3b8"/>
+    <rect x="180" y="30" width="30" height="30" fill="#94a3b8"/>
+    <rect x="210" y="30" width="30" height="30" fill="#94a3b8"/>
+    <!-- Row 2: 0,1,1,0, 0,1,1,0 (4 shaded) -->
+    <rect x="0" y="60" width="30" height="30" fill="#ffffff"/>
+    <rect x="30" y="60" width="30" height="30" fill="#94a3b8"/>
+    <rect x="60" y="60" width="30" height="30" fill="#94a3b8"/>
+    <rect x="90" y="60" width="30" height="30" fill="#ffffff"/>
+    <rect x="120" y="60" width="30" height="30" fill="#ffffff"/>
+    <rect x="150" y="60" width="30" height="30" fill="#94a3b8"/>
+    <rect x="180" y="60" width="30" height="30" fill="#94a3b8"/>
+    <rect x="210" y="60" width="30" height="30" fill="#ffffff"/>
+    <!-- Row 3: 0,0,1,0, 0,1,0,0 (2 shaded) -->
+    <rect x="0" y="90" width="30" height="30" fill="#ffffff"/>
+    <rect x="30" y="90" width="30" height="30" fill="#ffffff"/>
+    <rect x="60" y="90" width="30" height="30" fill="#94a3b8"/>
+    <rect x="90" y="90" width="30" height="30" fill="#ffffff"/>
+    <rect x="120" y="90" width="30" height="30" fill="#ffffff"/>
+    <rect x="150" y="90" width="30" height="30" fill="#94a3b8"/>
+    <rect x="180" y="90" width="30" height="30" fill="#ffffff"/>
+    <rect x="210" y="90" width="30" height="30" fill="#ffffff"/>
+    <!-- Row 4: mirror Row 3 (2 shaded) -->
+    <rect x="0" y="120" width="30" height="30" fill="#ffffff"/>
+    <rect x="30" y="120" width="30" height="30" fill="#ffffff"/>
+    <rect x="60" y="120" width="30" height="30" fill="#94a3b8"/>
+    <rect x="90" y="120" width="30" height="30" fill="#ffffff"/>
+    <rect x="120" y="120" width="30" height="30" fill="#ffffff"/>
+    <rect x="150" y="120" width="30" height="30" fill="#94a3b8"/>
+    <rect x="180" y="120" width="30" height="30" fill="#ffffff"/>
+    <rect x="210" y="120" width="30" height="30" fill="#ffffff"/>
+    <!-- Row 5: mirror Row 2 (4 shaded) -->
+    <rect x="0" y="150" width="30" height="30" fill="#ffffff"/>
+    <rect x="30" y="150" width="30" height="30" fill="#94a3b8"/>
+    <rect x="60" y="150" width="30" height="30" fill="#94a3b8"/>
+    <rect x="90" y="150" width="30" height="30" fill="#ffffff"/>
+    <rect x="120" y="150" width="30" height="30" fill="#ffffff"/>
+    <rect x="150" y="150" width="30" height="30" fill="#94a3b8"/>
+    <rect x="180" y="150" width="30" height="30" fill="#94a3b8"/>
+    <rect x="210" y="150" width="30" height="30" fill="#ffffff"/>
+    <!-- Row 6: mirror Row 1 (6 shaded) -->
+    <rect x="0" y="180" width="30" height="30" fill="#94a3b8"/>
+    <rect x="30" y="180" width="30" height="30" fill="#94a3b8"/>
+    <rect x="60" y="180" width="30" height="30" fill="#94a3b8"/>
+    <rect x="90" y="180" width="30" height="30" fill="#ffffff"/>
+    <rect x="120" y="180" width="30" height="30" fill="#ffffff"/>
+    <rect x="150" y="180" width="30" height="30" fill="#94a3b8"/>
+    <rect x="180" y="180" width="30" height="30" fill="#94a3b8"/>
+    <rect x="210" y="180" width="30" height="30" fill="#94a3b8"/>
+    <!-- Row 7: mirror Row 0 (4 shaded) -->
+    <rect x="0" y="210" width="30" height="30" fill="#ffffff"/>
+    <rect x="30" y="210" width="30" height="30" fill="#94a3b8"/>
+    <rect x="60" y="210" width="30" height="30" fill="#ffffff"/>
+    <rect x="90" y="210" width="30" height="30" fill="#94a3b8"/>
+    <rect x="120" y="210" width="30" height="30" fill="#94a3b8"/>
+    <rect x="150" y="210" width="30" height="30" fill="#ffffff"/>
+    <rect x="180" y="210" width="30" height="30" fill="#94a3b8"/>
+    <rect x="210" y="210" width="30" height="30" fill="#ffffff"/>
+    <!-- Outer crisp border -->
+    <rect x="0" y="0" width="240" height="240" fill="none" stroke="#0f172a" stroke-width="2.2"/>
+  </g>
+</svg>
