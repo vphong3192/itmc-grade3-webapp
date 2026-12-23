@@ -74,6 +74,36 @@ export interface UserSettings {
   showLessonSubtitles: boolean;
 }
 
+export type ScienceActivityId =
+  | "act-1-lunch-tray"
+  | "act-2-digestion"
+  | "act-3-body-systems"
+  | "act-4-body-riddles"
+  | "act-5-plant-food"
+  | "act-6-who-eats-what"
+  | "act-7-pollution"
+  | "act-8-word-hunt";
+
+export interface ScienceActivityRecord {
+  activityId: ScienceActivityId;
+  completed: boolean;
+  bestCorrect: number;
+  totalItems: number;
+  attempts: number;
+  starsAwarded: boolean;
+  updatedAt: string;
+}
+
+export interface ScienceProgress {
+  guideSectionsRead: string[];
+  activities: Partial<Record<ScienceActivityId, ScienceActivityRecord>>;
+  wordHuntFound: string[];
+}
+
+export const SCIENCE_TOTAL_ACTIVITIES = 8;
+export const SCIENCE_TOTAL_WORDS = 15;
+export const SCIENCE_TOTAL_GUIDE_SECTIONS = 4;
+
 export interface StoredAppData {
   version: 1;
   activeExamId: string;
@@ -82,6 +112,7 @@ export interface StoredAppData {
   totalStars: number;
   flashcardKnownIds: string[];
   settings: UserSettings;
+  science?: ScienceProgress;
 }
 
 export interface ProblemTypeAggregateStat {
@@ -125,6 +156,39 @@ function createEmptyExamProgress(examId: string): ExamProgress {
   };
 }
 
+function createEmptyScienceProgress(): ScienceProgress {
+  return {
+    guideSectionsRead: [],
+    activities: {},
+    wordHuntFound: [],
+  };
+}
+
+function normalizeScienceProgress(raw?: Partial<ScienceProgress>): ScienceProgress {
+  if (!raw || typeof raw !== "object") {
+    return createEmptyScienceProgress();
+  }
+  return {
+    guideSectionsRead: Array.isArray(raw.guideSectionsRead)
+      ? raw.guideSectionsRead.filter((id): id is string => typeof id === "string")
+      : [],
+    activities:
+      raw.activities && typeof raw.activities === "object"
+        ? { ...raw.activities }
+        : {},
+    wordHuntFound: Array.isArray(raw.wordHuntFound)
+      ? Array.from(
+          new Set(
+            raw.wordHuntFound
+              .filter((w): w is string => typeof w === "string")
+              .map((w) => w.trim().toUpperCase())
+              .filter(Boolean)
+          )
+        )
+      : [],
+  };
+}
+
 export function createDefaultProgress(defaultExamId = "itmc-2019-g3"): StoredAppData {
   return {
     version: 1,
@@ -143,6 +207,7 @@ export function createDefaultProgress(defaultExamId = "itmc-2019-g3"): StoredApp
       lessonSpeed: 1,
       showLessonSubtitles: true,
     },
+    science: createEmptyScienceProgress(),
   };
 }
 
@@ -218,6 +283,7 @@ export function loadProgress(defaultExamId = "itmc-2019-g3"): StoredAppData {
             : 1,
         showLessonSubtitles: parsed.settings?.showLessonSubtitles ?? true,
       },
+      science: normalizeScienceProgress(parsed.science),
     };
   } catch {
     return fallback;
@@ -495,6 +561,7 @@ export function importProgressJson(rawJson: string): StoredAppData | null {
         ...base.settings,
         ...(parsed.settings ?? {}),
       },
+      science: normalizeScienceProgress(parsed.science),
     };
     saveProgress(merged);
     return merged;
@@ -683,4 +750,147 @@ export function getEarnedBadges(
   }));
 
   return [...milestoneBadges, ...topicBadges];
+}
+
+// ==========================================
+// Science Revision Progress Helpers
+// ==========================================
+
+export function getScienceProgress(data: StoredAppData): ScienceProgress {
+  return normalizeScienceProgress(data.science);
+}
+
+export function toggleScienceGuideSection(
+  data: StoredAppData,
+  sectionId: string
+): StoredAppData {
+  const sci = getScienceProgress(data);
+  const exists = sci.guideSectionsRead.includes(sectionId);
+  const guideSectionsRead = exists
+    ? sci.guideSectionsRead.filter((id) => id !== sectionId)
+    : [...sci.guideSectionsRead, sectionId];
+
+  const nextData: StoredAppData = {
+    ...data,
+    streak: exists ? data.streak : bumpStreak(data.streak),
+    science: {
+      ...sci,
+      guideSectionsRead,
+    },
+  };
+  saveProgress(nextData);
+  return nextData;
+}
+
+export function recordScienceActivityResult(
+  data: StoredAppData,
+  activityId: ScienceActivityId,
+  correctCount: number,
+  totalItems: number,
+  rewardStars = 5
+): { nextData: StoredAppData; newlyCompleted: boolean; starsAdded: number } {
+  const sci = getScienceProgress(data);
+  const prev = sci.activities[activityId];
+  const isPerfect = totalItems > 0 && correctCount >= totalItems;
+  const alreadyAwarded = prev?.starsAwarded ?? false;
+  const newlyCompleted = isPerfect && !alreadyAwarded;
+  const starsAdded = newlyCompleted ? rewardStars : 0;
+
+  const updated: ScienceActivityRecord = {
+    activityId,
+    completed: (prev?.completed ?? false) || isPerfect,
+    bestCorrect: Math.max(prev?.bestCorrect ?? 0, correctCount),
+    totalItems,
+    attempts: (prev?.attempts ?? 0) + 1,
+    starsAwarded: alreadyAwarded || isPerfect,
+    updatedAt: new Date().toISOString(),
+  };
+
+  const nextData: StoredAppData = {
+    ...data,
+    streak: bumpStreak(data.streak),
+    totalStars: data.totalStars + starsAdded,
+    science: {
+      ...sci,
+      activities: {
+        ...sci.activities,
+        [activityId]: updated,
+      },
+    },
+  };
+  saveProgress(nextData);
+  return { nextData, newlyCompleted, starsAdded };
+}
+
+export function recordScienceWordHuntFound(
+  data: StoredAppData,
+  foundWords: string[],
+  totalWords = SCIENCE_TOTAL_WORDS
+): { nextData: StoredAppData; newlyCompleted: boolean; starsAdded: number } {
+  const sci = getScienceProgress(data);
+  const normalized = Array.from(
+    new Set(foundWords.map((w) => w.trim().toUpperCase()).filter(Boolean))
+  );
+  const prev = sci.activities["act-8-word-hunt"];
+  const isComplete = normalized.length >= totalWords;
+  const alreadyAwarded = prev?.starsAwarded ?? false;
+  const newlyCompleted = isComplete && !alreadyAwarded;
+  const starsAdded = newlyCompleted ? 10 : 0;
+
+  const updated: ScienceActivityRecord = {
+    activityId: "act-8-word-hunt",
+    completed: (prev?.completed ?? false) || isComplete,
+    bestCorrect: Math.max(prev?.bestCorrect ?? 0, normalized.length),
+    totalItems: totalWords,
+    attempts: (prev?.attempts ?? 0) + (normalized.length > sci.wordHuntFound.length ? 1 : 0),
+    starsAwarded: alreadyAwarded || isComplete,
+    updatedAt: new Date().toISOString(),
+  };
+
+  const nextData: StoredAppData = {
+    ...data,
+    streak: bumpStreak(data.streak),
+    totalStars: data.totalStars + starsAdded,
+    science: {
+      ...sci,
+      wordHuntFound: normalized,
+      activities: {
+        ...sci.activities,
+        "act-8-word-hunt": updated,
+      },
+    },
+  };
+  saveProgress(nextData);
+  return { nextData, newlyCompleted, starsAdded };
+}
+
+export function resetScienceProgress(data: StoredAppData): StoredAppData {
+  const nextData: StoredAppData = {
+    ...data,
+    science: createEmptyScienceProgress(),
+  };
+  saveProgress(nextData);
+  return nextData;
+}
+
+export function getScienceCompletionSummary(data: StoredAppData): {
+  completedActivities: number;
+  totalActivities: number;
+  wordsFound: number;
+  totalWords: number;
+  guideReadCount: number;
+  totalGuideSections: number;
+} {
+  const sci = getScienceProgress(data);
+  const completedActivities = Object.values(sci.activities).filter(
+    (rec) => rec && rec.completed
+  ).length;
+  return {
+    completedActivities,
+    totalActivities: SCIENCE_TOTAL_ACTIVITIES,
+    wordsFound: sci.wordHuntFound.length,
+    totalWords: SCIENCE_TOTAL_WORDS,
+    guideReadCount: sci.guideSectionsRead.length,
+    totalGuideSections: SCIENCE_TOTAL_GUIDE_SECTIONS,
+  };
 }

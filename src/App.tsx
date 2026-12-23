@@ -2,10 +2,14 @@ import { useMemo, useState } from "react";
 import {
   BookMarked,
   BookOpen,
+  Calculator,
   Flame,
+  FlaskConical,
+  GraduationCap,
   Headphones,
   Home,
   Layers,
+  LayoutDashboard,
   PlayCircle,
   Star,
   Timer,
@@ -18,32 +22,43 @@ import { ExamPage } from "./pages/ExamPage";
 import { ExamSetsPage } from "./pages/ExamSetsPage";
 import { GlossaryPage } from "./pages/GlossaryPage";
 import { HomePage } from "./pages/HomePage";
+import { HubPage } from "./pages/HubPage";
 import { LibraryPage } from "./pages/LibraryPage";
 import { PracticePage } from "./pages/PracticePage";
+import { SciencePage, type ScienceTab } from "./pages/SciencePage";
 import { formatScore } from "./utils/scoring";
 import {
   getExamProgress,
+  getScienceCompletionSummary,
   loadProgress,
   recordExamAttempt,
   recordLessonWatched,
   recordPracticeAnswer,
+  recordScienceActivityResult,
+  recordScienceWordHuntFound,
   resetExamProgress,
+  resetScienceProgress,
   setActiveExamId,
   setLastQuestionNumber,
   toggleFlashcardKnown,
+  toggleScienceGuideSection,
   updateSettings,
   type LessonSpeed,
+  type ScienceActivityId,
   type StoredAppData,
 } from "./utils/storage";
 
-type NavTab = "home" | "exam-sets" | "practice" | "exam" | "glossary" | "library";
+type SubjectView = "hub" | "science" | "math";
+type MathTab = "home" | "exam-sets" | "practice" | "exam" | "glossary" | "library";
 
 export function App() {
   const defaultExamId = EXAMS[0]?.id ?? "itmc-2019-g3";
   const [progress, setProgress] = useState<StoredAppData>(() =>
     loadProgress(defaultExamId)
   );
-  const [activeTab, setActiveTab] = useState<NavTab>("home");
+  const [activeSubject, setActiveSubject] = useState<SubjectView>("hub");
+  const [scienceTab, setScienceTab] = useState<ScienceTab>("guide");
+  const [mathTab, setMathTab] = useState<MathTab>("home");
   const [practiceQuestionNum, setPracticeQuestionNum] = useState<number>(() => {
     const initial = loadProgress(defaultExamId);
     return getExamProgress(initial, initial.activeExamId).lastQuestionNumber || 1;
@@ -65,6 +80,11 @@ export function App() {
     [progress.activeExamId]
   );
 
+  const scienceSummary = useMemo(
+    () => getScienceCompletionSummary(progress),
+    [progress]
+  );
+
   if (!activeExam) {
     return (
       <div className="min-h-screen flex items-center justify-center p-6 text-slate-700">
@@ -73,6 +93,18 @@ export function App() {
     );
   }
 
+  // === Navigation helpers ===
+  const handleOpenScience = (tab: ScienceTab = "guide") => {
+    setScienceTab(tab);
+    setActiveSubject("science");
+  };
+
+  const handleOpenMath = (tab: MathTab = "home") => {
+    setMathTab(tab);
+    setActiveSubject("math");
+  };
+
+  // === Math handlers ===
   const handleSelectExam = (examId: string) => {
     const next = setActiveExamId(progress, examId);
     setProgress(next);
@@ -90,13 +122,15 @@ export function App() {
         ? finalNum
         : targetExam.questions[0]?.number ?? 1
     );
-    setActiveTab("practice");
+    setActiveSubject("math");
+    setMathTab("practice");
   };
 
   const handleStartMockExam = (examId: string) => {
     const next = setActiveExamId(progress, examId);
     setProgress(next);
-    setActiveTab("exam");
+    setActiveSubject("math");
+    setMathTab("exam");
   };
 
   const handlePracticeProblemType = (problemType: ProblemTypeId) => {
@@ -105,12 +139,14 @@ export function App() {
     );
     setPracticeFilter(problemType);
     setPracticeQuestionNum(matching[0]?.number ?? 1);
-    setActiveTab("practice");
+    setActiveSubject("math");
+    setMathTab("practice");
   };
 
   const handleOpenLibraryType = (problemType: ProblemTypeId) => {
     setLibraryFocusType(problemType);
-    setActiveTab("library");
+    setActiveSubject("math");
+    setMathTab("library");
   };
 
   const handleSelectPracticeQuestion = (qNum: number) => {
@@ -177,8 +213,54 @@ export function App() {
     return result;
   };
 
-  const navItems: { id: NavTab; label: string; icon: typeof Home }[] = [
-    { id: "home", label: "Trang chủ", icon: Home },
+  // === Science handlers ===
+  const handleToggleScienceGuide = (sectionId: string) => {
+    setProgress((prev) => toggleScienceGuideSection(prev, sectionId));
+  };
+
+  const handleRecordScienceActivity = (
+    activityId: ScienceActivityId,
+    correctCount: number,
+    totalItems: number
+  ) => {
+    const { nextData, newlyCompleted, starsAdded } = recordScienceActivityResult(
+      progress,
+      activityId,
+      correctCount,
+      totalItems,
+      5
+    );
+    setProgress(nextData);
+    if (newlyCompleted) {
+      setCelebration({
+        visible: true,
+        title: "Hoàn thành xuất sắc bài Science! 🎉",
+        subtitle: `Bé trả lời đúng ${correctCount}/${totalItems} câu • Thưởng +${starsAdded} sao ⭐`,
+      });
+    }
+  };
+
+  const handleUpdateWordHunt = (foundWords: string[]) => {
+    const { nextData, newlyCompleted, starsAdded } = recordScienceWordHuntFound(
+      progress,
+      foundWords
+    );
+    setProgress(nextData);
+    if (newlyCompleted) {
+      setCelebration({
+        visible: true,
+        title: "Siêu thám tử Khoa học — Đủ 15/15 từ! 🔍",
+        subtitle: `Bé nhận thưởng đặc biệt +${starsAdded} sao ⭐`,
+      });
+    }
+  };
+
+  const handleResetScience = () => {
+    setProgress((prev) => resetScienceProgress(prev));
+  };
+
+  const mathNavItems: { id: MathTab; label: string; icon: typeof Home }[] = [
+    { id: "home", label: "Tổng quan", icon: LayoutDashboard },
     { id: "practice", label: "Luyện tập", icon: PlayCircle },
     { id: "exam", label: "Thi thử", icon: Timer },
     { id: "glossary", label: "Thuật ngữ", icon: BookOpen },
@@ -194,71 +276,81 @@ export function App() {
         onDone={() => setCelebration((c) => ({ ...c, visible: false }))}
       />
 
-      {/* Top Navigation Bar */}
+      {/* Top Navigation Bar — Subject Hub */}
       <header className="bg-white border-b border-slate-200 sticky top-0 z-40">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
           <button
             type="button"
-            onClick={() => setActiveTab("home")}
+            onClick={() => setActiveSubject("hub")}
             className="flex items-center gap-2.5 text-left cursor-pointer"
           >
-            <div className="w-10 h-10 rounded-2xl bg-gradient-to-br from-sky-600 to-indigo-600 text-white font-extrabold text-lg flex items-center justify-center shadow-xs">
-              3+
+            <div className="w-10 h-10 rounded-2xl bg-gradient-to-br from-emerald-600 via-teal-600 to-indigo-600 text-white font-extrabold flex items-center justify-center shadow-xs">
+              <GraduationCap className="w-5 h-5" />
             </div>
             <div>
               <div className="font-extrabold text-base text-slate-900 leading-tight">
-                ITMC Toán Lớp 3
+                Ôn thi Lớp 3
               </div>
               <div className="text-[11px] font-semibold text-slate-500">
-                Học vui cùng giấy bút & bài giảng động
+                Science & Toán Quốc tế (ITMC)
               </div>
             </div>
           </button>
 
-          <nav className="flex flex-wrap items-center gap-1.5" aria-label="Điều hướng chính">
-            {navItems.map((item) => {
-              const Icon = item.icon;
-              const active = activeTab === item.id;
-              return (
-                <button
-                  key={item.id}
-                  type="button"
-                  onClick={() => setActiveTab(item.id)}
-                  className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-2 text-xs sm:text-sm font-bold transition cursor-pointer ${
-                    active
-                      ? "bg-sky-600 text-white shadow-xs"
-                      : "text-slate-700 hover:bg-slate-100"
-                  }`}
-                >
-                  <Icon className="w-4 h-4" />
-                  <span>{item.label}</span>
-                </button>
-              );
-            })}
+          <nav
+            className="flex flex-wrap items-center gap-1.5"
+            aria-label="Chọn môn ôn tập"
+          >
             <button
               type="button"
-              onClick={() => setActiveTab("exam-sets")}
-              className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-2 text-xs sm:text-sm font-extrabold border transition cursor-pointer ${
-                activeTab === "exam-sets"
-                  ? "bg-emerald-600 text-white border-emerald-700 shadow-xs"
-                  : "bg-emerald-50 text-emerald-800 border-emerald-300 hover:bg-emerald-100"
+              onClick={() => setActiveSubject("hub")}
+              className={`inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs sm:text-sm font-bold transition cursor-pointer ${
+                activeSubject === "hub"
+                  ? "bg-slate-900 text-white shadow-xs"
+                  : "text-slate-700 hover:bg-slate-100"
               }`}
             >
-              <Layers className="w-4 h-4" />
-              <span>Luyện đề</span>
+              <Home className="w-4 h-4" />
+              <span>Trang chủ</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={() => handleOpenScience(scienceTab)}
+              className={`inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs sm:text-sm font-extrabold border transition cursor-pointer ${
+                activeSubject === "science"
+                  ? "bg-emerald-600 text-white border-emerald-700 shadow-xs"
+                  : "bg-emerald-50 text-emerald-800 border-emerald-200 hover:bg-emerald-100"
+              }`}
+            >
+              <FlaskConical className="w-4 h-4" />
+              <span>Science</span>
+              <span
+                className={`text-[10px] font-extrabold rounded-full px-1.5 py-0.5 ${
+                  activeSubject === "science"
+                    ? "bg-white/25 text-white"
+                    : "bg-emerald-200/70 text-emerald-900"
+                }`}
+              >
+                {scienceSummary.completedActivities}/{scienceSummary.totalActivities}
+              </span>
+            </button>
+
+            <button
+              type="button"
+              onClick={() => handleOpenMath(mathTab)}
+              className={`inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs sm:text-sm font-bold border transition cursor-pointer ${
+                activeSubject === "math"
+                  ? "bg-sky-600 text-white border-sky-700 shadow-xs"
+                  : "bg-sky-50 text-sky-800 border-sky-200 hover:bg-sky-100"
+              }`}
+            >
+              <Calculator className="w-4 h-4" />
+              <span>Toán (ITMC)</span>
             </button>
           </nav>
 
           <div className="flex items-center gap-2">
-            <button
-              type="button"
-              onClick={() => setShowVoiceAudition(true)}
-              title="Nghe thử & chọn giọng cô giáo ElevenLabs"
-              className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-50 hover:bg-indigo-100 border border-indigo-200 px-3 py-1.5 text-xs font-extrabold text-indigo-700 transition cursor-pointer"
-            >
-              <Headphones className="w-3.5 h-3.5 text-indigo-600" />
-              <span className="hidden sm:inline">Giọng cô giáo</span>
-            </button>
             <span
               title="Tổng sao thưởng"
               className="inline-flex items-center gap-1 rounded-xl bg-amber-50 border border-amber-200 px-3 py-1.5 text-xs font-extrabold text-amber-800"
@@ -279,99 +371,188 @@ export function App() {
 
       {/* Main Content */}
       <main className="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6">
-        {activeTab === "home" && (
-          <HomePage
+        {activeSubject === "hub" && (
+          <HubPage
             exams={EXAMS}
-            activeExam={activeExam}
             progress={progress}
-            onStartPractice={handleStartPractice}
-            onStartMockExam={handleStartMockExam}
-            onOpenExamSets={() => setActiveTab("exam-sets")}
-            onPracticeProblemType={handlePracticeProblemType}
-            onOpenLibraryType={handleOpenLibraryType}
+            onOpenScience={handleOpenScience}
+            onOpenMath={handleOpenMath}
             onImportProgress={(restored) => setProgress(restored)}
-            onResetActiveExam={() =>
-              setProgress((prev) => resetExamProgress(prev, activeExam.id))
-            }
           />
         )}
 
-        {activeTab === "exam-sets" && (
-          <ExamSetsPage
-            exams={EXAMS}
-            activeExamId={activeExam.id}
+        {activeSubject === "science" && (
+          <SciencePage
             progress={progress}
-            onSelectExam={handleSelectExam}
-            onStartPractice={(id) => handleStartPractice(id)}
-            onStartMockExam={handleStartMockExam}
-          />
-        )}
-
-        {activeTab === "practice" && (
-          <PracticePage
-            exam={activeExam}
-            questionNumber={practiceQuestionNum}
-            problemTypeFilter={practiceFilter}
-            progress={progress}
-            onSelectQuestion={handleSelectPracticeQuestion}
-            onClearProblemTypeFilter={() => setPracticeFilter(null)}
-            onSubmitPracticeAnswer={handleSubmitPracticeAnswer}
-            onLessonComplete={handleLessonComplete}
-            onChangeShowViDefault={(show) =>
+            activeTab={scienceTab}
+            showVi={progress.settings.showViByDefault}
+            onChangeTab={setScienceTab}
+            onToggleShowVi={() =>
               setProgress((prev) =>
-                updateSettings(prev, { showViByDefault: show })
+                updateSettings(prev, {
+                  showViByDefault: !prev.settings.showViByDefault,
+                })
               )
             }
-            onChangeLessonSpeed={(speed: LessonSpeed) =>
-              setProgress((prev) => updateSettings(prev, { lessonSpeed: speed }))
-            }
-            onChangeLessonSubtitles={(show) =>
-              setProgress((prev) =>
-                updateSettings(prev, { showLessonSubtitles: show })
-              )
-            }
+            onToggleGuideSection={handleToggleScienceGuide}
+            onRecordActivity={handleRecordScienceActivity}
+            onUpdateWordHuntFound={handleUpdateWordHunt}
+            onResetScience={handleResetScience}
           />
         )}
 
-        {activeTab === "exam" && (
-          <ExamPage
-            exam={activeExam}
-            progress={progress}
-            onSubmitExam={handleSubmitMockExam}
-            onLessonComplete={handleLessonComplete}
-            onChangeLessonSpeed={(speed: LessonSpeed) =>
-              setProgress((prev) => updateSettings(prev, { lessonSpeed: speed }))
-            }
-            onChangeLessonSubtitles={(show) =>
-              setProgress((prev) =>
-                updateSettings(prev, { showLessonSubtitles: show })
-              )
-            }
-            onBackHome={() => setActiveTab("home")}
-          />
-        )}
+        {activeSubject === "math" && (
+          <div className="space-y-6">
+            {/* Contextual Math Sub-navigation */}
+            <div className="bg-white border border-sky-200 rounded-2xl p-2 flex flex-wrap items-center justify-between gap-2 shadow-xs">
+              <div
+                className="flex flex-wrap items-center gap-1.5"
+                role="tablist"
+                aria-label="Điều hướng môn Toán"
+              >
+                {mathNavItems.map((item) => {
+                  const Icon = item.icon;
+                  const active = mathTab === item.id;
+                  return (
+                    <button
+                      key={item.id}
+                      type="button"
+                      role="tab"
+                      aria-selected={active}
+                      onClick={() => setMathTab(item.id)}
+                      className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-2 text-xs sm:text-sm font-bold transition cursor-pointer ${
+                        active
+                          ? "bg-sky-600 text-white shadow-xs"
+                          : "text-slate-700 hover:bg-slate-100"
+                      }`}
+                    >
+                      <Icon className="w-4 h-4" />
+                      <span>{item.label}</span>
+                    </button>
+                  );
+                })}
+                <button
+                  type="button"
+                  onClick={() => setMathTab("exam-sets")}
+                  className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-2 text-xs sm:text-sm font-extrabold border transition cursor-pointer ${
+                    mathTab === "exam-sets"
+                      ? "bg-emerald-600 text-white border-emerald-700 shadow-xs"
+                      : "bg-emerald-50 text-emerald-800 border-emerald-300 hover:bg-emerald-100"
+                  }`}
+                >
+                  <Layers className="w-4 h-4" />
+                  <span>Luyện đề</span>
+                </button>
+              </div>
 
-        {activeTab === "glossary" && (
-          <GlossaryPage
-            knownTermIds={progress.flashcardKnownIds}
-            onToggleKnown={(termId) =>
-              setProgress((prev) => toggleFlashcardKnown(prev, termId))
-            }
-            onJumpToQuestion={(qNum) => handleStartPractice(activeExam.id, qNum)}
-          />
-        )}
+              <button
+                type="button"
+                onClick={() => setShowVoiceAudition(true)}
+                title="Nghe thử & chọn giọng cô giáo"
+                className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-50 hover:bg-indigo-100 border border-indigo-200 px-3 py-1.5 text-xs font-extrabold text-indigo-700 transition cursor-pointer"
+              >
+                <Headphones className="w-3.5 h-3.5 text-indigo-600" />
+                <span>Giọng cô giáo</span>
+              </button>
+            </div>
 
-        {activeTab === "library" && (
-          <LibraryPage
-            exams={EXAMS}
-            activeExam={activeExam}
-            progress={progress}
-            initialProblemType={libraryFocusType}
-            onJumpToQuestion={(examId, qNum) =>
-              handleStartPractice(examId, qNum)
-            }
-            onPracticeProblemType={handlePracticeProblemType}
-          />
+            {mathTab === "home" && (
+              <HomePage
+                exams={EXAMS}
+                activeExam={activeExam}
+                progress={progress}
+                onStartPractice={handleStartPractice}
+                onStartMockExam={handleStartMockExam}
+                onOpenExamSets={() => setMathTab("exam-sets")}
+                onPracticeProblemType={handlePracticeProblemType}
+                onOpenLibraryType={handleOpenLibraryType}
+                onImportProgress={(restored) => setProgress(restored)}
+                onResetActiveExam={() =>
+                  setProgress((prev) => resetExamProgress(prev, activeExam.id))
+                }
+              />
+            )}
+
+            {mathTab === "exam-sets" && (
+              <ExamSetsPage
+                exams={EXAMS}
+                activeExamId={activeExam.id}
+                progress={progress}
+                onSelectExam={handleSelectExam}
+                onStartPractice={(id) => handleStartPractice(id)}
+                onStartMockExam={handleStartMockExam}
+              />
+            )}
+
+            {mathTab === "practice" && (
+              <PracticePage
+                exam={activeExam}
+                questionNumber={practiceQuestionNum}
+                problemTypeFilter={practiceFilter}
+                progress={progress}
+                onSelectQuestion={handleSelectPracticeQuestion}
+                onClearProblemTypeFilter={() => setPracticeFilter(null)}
+                onSubmitPracticeAnswer={handleSubmitPracticeAnswer}
+                onLessonComplete={handleLessonComplete}
+                onChangeShowViDefault={(show) =>
+                  setProgress((prev) =>
+                    updateSettings(prev, { showViByDefault: show })
+                  )
+                }
+                onChangeLessonSpeed={(speed: LessonSpeed) =>
+                  setProgress((prev) => updateSettings(prev, { lessonSpeed: speed }))
+                }
+                onChangeLessonSubtitles={(show) =>
+                  setProgress((prev) =>
+                    updateSettings(prev, { showLessonSubtitles: show })
+                  )
+                }
+              />
+            )}
+
+            {mathTab === "exam" && (
+              <ExamPage
+                exam={activeExam}
+                progress={progress}
+                onSubmitExam={handleSubmitMockExam}
+                onLessonComplete={handleLessonComplete}
+                onChangeLessonSpeed={(speed: LessonSpeed) =>
+                  setProgress((prev) => updateSettings(prev, { lessonSpeed: speed }))
+                }
+                onChangeLessonSubtitles={(show) =>
+                  setProgress((prev) =>
+                    updateSettings(prev, { showLessonSubtitles: show })
+                  )
+                }
+                onBackHome={() => setMathTab("home")}
+              />
+            )}
+
+            {mathTab === "glossary" && (
+              <GlossaryPage
+                knownTermIds={progress.flashcardKnownIds}
+                onToggleKnown={(termId) =>
+                  setProgress((prev) => toggleFlashcardKnown(prev, termId))
+                }
+                onJumpToQuestion={(qNum) =>
+                  handleStartPractice(activeExam.id, qNum)
+                }
+              />
+            )}
+
+            {mathTab === "library" && (
+              <LibraryPage
+                exams={EXAMS}
+                activeExam={activeExam}
+                progress={progress}
+                initialProblemType={libraryFocusType}
+                onJumpToQuestion={(examId, qNum) =>
+                  handleStartPractice(examId, qNum)
+                }
+                onPracticeProblemType={handlePracticeProblemType}
+              />
+            )}
+          </div>
         )}
       </main>
 

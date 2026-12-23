@@ -6,7 +6,10 @@
 
 ## 1. Project Overview & Live Web App
 
-- **Purpose**: Bilingual (English original + Vietnamese toggle & inline glossary tooltips) Grade 3 math competition prep web app (ITMC + GMaths worksheets) for computer use alongside physical pen & paper.
+- **Purpose**: General Grade 3 bilingual exam revision web app (**Ôn thi Lớp 3**):
+  - **Hub (`src/pages/HubPage.tsx`)**: Subject switcher separating **Science (Khoa học Lớp 3)** (active) and **Toán (ITMC & Nâng cao)** (all existing math content grouped under one subject tab).
+  - **Science Revision (`src/pages/SciencePage.tsx` + `src/data/science/grade3ScienceRevision.ts` + `src/components/science/*`)**: Digitized 4-page Grade 3 Science Revision worksheet (Guide with memory-check mode & 32 vocab items, 7 interactive activities across Food/Digestion/Body Systems/Plants/Animals/Pollution, and a 15×15 interactive Word Hunt + Bonus Clue game).
+  - **Math (`ITMC & Advanced`)**: All 6 exams (130 questions), Practice, Mock Exam, 123 Glossary terms, 10 Problem Types + videos, Teacher voice audition, and Parent analytics grouped cleanly under `activeSubject === "math"`.
 - **Primary Access (Web)**: **https://vphong3192.github.io/itmc-grade3-webapp/**
   - Deployed automatically via GitHub Actions ([`.github/workflows/deploy.yml`](./.github/workflows/deploy.yml)) on every push to `main` (builds with `VITE_BASE_PATH=/itmc-grade3-webapp/`).
 - **Repository**: `https://github.com/vphong3192/itmc-grade3-webapp.git`
